@@ -91,7 +91,7 @@ export const KidsCollectionSection: React.FC<KidsCollectionSectionProps> = ({
           </div>
 
           <h2 
-            className="font-heading text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-[var(--maroon-700)]"
+            className="font-heading text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-[var(--gold-text)]"
           >
             {t.kidsCollection.title}
           </h2>
@@ -104,7 +104,7 @@ export const KidsCollectionSection: React.FC<KidsCollectionSectionProps> = ({
 
           {/* Fabric certification pill */}
           <div 
-            className="pt-2 flex flex-wrap items-center justify-center gap-3 text-xs text-[var(--maroon-700)]"
+            className="pt-2 flex flex-wrap items-center justify-center gap-3 text-xs text-[var(--gold-text)]"
           >
             <span className="flex items-center gap-1">
               <ShieldCheck className="w-4 h-4 text-[var(--gold-text)]" />
@@ -138,7 +138,7 @@ export const KidsCollectionSection: React.FC<KidsCollectionSectionProps> = ({
 
           <button
             onClick={() => setIsSizeChartOpen(true)}
-            className="inline-flex items-center gap-1.5 text-xs text-[var(--maroon-700)] hover:text-[var(--maroon-600)] font-medium underline underline-offset-4 py-1 transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 text-xs text-[var(--gold-text)] hover:text-[var(--gold-text)] font-medium underline underline-offset-4 py-1 transition-colors cursor-pointer"
           >
             <Ruler className="w-3.5 h-3.5" />
             <span>{t.kidsCollection.sizeGuideTitle}</span>
@@ -168,7 +168,7 @@ export const KidsCollectionSection: React.FC<KidsCollectionSectionProps> = ({
 
             <button
               onClick={() => onNavigate('shop', { category: 'cat-kids-sleepwear', ageGroup: selectedAge })}
-              className="text-xs font-semibold uppercase tracking-wider text-[var(--maroon-700)] hover:text-[var(--maroon-600)] inline-flex items-center gap-1 whitespace-nowrap self-start sm:self-center cursor-pointer"
+              className="text-xs font-semibold uppercase tracking-wider text-[var(--gold-text)] hover:text-[var(--gold-text)] inline-flex items-center gap-1 whitespace-nowrap self-start sm:self-center cursor-pointer"
             >
               <span>{language === 'ar' ? 'عرض كافة المقاسات والألوان' : 'View All in this Age'}</span>
               {isRtl ? <ArrowLeft className="w-3.5 h-3.5" /> : <ArrowRight className="w-3.5 h-3.5" />}
@@ -206,7 +206,7 @@ export const KidsCollectionSection: React.FC<KidsCollectionSectionProps> = ({
               type="button"
               disabled={currentPageIndex === 0}
               onClick={() => setCurrentPageIndex((prev) => Math.max(0, prev - 1))}
-              className="p-2.5 rounded-full bg-[var(--surface-card)] border border-[var(--line)] text-[var(--text-strong)] hover:bg-[var(--surface-page)] hover:text-[var(--maroon-700)] disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+              className="p-2.5 rounded-full bg-[var(--surface-card)] border border-[var(--line)] text-[var(--text-strong)] hover:bg-[var(--surface-page)] hover:text-[var(--gold-text)] disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
               aria-label="Previous 4 curated products"
             >
               {isRtl ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
@@ -232,7 +232,7 @@ export const KidsCollectionSection: React.FC<KidsCollectionSectionProps> = ({
               type="button"
               disabled={currentPageIndex >= totalPages - 1}
               onClick={() => setCurrentPageIndex((prev) => Math.min(totalPages - 1, prev + 1))}
-              className="p-2.5 rounded-full bg-[var(--surface-card)] border border-[var(--line)] text-[var(--text-strong)] hover:bg-[var(--surface-page)] hover:text-[var(--maroon-700)] disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+              className="p-2.5 rounded-full bg-[var(--surface-card)] border border-[var(--line)] text-[var(--text-strong)] hover:bg-[var(--surface-page)] hover:text-[var(--gold-text)] disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
               aria-label="Next 4 curated products"
             >
               {isRtl ? <ArrowLeft className="w-4 h-4" /> : <ArrowRight className="w-4 h-4" />}
@@ -264,14 +264,14 @@ export const KidsCollectionSection: React.FC<KidsCollectionSectionProps> = ({
           <div className="bg-[var(--surface-card)] rounded-[var(--radius-card)] border border-[var(--line)] max-w-lg w-full p-6 space-y-5 shadow-[var(--shadow-soft)] animate-in fade-in zoom-in-95">
             <div className="flex items-center justify-between border-b border-[var(--line)] pb-3">
               <div className="flex items-center gap-2">
-                <Ruler className="w-5 h-5 text-[var(--maroon-700)]" />
-                <h3 className="font-heading text-lg font-semibold text-[var(--maroon-700)]">
+                <Ruler className="w-5 h-5 text-[var(--gold-text)]" />
+                <h3 className="font-heading text-lg font-semibold text-[var(--gold-text)]">
                   {t.kidsCollection.sizeGuideTitle}
                 </h3>
               </div>
               <button
                 onClick={() => setIsSizeChartOpen(false)}
-                className="text-[var(--text-muted)] hover:text-[var(--maroon-700)] text-sm p-1 cursor-pointer"
+                className="text-[var(--text-muted)] hover:text-[var(--gold-text)] text-sm p-1 cursor-pointer"
               >
                 ✕
               </button>
@@ -294,25 +294,25 @@ export const KidsCollectionSection: React.FC<KidsCollectionSectionProps> = ({
                 </thead>
                 <tbody className="divide-y divide-[var(--line)] text-[var(--text-body)]">
                   <tr className="hover:bg-[var(--surface-page)]">
-                    <td className="p-2.5 font-bold text-[var(--maroon-700)]">{language === 'ar' ? '٣ إلى ٥ سنوات' : '3 to 5 Years'}</td>
+                    <td className="p-2.5 font-bold text-[var(--gold-text)]">{language === 'ar' ? '٣ إلى ٥ سنوات' : '3 to 5 Years'}</td>
                     <td className="p-2.5 font-semibold">3-4Y / 4-5Y</td>
                     <td className="p-2.5">98 – 110 cm</td>
                     <td className="p-2.5">14 – 19 kg</td>
                   </tr>
                   <tr className="hover:bg-[var(--surface-page)]">
-                    <td className="p-2.5 font-bold text-[var(--maroon-700)]">{language === 'ar' ? '٥ إلى ٧ سنوات' : '5 to 7 Years'}</td>
+                    <td className="p-2.5 font-bold text-[var(--gold-text)]">{language === 'ar' ? '٥ إلى ٧ سنوات' : '5 to 7 Years'}</td>
                     <td className="p-2.5 font-semibold">5-6Y / 6-7Y</td>
                     <td className="p-2.5">110 – 122 cm</td>
                     <td className="p-2.5">19 – 24 kg</td>
                   </tr>
                   <tr className="hover:bg-[var(--surface-page)]">
-                    <td className="p-2.5 font-bold text-[var(--maroon-700)]">{language === 'ar' ? '٨ إلى ٩ سنوات' : '8 to 9 Years'}</td>
+                    <td className="p-2.5 font-bold text-[var(--gold-text)]">{language === 'ar' ? '٨ إلى ٩ سنوات' : '8 to 9 Years'}</td>
                     <td className="p-2.5 font-semibold">8-9Y</td>
                     <td className="p-2.5">125 – 135 cm</td>
                     <td className="p-2.5">25 – 32 kg</td>
                   </tr>
                   <tr className="hover:bg-[var(--surface-page)]">
-                    <td className="p-2.5 font-bold text-[var(--maroon-700)]">{language === 'ar' ? '١٠ إلى ١٢ سنة' : '10 to 12 Years'}</td>
+                    <td className="p-2.5 font-bold text-[var(--gold-text)]">{language === 'ar' ? '١٠ إلى ١٢ سنة' : '10 to 12 Years'}</td>
                     <td className="p-2.5 font-semibold">10-12Y</td>
                     <td className="p-2.5">138 – 152 cm</td>
                     <td className="p-2.5">33 – 45 kg</td>
@@ -322,7 +322,7 @@ export const KidsCollectionSection: React.FC<KidsCollectionSectionProps> = ({
             </div>
 
             <div className="bg-[var(--surface-champagne)] p-3 rounded-xs text-[11px] text-[var(--text-body)] space-y-1 border border-[var(--gold-decor)]/50">
-              <p className="font-semibold text-[var(--maroon-700)]">
+              <p className="font-semibold text-[var(--gold-text)]">
                 {language === 'ar' ? 'نصيحة أخصائيي المقاسات في متجرنا:' : 'Atelier Fitting Tip:'}
               </p>
               <p className="text-[var(--text-body)]">

@@ -204,7 +204,7 @@ export const AccountPage: React.FC<AccountPageProps> = ({
                 </span>
               </div>
 
-              <h1 className="font-heading text-2xl sm:text-3xl font-semibold text-[var(--maroon-700)]">
+              <h1 className="font-heading text-2xl sm:text-3xl font-semibold text-[var(--gold-text)]">
                 {t.account.welcome}, {currentUser.firstName} {currentUser.lastName}
               </h1>
               <p className="text-xs text-[var(--text-muted)]">
@@ -240,14 +240,14 @@ export const AccountPage: React.FC<AccountPageProps> = ({
                 onClick={() => setActiveTab(tab.id as any)}
                 className={`py-3 px-5 text-xs font-semibold uppercase tracking-wider rounded-t-xs transition-all flex items-center gap-2 whitespace-nowrap cursor-pointer ${
                   isSelected
-                    ? 'bg-[var(--surface-card)] text-[var(--maroon-700)] border-t-2 border-[var(--maroon-700)] shadow-xs font-bold'
+                    ? 'bg-[var(--surface-card)] text-[var(--gold-text)] border-t-2 border-[var(--maroon-700)] shadow-xs font-bold'
                     : 'bg-[var(--surface-champagne)] text-[var(--text-body)] hover:bg-[var(--surface-card)]'
                 }`}
               >
                 <Icon className="w-4 h-4" />
                 <span>{tab.label}</span>
                 {tab.count !== undefined && (
-                  <span className="px-1.5 py-0.2 bg-[var(--surface-page)] text-[var(--maroon-700)] border border-[var(--line)] rounded-full text-[10px] tabular-nums">
+                  <span className="px-1.5 py-0.2 bg-[var(--surface-page)] text-[var(--gold-text)] border border-[var(--line)] rounded-full text-[10px] tabular-nums">
                     {tab.count}
                   </span>
                 )}
@@ -285,12 +285,12 @@ export const AccountPage: React.FC<AccountPageProps> = ({
                               ? 'bg-[var(--status-success-bg)] text-[var(--status-success)] border-[var(--status-success-border)]'
                               : ord.orderStatus === 'Cancelled'
                               ? 'bg-[var(--surface-blush)] text-[var(--red-600)] border-[var(--red-600)]'
-                              : 'bg-[var(--surface-champagne)] text-[var(--maroon-700)] border-[var(--gold-decor)]'
+                              : 'bg-[var(--surface-champagne)] text-[var(--gold-text)] border-[var(--gold-decor)]'
                           }`}>
                             {ord.orderStatus}
                           </span>
                           {ord.paymentMethod === 'pay_on_delivery' && ord.deliveryVerificationCode && (
-                            <span className="bg-[var(--surface-champagne)] text-[var(--maroon-700)] border border-[var(--gold-decor)] font-mono text-[10px] px-2 py-0.5 rounded-[var(--radius-pill)] font-semibold">
+                            <span className="bg-[var(--surface-champagne)] text-[var(--gold-text)] border border-[var(--gold-decor)] font-mono text-[10px] px-2 py-0.5 rounded-[var(--radius-pill)] font-semibold">
                               PIN: {ord.deliveryVerificationCode}
                             </span>
                           )}
@@ -304,12 +304,12 @@ export const AccountPage: React.FC<AccountPageProps> = ({
                       </div>
 
                       <div className="flex items-center gap-2 sm:gap-3 self-end md:self-auto flex-wrap sm:flex-nowrap">
-                        <span className="font-bold text-base text-[var(--maroon-700)] tabular-nums mr-2 rtl:mr-0 rtl:ml-2">
+                        <span className="font-bold text-base text-[var(--gold-text)] tabular-nums mr-2 rtl:mr-0 rtl:ml-2">
                           {formatBHD(ord.total)}
                         </span>
                         <button
                           onClick={() => setSelectedReceiptOrder(ord)}
-                          className="px-3.5 py-2 bg-[var(--surface-card)] border border-[var(--line)] hover:border-[var(--maroon-700)] text-[var(--maroon-700)] text-xs font-semibold uppercase tracking-wider rounded-[var(--radius-pill)] transition-colors flex items-center gap-1.5 cursor-pointer shadow-xs"
+                          className="px-3.5 py-2 bg-[var(--surface-card)] border border-[var(--line)] hover:border-[var(--maroon-700)] text-[var(--gold-text)] text-xs font-semibold uppercase tracking-wider rounded-[var(--radius-pill)] transition-colors flex items-center gap-1.5 cursor-pointer shadow-xs"
                           title="View & Send Purchase Receipt"
                         >
                           <FileText className="w-3.5 h-3.5 text-[var(--gold-text)]" />
@@ -360,13 +360,13 @@ export const AccountPage: React.FC<AccountPageProps> = ({
                                 </div>
 
                                 <div className="min-w-0 flex-1">
-                                  <p className="font-semibold text-xs text-[var(--text-strong)] truncate group-hover:text-[var(--maroon-700)] transition-colors">
+                                  <p className="font-semibold text-xs text-[var(--text-strong)] truncate group-hover:text-[var(--gold-text)] transition-colors">
                                     {isAr ? item.nameAr : item.nameEn}
                                   </p>
                                   <p className="text-[10px] text-[var(--text-muted)] font-mono mt-0.5">
                                     {item.size} · {item.color}
                                   </p>
-                                  <p className="text-[11px] font-bold text-[var(--maroon-700)] mt-0.5 tabular-nums">
+                                  <p className="text-[11px] font-bold text-[var(--gold-text)] mt-0.5 tabular-nums">
                                     {formatBHD(item.totalPrice || item.unitPrice * item.quantity)}
                                   </p>
                                 </div>
@@ -408,7 +408,7 @@ export const AccountPage: React.FC<AccountPageProps> = ({
           {activeTab === 'addresses' && (
             <div className="space-y-6">
               <div className="flex justify-between items-center">
-                <h3 className="font-heading text-lg font-semibold text-[var(--maroon-700)]">
+                <h3 className="font-heading text-lg font-semibold text-[var(--gold-text)]">
                   {isAr ? 'عناوين التوصيل في مملكة البحرين' : 'Bahrain Delivery Addresses'}
                 </h3>
                 <button
@@ -817,7 +817,7 @@ export const AccountPage: React.FC<AccountPageProps> = ({
 
             <div className="space-y-4">
               <div className="p-3 bg-[var(--surface-page)] rounded-[var(--radius-card)] border border-[var(--line)] text-xs text-[var(--text-body)] space-y-1">
-                <p><strong className="text-[var(--text-strong)]">{isAr ? 'الحالة الحالية:' : 'Current Status:'}</strong> <span className="text-[var(--maroon-700)] font-bold">{inspectOrder.orderStatus}</span></p>
+                <p><strong className="text-[var(--text-strong)]">{isAr ? 'الحالة الحالية:' : 'Current Status:'}</strong> <span className="text-[var(--gold-text)] font-bold">{inspectOrder.orderStatus}</span></p>
                 <p><strong className="text-[var(--text-strong)]">{isAr ? 'وسيلة الدفع:' : 'Payment:'}</strong> {inspectOrder.paymentMethod === 'pay_on_delivery' ? (isAr ? 'الدفع عند الاستلام' : 'Pay On Delivery') : inspectOrder.paymentMethod.replace('_', ' ').toUpperCase()} ({inspectOrder.paymentStatus})</p>
                 <p><strong className="text-[var(--text-strong)]">{isAr ? 'المبلغ الكلي:' : 'Total Amount:'}</strong> {formatBHD(inspectOrder.total)}</p>
               </div>

@@ -337,7 +337,7 @@ export const AdminLoginPage: React.FC<AdminLoginPageProps> = ({
         <button
           type="button"
           onClick={onReturnToStore}
-          className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.16em] font-semibold text-[var(--maroon-700)] hover:text-[var(--maroon-600)] transition-colors cursor-pointer"
+          className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.16em] font-semibold text-[var(--gold-text)] hover:text-[var(--gold-text)] transition-colors cursor-pointer"
         >
           {isRtl ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
           <span>
@@ -361,7 +361,7 @@ export const AdminLoginPage: React.FC<AdminLoginPageProps> = ({
               className={`text-[10px] font-bold px-2.5 py-1 rounded-[var(--radius-pill)] transition-all cursor-pointer uppercase border ${
                 language === lang
                   ? 'bg-[var(--maroon-700)] text-[var(--text-on-maroon)] border-[var(--maroon-700)]'
-                  : 'bg-[var(--surface-card)] text-[var(--maroon-700)] border-[var(--line)] hover:bg-[var(--surface-champagne)]'
+                  : 'bg-[var(--surface-card)] text-[var(--gold-text)] border-[var(--line)] hover:bg-[var(--surface-champagne)]'
               }`}
             >
               {lang === 'ar' ? 'العربية' : lang.toUpperCase()}
@@ -509,7 +509,7 @@ export const AdminLoginPage: React.FC<AdminLoginPageProps> = ({
                       type="button"
                       onClick={() => setShowPassword(!showPassword)}
                       aria-label={showPassword ? 'Hide password' : 'Show password'}
-                      className="absolute inset-y-0 right-0 rtl:right-auto rtl:left-0 pr-3 rtl:pr-0 rtl:pl-3 flex items-center text-[var(--text-muted)] hover:text-[var(--maroon-700)] cursor-pointer"
+                      className="absolute inset-y-0 right-0 rtl:right-auto rtl:left-0 pr-3 rtl:pr-0 rtl:pl-3 flex items-center text-[var(--text-muted)] hover:text-[var(--gold-text)] cursor-pointer"
                     >
                       {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                     </button>
@@ -542,7 +542,7 @@ export const AdminLoginPage: React.FC<AdminLoginPageProps> = ({
                     <button
                       type="button"
                       onClick={() => resetOtpFlowTo('otp-email')}
-                      className="inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-[var(--maroon-700)] hover:text-[var(--maroon-600)] underline underline-offset-4 cursor-pointer py-1"
+                      className="inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-[var(--gold-text)] hover:text-[var(--gold-text)] underline underline-offset-4 cursor-pointer py-1"
                     >
                       <MailCheck className="w-3.5 h-3.5 text-[var(--gold-text)] shrink-0" />
                       <span>{otpStrings.cantSignInLink}</span>
@@ -585,7 +585,7 @@ export const AdminLoginPage: React.FC<AdminLoginPageProps> = ({
                   <button
                     type="button"
                     onClick={() => resetOtpFlowTo('password')}
-                    className="text-xs font-semibold text-[var(--text-muted)] hover:text-[var(--maroon-700)] underline underline-offset-4 cursor-pointer py-1"
+                    className="text-xs font-semibold text-[var(--text-muted)] hover:text-[var(--gold-text)] underline underline-offset-4 cursor-pointer py-1"
                   >
                     {otpStrings.backToPassword}
                   </button>
@@ -605,7 +605,7 @@ export const AdminLoginPage: React.FC<AdminLoginPageProps> = ({
                   {maskedEmail && (
                     <p className="text-[11px] text-[var(--text-muted)] ps-6">
                       {otpStrings.sentToHint}{' '}
-                      <span dir="ltr" className="font-mono font-bold text-[var(--maroon-700)]">
+                      <span dir="ltr" className="font-mono font-bold text-[var(--gold-text)]">
                         {maskedEmail}
                       </span>
                     </p>
@@ -646,7 +646,7 @@ export const AdminLoginPage: React.FC<AdminLoginPageProps> = ({
                     {expirySeconds > 0 ? (
                       <span className="text-[var(--text-muted)]">
                         {otpStrings.expiresInLabel}{' '}
-                        <strong dir="ltr" className="font-mono text-[var(--maroon-700)]">
+                        <strong dir="ltr" className="font-mono text-[var(--gold-text)]">
                           {formatCountdown(expirySeconds)}
                         </strong>
                       </span>
@@ -672,7 +672,7 @@ export const AdminLoginPage: React.FC<AdminLoginPageProps> = ({
                       type="button"
                       onClick={handleResendOtp}
                       disabled={resendCooldown > 0 || isResendingOtp}
-                      className="inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-[var(--maroon-700)] disabled:text-[var(--text-muted)] disabled:cursor-not-allowed hover:underline underline-offset-4 cursor-pointer"
+                      className="inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-[var(--gold-text)] disabled:text-[var(--text-muted)] disabled:cursor-not-allowed hover:underline underline-offset-4 cursor-pointer"
                     >
                       <RefreshCw className={`w-3.5 h-3.5 ${isResendingOtp ? 'animate-spin' : ''}`} />
                       <span>
@@ -689,7 +689,7 @@ export const AdminLoginPage: React.FC<AdminLoginPageProps> = ({
                     <button
                       type="button"
                       onClick={() => resetOtpFlowTo('otp-email')}
-                      className="text-[var(--text-muted)] hover:text-[var(--maroon-700)] underline underline-offset-4 cursor-pointer"
+                      className="text-[var(--text-muted)] hover:text-[var(--gold-text)] underline underline-offset-4 cursor-pointer"
                     >
                       {otpStrings.useDifferentEmail}
                     </button>
@@ -697,7 +697,7 @@ export const AdminLoginPage: React.FC<AdminLoginPageProps> = ({
                     <button
                       type="button"
                       onClick={() => resetOtpFlowTo('password')}
-                      className="text-[var(--text-muted)] hover:text-[var(--maroon-700)] underline underline-offset-4 cursor-pointer"
+                      className="text-[var(--text-muted)] hover:text-[var(--gold-text)] underline underline-offset-4 cursor-pointer"
                     >
                       {otpStrings.backToPassword}
                     </button>

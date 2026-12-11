@@ -117,7 +117,7 @@ export const AlbumPage: React.FC<AlbumPageProps> = ({
               className={`px-3.5 py-1.5 rounded-[var(--radius-pill)] font-semibold whitespace-nowrap transition-colors cursor-pointer border ${
                 selectedCategory === 'all'
                   ? 'bg-[var(--maroon-700)] text-[var(--text-on-maroon)] border-[var(--maroon-700)]'
-                  : 'bg-[var(--surface-card)] border-[var(--line)] text-[var(--maroon-700)] hover:bg-[var(--surface-champagne)]'
+                  : 'bg-[var(--surface-card)] border-[var(--line)] text-[var(--gold-text)] hover:bg-[var(--surface-champagne)]'
               }`}
             >
               {language === 'ar' ? 'جميع القطع' : 'All Pieces'}
@@ -131,7 +131,7 @@ export const AlbumPage: React.FC<AlbumPageProps> = ({
                 className={`px-3.5 py-1.5 rounded-[var(--radius-pill)] font-medium whitespace-nowrap transition-colors cursor-pointer border ${
                   selectedCategory === cat.id
                     ? 'bg-[var(--maroon-700)] text-[var(--text-on-maroon)] border-[var(--maroon-700)] font-bold'
-                    : 'bg-[var(--surface-card)] border-[var(--line)] text-[var(--maroon-700)] hover:bg-[var(--surface-champagne)]'
+                    : 'bg-[var(--surface-card)] border-[var(--line)] text-[var(--gold-text)] hover:bg-[var(--surface-champagne)]'
                 }`}
               >
                 {language === 'ar' ? cat.nameAr : cat.nameEn}
@@ -160,7 +160,7 @@ export const AlbumPage: React.FC<AlbumPageProps> = ({
                 className={`p-1.5 rounded-xs transition-colors cursor-pointer ${
                   layoutMode === 'editorial'
                     ? 'bg-[var(--maroon-700)] text-[var(--text-on-maroon)]'
-                    : 'text-[var(--maroon-700)] hover:bg-[var(--surface-champagne)]'
+                    : 'text-[var(--gold-text)] hover:bg-[var(--surface-champagne)]'
                 }`}
                 title="Editorial Masonry View"
               >
@@ -172,7 +172,7 @@ export const AlbumPage: React.FC<AlbumPageProps> = ({
                 className={`p-1.5 rounded-xs transition-colors cursor-pointer ${
                   layoutMode === 'grid'
                     ? 'bg-[var(--maroon-700)] text-[var(--text-on-maroon)]'
-                    : 'text-[var(--maroon-700)] hover:bg-[var(--surface-champagne)]'
+                    : 'text-[var(--gold-text)] hover:bg-[var(--surface-champagne)]'
                 }`}
                 title="Standard Album Grid"
               >
@@ -189,7 +189,7 @@ export const AlbumPage: React.FC<AlbumPageProps> = ({
         {filteredProducts.length === 0 ? (
           <div className="bg-[var(--surface-card)] p-12 text-center rounded-[var(--radius-card)] border border-[var(--line)] space-y-4 max-w-lg mx-auto shadow-[var(--shadow-soft)]">
             <Images className="w-10 h-10 text-[var(--gold-text)] mx-auto" />
-            <h3 className="font-heading text-xl font-bold text-[var(--maroon-700)]">
+            <h3 className="font-heading text-xl font-bold text-[var(--gold-text)]">
               {language === 'ar' ? 'لا توجد صور مطابقة لخيارات التصفية' : 'No Album Images Found'}
             </h3>
             <p className="text-xs text-[var(--text-body)]">
@@ -258,7 +258,7 @@ export const AlbumPage: React.FC<AlbumPageProps> = ({
                           ? 'bg-[var(--red-600)] text-[var(--text-on-maroon)] border-[var(--red-600)]'
                           : isLowStock
                           ? 'bg-[var(--surface-blush)] text-[var(--red-600)] border-[var(--red-600)]'
-                          : 'bg-[var(--surface-champagne)] text-[var(--maroon-700)] border-[var(--gold-decor)]'
+                          : 'bg-[var(--surface-champagne)] text-[var(--gold-text)] border-[var(--gold-decor)]'
                       }`}>
                         {isOutOfStock
                           ? (language === 'ar' ? 'نفذت الكمية' : 'Out of Stock')
@@ -298,7 +298,7 @@ export const AlbumPage: React.FC<AlbumPageProps> = ({
                           e.stopPropagation();
                           onOpenAlbumModal(product, activeImageIdx);
                         }}
-                        className="flex-1 py-2.5 px-3 bg-[var(--surface-card)] hover:bg-[var(--surface-champagne)] text-[var(--maroon-700)] border border-[var(--line)] text-xs font-semibold uppercase tracking-wider rounded-[var(--radius-pill)] shadow-[var(--shadow-soft)] flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
+                        className="flex-1 py-2.5 px-3 bg-[var(--surface-card)] hover:bg-[var(--surface-champagne)] text-[var(--gold-text)] border border-[var(--line)] text-xs font-semibold uppercase tracking-wider rounded-[var(--radius-pill)] shadow-[var(--shadow-soft)] flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
                       >
                         <Maximize2 className="w-3.5 h-3.5 text-[var(--gold-text)]" />
                         <span>{language === 'ar' ? 'فتح الألبوم كامل الشاشة' : 'Open Album View'}</span>
@@ -316,7 +316,7 @@ export const AlbumPage: React.FC<AlbumPageProps> = ({
 
                       <h3
                         onClick={() => onSelectProduct(product)}
-                        className="font-heading text-base sm:text-lg font-semibold text-[var(--text-strong)] hover:text-[var(--maroon-700)] transition-colors cursor-pointer leading-snug line-clamp-1"
+                        className="font-heading text-base sm:text-lg font-semibold text-[var(--text-strong)] hover:text-[var(--gold-text)] transition-colors cursor-pointer leading-snug line-clamp-1"
                       >
                         {language === 'ar' ? product.nameAr : product.nameEn}
                       </h3>
@@ -371,7 +371,7 @@ export const AlbumPage: React.FC<AlbumPageProps> = ({
                       <button
                         type="button"
                         onClick={() => onOpenAlbumModal(product, activeImageIdx)}
-                        className="p-2 border border-[var(--line)] hover:bg-[var(--surface-champagne)] text-[var(--maroon-700)] rounded-full transition-colors cursor-pointer"
+                        className="p-2 border border-[var(--line)] hover:bg-[var(--surface-champagne)] text-[var(--gold-text)] rounded-full transition-colors cursor-pointer"
                         title="View Fullscreen Album"
                       >
                         <Maximize2 className="w-4 h-4 text-[var(--gold-text)]" />

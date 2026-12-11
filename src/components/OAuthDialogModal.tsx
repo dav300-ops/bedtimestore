@@ -94,7 +94,7 @@ export const OAuthDialogModal: React.FC<OAuthDialogModalProps> = ({
             </div>
             <button
               onClick={onClose}
-              className="text-[var(--text-muted)] hover:text-[var(--maroon-700)] p-1.5 rounded-full hover:bg-[var(--surface-page)] transition-colors cursor-pointer"
+              className="text-[var(--text-muted)] hover:text-[var(--gold-text)] p-1.5 rounded-full hover:bg-[var(--surface-page)] transition-colors cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
@@ -154,13 +154,13 @@ export const OAuthDialogModal: React.FC<OAuthDialogModalProps> = ({
                         className="w-9 h-9 rounded-full object-cover border border-[var(--line)]"
                       />
                       <div>
-                        <p className="text-xs font-medium text-[var(--text-strong)] group-hover:text-[var(--maroon-700)] transition-colors">
+                        <p className="text-xs font-medium text-[var(--text-strong)] group-hover:text-[var(--gold-text)] transition-colors">
                           {preset.name}
                         </p>
                         <p className="text-[11px] text-[var(--text-muted)]">{preset.email}</p>
                       </div>
                     </div>
-                    <ArrowRight className="w-4 h-4 text-[var(--text-muted)] group-hover:text-[var(--maroon-700)] rtl:rotate-180 transition-colors" />
+                    <ArrowRight className="w-4 h-4 text-[var(--text-muted)] group-hover:text-[var(--gold-text)] rtl:rotate-180 transition-colors" />
                   </button>
                 ))}
 
@@ -170,7 +170,7 @@ export const OAuthDialogModal: React.FC<OAuthDialogModalProps> = ({
                   onClick={() => setShowCustomInput(!showCustomInput)}
                   className="w-full px-4 py-3 text-left rtl:text-right flex items-center gap-3 hover:bg-[var(--surface-page)] transition-colors text-xs font-medium text-[var(--text-body)] cursor-pointer"
                 >
-                  <div className="w-9 h-9 rounded-full bg-[var(--surface-champagne)] flex items-center justify-center text-[var(--maroon-700)]">
+                  <div className="w-9 h-9 rounded-full bg-[var(--surface-champagne)] flex items-center justify-center text-[var(--gold-text)]">
                     <User className="w-4 h-4" />
                   </div>
                   <span>{isAr ? 'استخدام حساب Google آخر...' : 'Use another Google account...'}</span>
@@ -211,13 +211,13 @@ export const OAuthDialogModal: React.FC<OAuthDialogModalProps> = ({
                           className="w-8 h-8 rounded-full object-cover border border-[var(--line)]"
                         />
                         <div>
-                          <p className="text-xs font-semibold text-[var(--text-strong)] group-hover:text-[var(--maroon-700)]">
+                          <p className="text-xs font-semibold text-[var(--text-strong)] group-hover:text-[var(--gold-text)]">
                             {preset.name}
                           </p>
                           <p className="text-[11px] text-[var(--text-muted)] font-mono">@{preset.handle}</p>
                         </div>
                       </div>
-                      <span className="text-[10px] bg-[var(--surface-champagne)] text-[var(--maroon-700)] px-2 py-0.5 rounded-xs font-mono">
+                      <span className="text-[10px] bg-[var(--surface-champagne)] text-[var(--gold-text)] px-2 py-0.5 rounded-xs font-mono">
                         {isAr ? 'تفويض' : 'Authorize'}
                       </span>
                     </button>

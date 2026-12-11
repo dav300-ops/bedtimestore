@@ -218,7 +218,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                 aria-expanded={isMobileMenuOpen}
                 aria-controls="mobile-nav-drawer"
                 aria-label={isMobileMenuOpen ? t.mobileMenu.closeMenu : t.mobileMenu.openMenu}
-                className="lg:hidden min-w-[44px] min-h-[44px] flex items-center justify-center text-[var(--text-on-maroon)] hover:bg-[var(--maroon-600)] active:bg-white/10 transition-colors rounded-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+                className="lg:hidden min-w-[44px] min-h-[44px] flex items-center justify-center text-[var(--gold-decor)] hover:text-[var(--gold-soft)] hover:bg-[var(--maroon-600)] active:bg-white/10 transition-colors rounded-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
               >
                 {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
               </button>
@@ -239,7 +239,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
 
                 {/* Hidden below 480px so it never crowds mobile icon controls */}
                 <span
-                  className="hidden min-[480px]:inline-block font-serif text-xs min-[480px]:text-sm lg:text-base font-semibold tracking-[0.12em] lg:tracking-[0.22em] uppercase text-[var(--text-on-maroon)] group-hover:text-[var(--surface-champagne)] transition-colors select-none leading-none pt-0.5 whitespace-nowrap"
+                  className="hidden min-[480px]:inline-block font-serif text-xs min-[480px]:text-sm lg:text-base font-semibold tracking-[0.12em] lg:tracking-[0.22em] uppercase text-[var(--gold-decor)] group-hover:text-[var(--gold-soft)] transition-colors select-none leading-none pt-0.5 whitespace-nowrap"
                   style={{ fontFamily: 'var(--font-heading)' }}
                 >
                   DELUXE BEDTIME STORE
@@ -254,8 +254,8 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                 onClick={() => onNavigate('home')}
                 className={`text-[12px] font-semibold tracking-[0.16em] uppercase py-1 cursor-pointer transition-colors relative focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[var(--gold-decor)] rounded-xs ${
                   currentPage === 'home'
-                    ? 'text-[var(--text-on-maroon)] after:content-[""] after:absolute after:-bottom-[2px] after:inset-x-0 after:h-[2px] after:bg-[var(--gold-decor)]'
-                    : 'text-[var(--text-on-maroon)]/85 hover:text-[var(--surface-champagne)]'
+                    ? 'text-[var(--gold-soft)] after:content-[""] after:absolute after:-bottom-[2px] after:inset-x-0 after:h-[2px] after:bg-[var(--gold-decor)]'
+                    : 'text-[var(--gold-decor)] hover:text-[var(--gold-soft)]'
                 }`}
               >
                 {t.nav.home}
@@ -266,8 +266,8 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                 onClick={() => onNavigate('shop')}
                 className={`text-[12px] font-semibold tracking-[0.16em] uppercase py-1 cursor-pointer transition-colors relative focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[var(--gold-decor)] rounded-xs ${
                   currentPage === 'shop'
-                    ? 'text-[var(--text-on-maroon)] after:content-[""] after:absolute after:-bottom-[2px] after:inset-x-0 after:h-[2px] after:bg-[var(--gold-decor)]'
-                    : 'text-[var(--text-on-maroon)]/85 hover:text-[var(--surface-champagne)]'
+                    ? 'text-[var(--gold-soft)] after:content-[""] after:absolute after:-bottom-[2px] after:inset-x-0 after:h-[2px] after:bg-[var(--gold-decor)]'
+                    : 'text-[var(--gold-decor)] hover:text-[var(--gold-soft)]'
                 }`}
               >
                 {t.nav.shop}
@@ -282,8 +282,8 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                   aria-haspopup="true"
                   className={`text-[12px] font-semibold tracking-[0.16em] uppercase py-1 cursor-pointer transition-colors inline-flex items-center gap-1 relative focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[var(--gold-decor)] rounded-xs ${
                     isExploreOpen || isExploreActive
-                      ? 'text-[var(--text-on-maroon)] after:content-[""] after:absolute after:-bottom-[2px] after:inset-x-0 after:h-[2px] after:bg-[var(--gold-decor)]'
-                      : 'text-[var(--text-on-maroon)]/85 hover:text-[var(--surface-champagne)]'
+                      ? 'text-[var(--gold-soft)] after:content-[""] after:absolute after:-bottom-[2px] after:inset-x-0 after:h-[2px] after:bg-[var(--gold-decor)]'
+                      : 'text-[var(--gold-decor)] hover:text-[var(--gold-soft)]'
                   }`}
                 >
                   <span>{language === 'ar' ? 'استكشف' : 'EXPLORE'}</span>
@@ -318,11 +318,11 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                             }}
                             className={`w-full p-2.5 rounded-lg transition-all text-start flex items-start gap-3 cursor-pointer ${
                               item.isActive
-                                ? 'bg-[var(--surface-champagne)] border border-[var(--gold-decor)] text-[var(--maroon-700)]'
-                                : 'hover:bg-[var(--surface-page)] text-[var(--text-strong)] hover:text-[var(--maroon-700)]'
+                                ? 'bg-[var(--surface-champagne)] border border-[var(--gold-decor)] text-[var(--gold-text)]'
+                                : 'hover:bg-[var(--surface-page)] text-[var(--text-strong)] hover:text-[var(--gold-text)]'
                             }`}
                           >
-                            <div className="p-2 rounded-md bg-[var(--surface-page)] text-[var(--maroon-700)] shrink-0 mt-0.5 border border-[var(--line)]">
+                            <div className="p-2 rounded-md bg-[var(--surface-page)] text-[var(--gold-text)] shrink-0 mt-0.5 border border-[var(--line)]">
                               <IconComponent className="w-4 h-4 stroke-[2]" />
                             </div>
 
@@ -331,7 +331,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                                 <span className="text-xs font-bold uppercase tracking-wider">
                                   {item.label}
                                 </span>
-                                <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded-xs bg-[var(--surface-champagne)] text-[var(--maroon-700)] border border-[var(--gold-decor)]/60">
+                                <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded-xs bg-[var(--surface-champagne)] text-[var(--gold-text)] border border-[var(--gold-decor)]/60">
                                   {item.badge}
                                 </span>
                               </div>
@@ -345,7 +345,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                     </div>
 
                     <div className="mt-2 pt-2 border-t border-[var(--line)] px-2 flex items-center justify-between text-[11px] text-[var(--text-muted)]">
-                      <span className="flex items-center gap-1 text-[var(--maroon-700)]">
+                      <span className="flex items-center gap-1 text-[var(--gold-text)]">
                         <Sparkles className="w-3 h-3 text-[var(--gold-text)]" />
                         <span>
                           {language === 'ar'
@@ -355,7 +355,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                               : 'Free delivery over 25 BHD'}
                         </span>
                       </span>
-                      <span className="font-serif italic text-[var(--maroon-700)]">
+                      <span className="font-serif italic text-[var(--gold-text)]">
                         Deluxe Bedtime Store
                       </span>
                     </div>
@@ -384,7 +384,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                     <button
                       type="button"
                       onClick={() => setIsSearchOpen(false)}
-                      className="min-w-[36px] min-h-[36px] flex items-center justify-center text-[var(--text-on-maroon)] hover:text-[var(--surface-champagne)] cursor-pointer"
+                      className="min-w-[36px] min-h-[36px] flex items-center justify-center text-[var(--gold-decor)] hover:text-[var(--gold-soft)] cursor-pointer"
                       aria-label={t.mobileMenu.closeSearch}
                     >
                       <X className="w-4 h-4" />
@@ -399,7 +399,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                   aria-label={isSearchOpen ? t.mobileMenu.closeSearch : t.mobileMenu.openSearch}
                   className={`${
                     isSearchOpen ? 'lg:hidden' : ''
-                  } min-w-[44px] min-h-[44px] flex items-center justify-center text-[var(--text-on-maroon)] hover:bg-[var(--maroon-600)] active:bg-white/10 transition-colors rounded-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]`}
+                  } min-w-[44px] min-h-[44px] flex items-center justify-center text-[var(--gold-decor)] hover:text-[var(--gold-soft)] hover:bg-[var(--maroon-600)] active:bg-white/10 transition-colors rounded-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]`}
                 >
                   <Search className="w-5 h-5 lg:w-4 lg:h-4 stroke-[2]" />
                 </button>
@@ -411,7 +411,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                 type="button"
                 onClick={() => openDrawer('account')}
                 aria-label={t.mobileMenu.openAccount}
-                className="lg:hidden min-w-[44px] min-h-[44px] flex items-center justify-center text-[var(--text-on-maroon)] hover:bg-[var(--maroon-600)] active:bg-white/10 transition-colors rounded-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+                className="lg:hidden min-w-[44px] min-h-[44px] flex items-center justify-center text-[var(--gold-decor)] hover:text-[var(--gold-soft)] hover:bg-[var(--maroon-600)] active:bg-white/10 transition-colors rounded-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
               >
                 <User className="w-5 h-5 stroke-[2]" />
               </button>
@@ -422,10 +422,10 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                 onClick={() =>
                   currentUser && !currentUser.isGuest ? onNavigate('account') : openAuthModal('signin')
                 }
-                className="hidden lg:flex items-center gap-1.5 py-1.5 px-3 rounded-[var(--radius-pill)] border border-[var(--gold-decor)] bg-[var(--maroon-900)]/55 hover:bg-[var(--maroon-600)] transition-all text-xs text-[var(--text-on-maroon)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+                className="hidden lg:flex items-center gap-1.5 py-1.5 px-3 rounded-[var(--radius-pill)] border border-[var(--gold-decor)] bg-[var(--maroon-900)]/55 hover:bg-[var(--maroon-600)] transition-all text-xs text-[var(--gold-decor)] hover:text-[var(--gold-soft)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
                 title={currentUser?.firstName ? `${currentUser.firstName} (${t.nav.account})` : t.nav.account}
               >
-                <div className="w-4 h-4 rounded-full bg-[var(--gold-decor)] text-[var(--maroon-900)] flex items-center justify-center font-bold text-[9px] shrink-0">
+                <div className="w-4 h-4 rounded-full bg-[var(--gold-decor)] text-[var(--text-strong)] flex items-center justify-center font-bold text-[9px] shrink-0">
                   <User className="w-2.5 h-2.5 stroke-[2.5]" />
                 </div>
                 <span className="font-medium text-[11px] tracking-wide">
@@ -438,11 +438,11 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                 type="button"
                 onClick={() => onNavigate('account', { tab: 'wishlist' })}
                 aria-label={t.mobileMenu.openWishlist}
-                className="min-w-[44px] min-h-[44px] flex items-center justify-center text-[var(--text-on-maroon)] hover:bg-[var(--maroon-600)] active:bg-white/10 transition-colors relative rounded-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+                className="min-w-[44px] min-h-[44px] flex items-center justify-center text-[var(--gold-decor)] hover:text-[var(--gold-soft)] hover:bg-[var(--maroon-600)] active:bg-white/10 transition-colors relative rounded-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
               >
                 <Heart className="w-5 h-5 lg:w-4 lg:h-4 stroke-[2]" />
                 {wishlistCount > 0 && (
-                  <span className="absolute top-1 end-1 min-w-[18px] h-[18px] px-1 text-[10px] leading-none flex items-center justify-center bg-[var(--gold-decor)] text-[var(--maroon-900)] font-bold rounded-full tabular-nums shadow-xs">
+                  <span className="absolute top-1 end-1 min-w-[18px] h-[18px] px-1 text-[10px] leading-none flex items-center justify-center bg-[var(--gold-decor)] text-[var(--text-strong)] font-bold rounded-full tabular-nums shadow-xs">
                     {wishlistCount}
                   </span>
                 )}
@@ -453,11 +453,11 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                 type="button"
                 onClick={() => setIsCartOpen(true)}
                 aria-label={`${t.mobileMenu.openBag} (${cartCount})`}
-                className="lg:hidden min-w-[44px] min-h-[44px] flex items-center justify-center text-[var(--text-on-maroon)] hover:bg-[var(--maroon-600)] active:bg-white/10 transition-colors relative rounded-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+                className="lg:hidden min-w-[44px] min-h-[44px] flex items-center justify-center text-[var(--gold-decor)] hover:text-[var(--gold-soft)] hover:bg-[var(--maroon-600)] active:bg-white/10 transition-colors relative rounded-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
               >
                 <ShoppingBag className="w-5 h-5 stroke-[2]" />
                 {cartCount > 0 && (
-                  <span className="absolute top-1 end-1 min-w-[18px] h-[18px] px-1 text-[10px] leading-none flex items-center justify-center bg-[var(--gold-decor)] text-[var(--maroon-900)] font-bold rounded-full tabular-nums shadow-xs">
+                  <span className="absolute top-1 end-1 min-w-[18px] h-[18px] px-1 text-[10px] leading-none flex items-center justify-center bg-[var(--gold-decor)] text-[var(--text-strong)] font-bold rounded-full tabular-nums shadow-xs">
                     {cartCount}
                   </span>
                 )}
@@ -467,13 +467,13 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
               <button
                 type="button"
                 onClick={() => setIsCartOpen(true)}
-                className="hidden lg:flex items-center gap-1.5 py-1.5 px-3 border border-[var(--gold-decor)] bg-[var(--maroon-900)]/55 hover:bg-[var(--maroon-600)] text-[var(--text-on-maroon)] rounded-lg transition-all cursor-pointer shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+                className="hidden lg:flex items-center gap-1.5 py-1.5 px-3 border border-[var(--gold-decor)] bg-[var(--maroon-900)]/55 hover:bg-[var(--maroon-600)] text-[var(--gold-decor)] hover:text-[var(--gold-soft)] rounded-lg transition-all cursor-pointer shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
                 aria-label={`${t.mobileMenu.openBag} (${cartCount})`}
               >
                 <div className="relative">
-                  <ShoppingBag className="w-3.5 h-3.5 text-[var(--text-on-maroon)] stroke-[2]" />
+                  <ShoppingBag className="w-3.5 h-3.5 text-current stroke-[2]" />
                   {cartCount > 0 && (
-                    <span className="absolute -top-2 -end-2.5 min-w-[18px] h-[18px] px-1 bg-[var(--gold-decor)] text-[var(--maroon-900)] text-[10px] font-bold rounded-full flex items-center justify-center tabular-nums">
+                    <span className="absolute -top-2 -end-2.5 min-w-[18px] h-[18px] px-1 bg-[var(--gold-decor)] text-[var(--text-strong)] text-[10px] font-bold rounded-full flex items-center justify-center tabular-nums">
                       {cartCount}
                     </span>
                   )}
@@ -494,7 +494,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                     className={`text-[10px] font-bold px-2 py-0.5 rounded-[var(--radius-pill)] transition-all cursor-pointer ${
                       language === code
                         ? 'bg-[var(--maroon-700)] text-[var(--text-on-maroon)] shadow-xs'
-                        : 'bg-[var(--surface-card)] text-[var(--maroon-700)] border border-[var(--line)] hover:border-[var(--maroon-700)]'
+                        : 'bg-[var(--surface-card)] text-[var(--gold-text)] border border-[var(--line)] hover:border-[var(--maroon-700)]'
                     }`}
                   >
                     {code === 'ar' ? 'العربية' : code.toUpperCase()}
@@ -525,7 +525,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                 type="button"
                 onClick={() => setIsSearchOpen(false)}
                 aria-label={t.mobileMenu.closeSearch}
-                className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full text-[var(--text-on-maroon)] hover:bg-[var(--maroon-600)] active:bg-white/10"
+                className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full text-[var(--gold-decor)] hover:text-[var(--gold-soft)] hover:bg-[var(--maroon-600)] active:bg-white/10"
               >
                 <X className="w-5 h-5" />
               </button>

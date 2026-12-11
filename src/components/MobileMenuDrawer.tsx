@@ -232,7 +232,7 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
               <User className="w-5 h-5" />
             </div>
             <div className="min-w-0 text-start">
-              <p className="font-heading text-lg font-semibold text-[var(--maroon-700)] truncate leading-tight">
+              <p className="font-heading text-lg font-semibold text-[var(--gold-text)] truncate leading-tight">
                 {isSignedIn && currentUser?.firstName
                   ? t.mobileMenu.hiUser.replace('{name}', currentUser.firstName)
                   : t.mobileMenu.hiGuest}
@@ -248,7 +248,7 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
                     openAuthModal('signin');
                   }
                 }}
-                className="text-xs font-semibold text-[var(--maroon-700)] underline underline-offset-2 hover:text-[var(--maroon-600)] cursor-pointer py-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] rounded-xs"
+                className="text-xs font-semibold text-[var(--gold-text)] underline underline-offset-2 hover:text-[var(--gold-text)] cursor-pointer py-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] rounded-xs"
               >
                 {isSignedIn ? t.mobileMenu.myAccount : t.mobileMenu.signIn}
               </button>
@@ -260,7 +260,7 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
             type="button"
             onClick={onClose}
             aria-label={t.mobileMenu.closeMenu}
-            className="min-w-[44px] min-h-[44px] rounded-full flex items-center justify-center text-[var(--maroon-700)] hover:bg-[var(--maroon-700)]/10 active:bg-[var(--maroon-700)]/15 transition-colors cursor-pointer shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+            className="min-w-[44px] min-h-[44px] rounded-full flex items-center justify-center text-[var(--gold-text)] hover:bg-[var(--maroon-700)]/10 active:bg-[var(--maroon-700)]/15 transition-colors cursor-pointer shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
           >
             <X className="w-5 h-5" />
           </button>
@@ -275,11 +275,11 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
               type="button"
               onClick={() => navigateAndClose('home')}
               className={`w-full min-h-[48px] px-2 flex items-center justify-between gap-3 text-start text-sm font-semibold tracking-wide transition-colors active:bg-[var(--maroon-700)]/10 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] ${
-                currentPage === 'home' ? 'text-[var(--maroon-700)]' : 'text-[var(--text-strong)]'
+                currentPage === 'home' ? 'text-[var(--gold-text)]' : 'text-[var(--text-strong)]'
               }`}
             >
               <span className="flex items-center gap-3">
-                <Home className="w-4 h-4 text-[var(--maroon-700)] shrink-0" />
+                <Home className="w-4 h-4 text-[var(--gold-text)] shrink-0" />
                 <span>{t.mobileMenu.home}</span>
               </span>
               <DirectionalChevron className="w-4 h-4 text-[var(--text-muted)] shrink-0" />
@@ -292,11 +292,11 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
                 aria-expanded={isShopExpanded}
                 onClick={() => setIsShopExpanded((prev) => !prev)}
                 className={`w-full min-h-[48px] px-2 flex items-center justify-between gap-3 text-start text-sm font-semibold tracking-wide transition-colors active:bg-[var(--maroon-700)]/10 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] ${
-                  currentPage === 'shop' ? 'text-[var(--maroon-700)]' : 'text-[var(--text-strong)]'
+                  currentPage === 'shop' ? 'text-[var(--gold-text)]' : 'text-[var(--text-strong)]'
                 }`}
               >
                 <span className="flex items-center gap-3">
-                  <ShoppingBag className="w-4 h-4 text-[var(--maroon-700)] shrink-0" />
+                  <ShoppingBag className="w-4 h-4 text-[var(--gold-text)] shrink-0" />
                   <span>{t.mobileMenu.shop}</span>
                 </span>
                 <ChevronDown
@@ -311,7 +311,7 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
                   <button
                     type="button"
                     onClick={() => navigateAndClose('shop')}
-                    className="w-full min-h-[44px] px-2 flex items-center justify-between text-start text-[13px] font-semibold text-[var(--maroon-700)] active:bg-[var(--maroon-700)]/10 rounded-sm cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+                    className="w-full min-h-[44px] px-2 flex items-center justify-between text-start text-[13px] font-semibold text-[var(--gold-text)] active:bg-[var(--maroon-700)]/10 rounded-sm cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
                   >
                     <span>{t.mobileMenu.allCollections}</span>
                     <DirectionalChevron className="w-3.5 h-3.5 shrink-0" />
@@ -322,7 +322,7 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
                       key={cat.id}
                       type="button"
                       onClick={() => navigateAndClose('shop', { category: cat.id })}
-                      className="w-full min-h-[44px] px-2 flex items-center justify-between text-start text-[13px] font-medium text-[var(--text-strong)] hover:text-[var(--maroon-700)] active:bg-[var(--maroon-700)]/10 rounded-sm cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+                      className="w-full min-h-[44px] px-2 flex items-center justify-between text-start text-[13px] font-medium text-[var(--text-strong)] hover:text-[var(--gold-text)] active:bg-[var(--maroon-700)]/10 rounded-sm cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
                     >
                       <span className="truncate">{getCategoryLabel(cat)}</span>
                       <DirectionalChevron className="w-3.5 h-3.5 text-[var(--text-muted)] shrink-0" />
@@ -338,12 +338,12 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
               onClick={() => navigateAndClose('account', { tab: 'orders' })}
               className={`w-full min-h-[48px] px-2 flex items-center justify-between gap-3 text-start text-sm font-semibold tracking-wide transition-colors active:bg-[var(--maroon-700)]/10 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] ${
                 currentPage === 'account' && currentParams?.tab !== 'wishlist'
-                  ? 'text-[var(--maroon-700)]'
+                  ? 'text-[var(--gold-text)]'
                   : 'text-[var(--text-strong)]'
               }`}
             >
               <span className="flex items-center gap-3">
-                <Package className="w-4 h-4 text-[var(--maroon-700)] shrink-0" />
+                <Package className="w-4 h-4 text-[var(--gold-text)] shrink-0" />
                 <span>{t.mobileMenu.myOrders}</span>
               </span>
               <DirectionalChevron className="w-4 h-4 text-[var(--text-muted)] shrink-0" />
@@ -355,15 +355,15 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
               onClick={() => navigateAndClose('account', { tab: 'wishlist' })}
               className={`w-full min-h-[48px] px-2 flex items-center justify-between gap-3 text-start text-sm font-semibold tracking-wide transition-colors active:bg-[var(--maroon-700)]/10 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] ${
                 currentPage === 'account' && currentParams?.tab === 'wishlist'
-                  ? 'text-[var(--maroon-700)]'
+                  ? 'text-[var(--gold-text)]'
                   : 'text-[var(--text-strong)]'
               }`}
             >
               <span className="flex items-center gap-3">
-                <Heart className="w-4 h-4 text-[var(--maroon-700)] shrink-0" />
+                <Heart className="w-4 h-4 text-[var(--gold-text)] shrink-0" />
                 <span>{t.mobileMenu.wishlist}</span>
                 {wishlistCount > 0 && (
-                  <span className="text-xs font-bold tabular-nums text-[var(--maroon-700)]">
+                  <span className="text-xs font-bold tabular-nums text-[var(--gold-text)]">
                     ({wishlistCount})
                   </span>
                 )}
@@ -374,7 +374,7 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
 
           {/* 2. Explore Collections (no gold tag pills; subtle SALE marker on Sale only) */}
           <div className="space-y-1">
-            <h3 className="px-2 pb-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[var(--maroon-700)]">
+            <h3 className="px-2 pb-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[var(--gold-text)]">
               {t.mobileMenu.exploreCollections}
             </h3>
 
@@ -382,10 +382,10 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
               <button
                 type="button"
                 onClick={() => navigateAndClose('album')}
-                className="w-full min-h-[48px] px-2 flex items-center justify-between gap-3 text-start text-sm font-medium text-[var(--text-strong)] hover:text-[var(--maroon-700)] active:bg-[var(--maroon-700)]/10 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+                className="w-full min-h-[48px] px-2 flex items-center justify-between gap-3 text-start text-sm font-medium text-[var(--text-strong)] hover:text-[var(--gold-text)] active:bg-[var(--maroon-700)]/10 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
               >
                 <span className="flex items-center gap-3">
-                  <BookOpen className="w-4 h-4 text-[var(--maroon-700)] shrink-0" />
+                  <BookOpen className="w-4 h-4 text-[var(--gold-text)] shrink-0" />
                   <span>{t.mobileMenu.lookbookAlbum}</span>
                 </span>
                 <DirectionalChevron className="w-4 h-4 text-[var(--text-muted)] shrink-0" />
@@ -394,10 +394,10 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
               <button
                 type="button"
                 onClick={() => navigateAndClose('shop', { filter: 'bestSeller' })}
-                className="w-full min-h-[48px] px-2 flex items-center justify-between gap-3 text-start text-sm font-medium text-[var(--text-strong)] hover:text-[var(--maroon-700)] active:bg-[var(--maroon-700)]/10 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+                className="w-full min-h-[48px] px-2 flex items-center justify-between gap-3 text-start text-sm font-medium text-[var(--text-strong)] hover:text-[var(--gold-text)] active:bg-[var(--maroon-700)]/10 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
               >
                 <span className="flex items-center gap-3">
-                  <Flame className="w-4 h-4 text-[var(--maroon-700)] shrink-0" />
+                  <Flame className="w-4 h-4 text-[var(--gold-text)] shrink-0" />
                   <span>{t.mobileMenu.bestSellers}</span>
                 </span>
                 <DirectionalChevron className="w-4 h-4 text-[var(--text-muted)] shrink-0" />
@@ -406,7 +406,7 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
               <button
                 type="button"
                 onClick={() => navigateAndClose('shop', { filter: 'sale' })}
-                className="w-full min-h-[48px] px-2 flex items-center justify-between gap-3 text-start text-sm font-medium text-[var(--text-strong)] hover:text-[var(--maroon-700)] active:bg-[var(--maroon-700)]/10 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+                className="w-full min-h-[48px] px-2 flex items-center justify-between gap-3 text-start text-sm font-medium text-[var(--text-strong)] hover:text-[var(--gold-text)] active:bg-[var(--maroon-700)]/10 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
               >
                 <span className="flex items-center gap-3">
                   <Tag className="w-4 h-4 text-[var(--red-600)] shrink-0" />
@@ -423,7 +423,7 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
 
           {/* 3. Language Switcher: 4 equal buttons, inactive white/--line/maroon-700, active maroon-700/white */}
           <div className="pt-2 border-t border-[var(--line)] space-y-2.5">
-            <span className="px-2 block text-[11px] font-bold uppercase tracking-[0.14em] text-[var(--maroon-700)]">
+            <span className="px-2 block text-[11px] font-bold uppercase tracking-[0.14em] text-[var(--gold-text)]">
               {t.mobileMenu.language}
             </span>
             <div className="grid grid-cols-4 gap-2 px-1">
@@ -438,7 +438,7 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
                     className={`min-h-[44px] px-1 rounded-[var(--radius-pill)] border text-xs font-semibold text-center transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] ${
                       isSelected
                         ? 'bg-[var(--maroon-700)] text-[var(--text-on-maroon)] border-[var(--maroon-700)] shadow-xs'
-                        : 'bg-[var(--surface-card)] text-[var(--maroon-700)] border-[var(--line)] hover:border-[var(--maroon-700)] active:bg-[var(--maroon-700)]/10'
+                        : 'bg-[var(--surface-card)] text-[var(--gold-text)] border-[var(--line)] hover:border-[var(--maroon-700)] active:bg-[var(--maroon-700)]/10'
                     }`}
                   >
                     {opt.label}
@@ -464,7 +464,7 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
           <button
             type="button"
             onClick={() => navigateAndClose('legal', { section: 'shipping' })}
-            className="w-full min-h-[48px] px-3 rounded-[var(--radius-pill)] text-xs font-semibold text-[var(--maroon-700)] hover:bg-[var(--maroon-700)]/5 active:bg-[var(--maroon-700)]/10 flex items-center justify-center gap-2 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+            className="w-full min-h-[48px] px-3 rounded-[var(--radius-pill)] text-xs font-semibold text-[var(--gold-text)] hover:bg-[var(--maroon-700)]/5 active:bg-[var(--maroon-700)]/10 flex items-center justify-center gap-2 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
           >
             <Truck className="w-4 h-4 shrink-0" />
             <span>{t.mobileMenu.deliveryReturns}</span>

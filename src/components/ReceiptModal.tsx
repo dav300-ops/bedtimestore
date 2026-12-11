@@ -232,7 +232,7 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({
                 <button
                   type="button"
                   onClick={() => setActiveTab('view')}
-                  className="text-[var(--text-muted)] hover:text-[var(--maroon-700)] text-xs cursor-pointer"
+                  className="text-[var(--text-muted)] hover:text-[var(--gold-text)] text-xs cursor-pointer"
                 >
                   ✕ {isAr ? 'إلغاء' : 'Cancel'}
                 </button>
@@ -298,7 +298,7 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({
                 <button
                   type="button"
                   onClick={() => setActiveTab('view')}
-                  className="text-[var(--text-muted)] hover:text-[var(--maroon-700)] text-xs cursor-pointer"
+                  className="text-[var(--text-muted)] hover:text-[var(--gold-text)] text-xs cursor-pointer"
                 >
                   ✕ {isAr ? 'إلغاء' : 'Cancel'}
                 </button>
@@ -348,7 +348,7 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({
               <span className="text-[11px] font-semibold uppercase tracking-widest text-[var(--gold-text)] gold-text-rtl-weight">
                 {isAr ? 'مملكة البحرين · متجر ذا بدتايم ستور' : 'Kingdom of Bahrain · The Bedtime Store'}
               </span>
-              <h1 className="font-heading text-2xl sm:text-3xl font-bold tracking-tight text-[var(--maroon-700)]">
+              <h1 className="font-heading text-2xl sm:text-3xl font-bold tracking-tight text-[var(--gold-text)]">
                 THE BEDTIME STORE
               </h1>
               <p className="text-[11px] text-[var(--text-body)]">
@@ -390,7 +390,7 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({
               <p><strong>{isAr ? 'التاريخ والوقت:' : 'Date & Time:'}</strong> {new Date(order.createdAt).toLocaleString()}</p>
               <p>
                 <strong>{isAr ? 'بوابة الدفع:' : 'Payment Gateway:'}</strong>{' '}
-                <span className="capitalize font-semibold text-[var(--maroon-700)]">
+                <span className="capitalize font-semibold text-[var(--gold-text)]">
                   {order.paymentMethod === 'myfatoorah'
                     ? 'MyFatoorah (Benefit / KNET / Cards)'
                     : order.paymentMethod.replace('_', ' ')}
@@ -427,7 +427,7 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({
 
           {/* Purchased Products Table */}
           <div className="space-y-3">
-            <h3 className="font-heading text-sm font-semibold uppercase tracking-wider text-[var(--maroon-700)]">
+            <h3 className="font-heading text-sm font-semibold uppercase tracking-wider text-[var(--gold-text)]">
               {isAr ? 'القطع والمنتجات المشتراة' : 'Purchased Boutique Items'}
             </h3>
 
@@ -466,7 +466,7 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({
                           </div>
                         </td>
                         <td className="py-3 px-3 text-center">
-                          <span className="font-semibold bg-[var(--surface-lavender)] text-[var(--maroon-700)] px-2 py-0.5 rounded-xs text-[11px]">
+                          <span className="font-semibold bg-[var(--surface-lavender)] text-[var(--gold-text)] px-2 py-0.5 rounded-xs text-[11px]">
                             {item.size}
                           </span>
                           <span className="block text-[10px] text-[var(--text-muted)] mt-0.5">{item.color}</span>
@@ -508,7 +508,7 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({
               </div>
 
               <div className="space-y-1 text-xs">
-                <div className="flex items-center gap-1.5 font-bold text-[var(--maroon-700)]">
+                <div className="flex items-center gap-1.5 font-bold text-[var(--gold-text)]">
                   <Sparkles className="w-3.5 h-3.5 text-[var(--gold-text)]" />
                   <span>{isAr ? 'إيصال إلكتروني مشفر معتمد' : 'Verified Cryptographic Invoice'}</span>
                 </div>
@@ -518,7 +518,7 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({
                     : 'Authenticated through MyFatoorah National Gateway under Kingdom of Bahrain commercial retail regulations.'}
                 </p>
                 {order.paymentMethod === 'pay_on_delivery' && order.deliveryVerificationCode && (
-                  <p className="font-mono text-xs font-bold text-[var(--maroon-700)]">
+                  <p className="font-mono text-xs font-bold text-[var(--gold-text)]">
                     DELIVERY PIN: {order.deliveryVerificationCode}
                   </p>
                 )}
@@ -553,7 +553,7 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({
 
               <div className="flex justify-between py-2 border-t-2 border-[var(--maroon-700)] text-base font-bold text-[var(--text-strong)]">
                 <span>{isAr ? 'المبلغ الإجمالي:' : 'Grand Total:'}</span>
-                <span className="tabular-nums text-[var(--maroon-700)]">{formatBHD(order.total)}</span>
+                <span className="tabular-nums text-[var(--gold-text)]">{formatBHD(order.total)}</span>
               </div>
             </div>
 

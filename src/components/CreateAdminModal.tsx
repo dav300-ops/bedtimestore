@@ -356,7 +356,7 @@ export const CreateAdminModal: React.FC<CreateAdminModalProps> = ({
                     <button
                       type="button"
                       onClick={() => setShowPassword(!showPassword)}
-                      className="absolute inset-y-0 right-0 rtl:right-auto rtl:left-0 pr-3 rtl:pr-0 rtl:pl-3 flex items-center text-[var(--text-muted)] hover:text-[var(--maroon-700)] cursor-pointer"
+                      className="absolute inset-y-0 right-0 rtl:right-auto rtl:left-0 pr-3 rtl:pr-0 rtl:pl-3 flex items-center text-[var(--text-muted)] hover:text-[var(--gold-text)] cursor-pointer"
                     >
                       {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                     </button>
@@ -385,7 +385,7 @@ export const CreateAdminModal: React.FC<CreateAdminModalProps> = ({
                     <button
                       type="button"
                       onClick={() => setShowConfirmPassword(!showConfirmPassword)}
-                      className="absolute inset-y-0 right-0 rtl:right-auto rtl:left-0 pr-3 rtl:pr-0 rtl:pl-3 flex items-center text-[var(--text-muted)] hover:text-[var(--maroon-700)] cursor-pointer"
+                      className="absolute inset-y-0 right-0 rtl:right-auto rtl:left-0 pr-3 rtl:pr-0 rtl:pl-3 flex items-center text-[var(--text-muted)] hover:text-[var(--gold-text)] cursor-pointer"
                     >
                       {showConfirmPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                     </button>
@@ -409,7 +409,7 @@ export const CreateAdminModal: React.FC<CreateAdminModalProps> = ({
               {/* Role Permissions Box */}
               <div className="p-3.5 bg-[var(--surface-champagne)] border border-[var(--gold-decor)]/50 rounded-xs space-y-2">
                 <div className="flex items-center justify-between">
-                  <span className="font-bold text-[var(--maroon-700)] text-xs flex items-center gap-1.5">
+                  <span className="font-bold text-[var(--gold-text)] text-xs flex items-center gap-1.5">
                     <KeyRound className="w-3.5 h-3.5 text-[var(--gold-text)]" />
                     <span>{isAr ? 'الصلاحيات الإدارية الممنوحة (Role: Admin)' : 'Assigned Administrator Role'}</span>
                   </span>
@@ -430,7 +430,7 @@ export const CreateAdminModal: React.FC<CreateAdminModalProps> = ({
                 <button
                   type="button"
                   onClick={handleClose}
-                  className="px-4 py-2.5 text-xs text-[var(--text-muted)] hover:text-[var(--maroon-700)] font-semibold rounded-xs transition-colors cursor-pointer"
+                  className="px-4 py-2.5 text-xs text-[var(--text-muted)] hover:text-[var(--gold-text)] font-semibold rounded-xs transition-colors cursor-pointer"
                 >
                   {isAr ? 'إلغاء' : 'Cancel'}
                 </button>

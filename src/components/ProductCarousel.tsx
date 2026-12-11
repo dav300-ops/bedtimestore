@@ -50,7 +50,7 @@ export const ProductCarousel: React.FC<ProductCarouselProps> = ({
         <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
           <div>
             <h2 
-              className="font-heading text-2xl sm:text-3xl font-semibold tracking-tight text-[var(--maroon-700)]"
+              className="font-heading text-2xl sm:text-3xl font-semibold tracking-tight text-[var(--gold-text)]"
             >
               {title}
             </h2>
@@ -67,7 +67,7 @@ export const ProductCarousel: React.FC<ProductCarouselProps> = ({
             {onViewAll && (
               <button
                 onClick={onViewAll}
-                className="text-xs uppercase font-semibold tracking-wider text-[var(--maroon-700)] hover:text-[var(--maroon-600)] mr-3 rtl:mr-0 rtl:ml-3 transition-colors cursor-pointer"
+                className="text-xs uppercase font-semibold tracking-wider text-[var(--gold-text)] hover:text-[var(--gold-text)] mr-3 rtl:mr-0 rtl:ml-3 transition-colors cursor-pointer"
               >
                 {language === 'ar' ? 'عرض الكل' : 'View All'}
               </button>
@@ -76,7 +76,7 @@ export const ProductCarousel: React.FC<ProductCarouselProps> = ({
             {/* Carousel navigation controls (flip in RTL) */}
             <button
               onClick={() => scroll(isRtl ? 'right' : 'left')}
-              className="p-2 rounded-full border border-[var(--line)] bg-[var(--surface-card)] text-[var(--text-strong)] hover:bg-[var(--surface-champagne)] hover:text-[var(--maroon-700)] transition-colors shadow-xs cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+              className="p-2 rounded-full border border-[var(--line)] bg-[var(--surface-card)] text-[var(--text-strong)] hover:bg-[var(--surface-champagne)] hover:text-[var(--gold-text)] transition-colors shadow-xs cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
               aria-label="Previous Products"
             >
               {isRtl ? <ChevronRight className="w-4 h-4" /> : <ChevronLeft className="w-4 h-4" />}
@@ -84,7 +84,7 @@ export const ProductCarousel: React.FC<ProductCarouselProps> = ({
 
             <button
               onClick={() => scroll(isRtl ? 'left' : 'right')}
-              className="p-2 rounded-full border border-[var(--line)] bg-[var(--surface-card)] text-[var(--text-strong)] hover:bg-[var(--surface-champagne)] hover:text-[var(--maroon-700)] transition-colors shadow-xs cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+              className="p-2 rounded-full border border-[var(--line)] bg-[var(--surface-card)] text-[var(--text-strong)] hover:bg-[var(--surface-champagne)] hover:text-[var(--gold-text)] transition-colors shadow-xs cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
               aria-label="Next Products"
             >
               {isRtl ? <ChevronLeft className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}

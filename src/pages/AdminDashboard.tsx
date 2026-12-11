@@ -1066,10 +1066,10 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onReturnToStore,
               </div>
 
               <div className="bg-[var(--color-card)] p-5 rounded-sm border border-[var(--color-border)] shadow-xs space-y-1.5">
-                <span className="text-xs font-semibold uppercase tracking-wider text-[var(--color-primary)]">
+                <span className="text-xs font-semibold uppercase tracking-wider text-[var(--gold-text)]">
                   {t.admin.pendingFulfillment}
                 </span>
-                <p className="text-xl sm:text-2xl font-bold text-[var(--color-primary)] tabular-nums">
+                <p className="text-xl sm:text-2xl font-bold text-[var(--gold-text)] tabular-nums">
                   {pendingOrdersCount}
                 </p>
                 <p className="text-[11px] text-[var(--color-text)]/60">Requires dispatch</p>
@@ -1102,10 +1102,10 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onReturnToStore,
                 className="bg-[var(--color-card)] p-5 rounded-sm border border-[var(--color-border)] hover:border-[var(--color-primary)] shadow-xs space-y-1.5 cursor-pointer transition-colors"
                 title="Click to view low stock items"
               >
-                <span className="text-xs font-semibold uppercase tracking-wider text-[var(--color-primary)]">
+                <span className="text-xs font-semibold uppercase tracking-wider text-[var(--gold-text)]">
                   {t.admin.lowStockAlerts}
                 </span>
-                <p className="text-xl sm:text-2xl font-bold text-[var(--color-primary)] tabular-nums">
+                <p className="text-xl sm:text-2xl font-bold text-[var(--gold-text)] tabular-nums">
                   {lowStockProducts.length}
                 </p>
                 <p className="text-[11px] text-[var(--color-text)]/60">{outOfStockProducts.length} out of stock</p>
@@ -1554,7 +1554,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onReturnToStore,
                             <td className="p-3.5 text-center tabular-nums font-bold text-[var(--color-text)]">
                               {s.quantity}
                             </td>
-                            <td className="p-3.5 text-right rtl:text-left tabular-nums font-bold text-[var(--color-primary)]">
+                            <td className="p-3.5 text-right rtl:text-left tabular-nums font-bold text-[var(--gold-text)]">
                               {formatBHD(s.totalAmount)}
                             </td>
                             <td className="p-3.5">
@@ -1635,7 +1635,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onReturnToStore,
                         </div>
                         <div>
                           <span className="text-[10px] text-gray-500 block uppercase font-mono">Gross BHD</span>
-                          <span className="font-bold text-[var(--color-primary)] text-sm tabular-nums">{formatBHD(tp.totalRevenueBHD)}</span>
+                          <span className="font-bold text-[var(--gold-text)] text-sm tabular-nums">{formatBHD(tp.totalRevenueBHD)}</span>
                         </div>
                       </div>
 
@@ -2006,7 +2006,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                                   <td className="p-4 text-center font-semibold text-[var(--color-text)] tabular-nums">
                                     {cust.totalOrders}
                                   </td>
-                                  <td className="p-4 text-center font-bold text-[var(--color-primary)] tabular-nums">
+                                  <td className="p-4 text-center font-bold text-[var(--gold-text)] tabular-nums">
                                     {cust.totalItemsPurchased}
                                   </td>
                                   <td className="p-4 text-center text-[var(--color-accent)] font-medium tabular-nums">
@@ -2092,7 +2092,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                                                       <h6 className="font-heading font-semibold text-xs text-[var(--color-text)] truncate">
                                                         {itemName}
                                                       </h6>
-                                                      <span className="text-[11px] font-bold text-[var(--color-primary)] tabular-nums shrink-0">
+                                                      <span className="text-[11px] font-bold text-[var(--gold-text)] tabular-nums shrink-0">
                                                         {formatBHD(item.totalAmount)}
                                                       </span>
                                                     </div>
@@ -2116,7 +2116,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                                                         />
                                                         <span>{item.variantColorName || 'Standard'}</span>
                                                       </span>
-                                                      <span className="px-1.5 py-0.2 bg-rose-50 text-[var(--color-primary)] font-bold rounded-xs">
+                                                      <span className="px-1.5 py-0.2 bg-rose-50 text-[var(--gold-text)] font-bold rounded-xs">
                                                         ×{item.quantity}
                                                       </span>
                                                     </div>
@@ -2208,7 +2208,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                               <h5 className="font-heading font-bold text-xs text-[var(--color-text)] line-clamp-1">
                                 {prodName}
                               </h5>
-                              <p className="text-xs font-bold text-[var(--color-primary)] tabular-nums">
+                              <p className="text-xs font-bold text-[var(--gold-text)] tabular-nums">
                                 {formatBHD(prod.salePrice ?? prod.price)}
                               </p>
 
@@ -2274,7 +2274,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                                         <span className="font-bold text-[var(--color-text)]">
                                           {buyer.customerName || 'Shopper'}
                                         </span>
-                                        <span className="text-[var(--color-primary)] font-bold tabular-nums">
+                                        <span className="text-[var(--gold-text)] font-bold tabular-nums">
                                           {formatBHD(buyer.totalAmount)}
                                         </span>
                                       </div>
@@ -2339,7 +2339,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                             {formatBHD(p.salePrice ?? p.price)}
                           </td>
                           <td className="p-4 tabular-nums">
-                            <span className={totalStock <= 4 ? 'text-[var(--color-primary)] font-bold' : 'text-[var(--color-text)]'}>
+                            <span className={totalStock <= 4 ? 'text-[var(--gold-text)] font-bold' : 'text-[var(--color-text)]'}>
                               {totalStock} units
                             </span>
                           </td>
@@ -2360,7 +2360,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                             </button>
                             <button
                               onClick={() => deleteProduct(p.id)}
-                              className="p-1.5 text-[var(--color-primary)] hover:text-red-700"
+                              className="p-1.5 text-[var(--gold-text)] hover:text-red-700"
                               title="Delete"
                             >
                               <Trash2 className="w-4 h-4" />
@@ -2428,10 +2428,10 @@ CREATE TABLE IF NOT EXISTS product_sales (
               </div>
 
               <div className="bg-[var(--color-card)] p-5 rounded-sm border border-[var(--color-border)] shadow-xs space-y-1">
-                <span className="text-[11px] font-semibold uppercase tracking-wider text-[var(--color-primary)]">
+                <span className="text-[11px] font-semibold uppercase tracking-wider text-[var(--gold-text)]">
                   {language === 'ar' ? 'تنبيهات انخفاض المخزون' : 'Low Stock Alert'}
                 </span>
-                <p className="text-2xl font-bold text-[var(--color-primary)] tabular-nums">
+                <p className="text-2xl font-bold text-[var(--gold-text)] tabular-nums">
                   {lowStockProducts.length} <span className="text-xs font-normal text-[var(--color-text)]/60">{language === 'ar' ? 'منتجات' : 'products'}</span>
                 </p>
                 <p className="text-[11px] text-[var(--color-text)]/60">
@@ -2802,14 +2802,14 @@ CREATE TABLE IF NOT EXISTS product_sales (
                 className={`p-4 rounded-xs text-xs font-semibold flex items-center justify-between gap-3 shadow-xs animate-in fade-in duration-200 ${
                   categoryFeedback.success
                     ? 'bg-emerald-50 text-emerald-800 border border-emerald-300'
-                    : 'bg-red-50 text-[var(--color-primary)] border border-red-200'
+                    : 'bg-red-50 text-[var(--gold-text)] border border-red-200'
                 }`}
               >
                 <div className="flex items-center gap-2">
                   {categoryFeedback.success ? (
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                   ) : (
-                    <AlertTriangle className="w-4 h-4 text-[var(--color-primary)] shrink-0" />
+                    <AlertTriangle className="w-4 h-4 text-[var(--gold-text)] shrink-0" />
                   )}
                   <span>{categoryFeedback.text}</span>
                 </div>
@@ -3113,7 +3113,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                             <button
                               type="button"
                               onClick={() => setCategoryToDelete(c)}
-                              className="p-1.5 rounded-xs border border-red-200 hover:bg-red-50 text-[var(--color-primary)] transition-colors cursor-pointer"
+                              className="p-1.5 rounded-xs border border-red-200 hover:bg-red-50 text-[var(--gold-text)] transition-colors cursor-pointer"
                               title="Delete Category from Database"
                             >
                               <Trash2 className="w-4 h-4" />
@@ -3165,7 +3165,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                     <span className="text-xs font-semibold uppercase tracking-wider text-[var(--color-accent)] block">
                       Pending POD:
                     </span>
-                    <span className="text-xl font-bold text-[var(--color-primary)] tabular-nums">
+                    <span className="text-xl font-bold text-[var(--gold-text)] tabular-nums">
                       {orders.filter((o) => o.paymentMethod === 'pay_on_delivery' && o.paymentStatus === 'Pending').length} orders
                     </span>
                   </div>
@@ -3262,7 +3262,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                   className={`p-3 rounded-xs text-xs font-semibold flex items-center gap-2 ${
                     verificationFeedback.success
                       ? 'bg-emerald-50 text-emerald-800 border border-emerald-300'
-                      : 'bg-red-50 text-[var(--color-primary)] border border-red-200'
+                      : 'bg-red-50 text-[var(--gold-text)] border border-red-200'
                   }`}
                 >
                   {verificationFeedback.success ? <CheckCircle2 className="w-4 h-4" /> : <AlertTriangle className="w-4 h-4" />}
@@ -3349,7 +3349,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                             <button
                               type="button"
                               onClick={() => setSelectedAdminReceiptOrder(o)}
-                              className="p-1.5 rounded-xs border border-[var(--line)] hover:bg-[var(--surface-champagne)] text-[var(--maroon-700)] transition-colors cursor-pointer"
+                              className="p-1.5 rounded-xs border border-[var(--line)] hover:bg-[var(--surface-champagne)] text-[var(--gold-text)] transition-colors cursor-pointer"
                               title="View & Dispatch Official MyFatoorah Receipt"
                             >
                               <FileText className="w-4 h-4" />
@@ -3456,7 +3456,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
               {coupons.map((cp) => (
                 <div key={cp.code} className="bg-[var(--color-card)] p-5 rounded-sm border border-[var(--color-border)] shadow-xs space-y-2">
                   <div className="flex justify-between items-start">
-                    <span className="font-mono text-base font-bold text-[var(--color-primary)]">{cp.code}</span>
+                    <span className="font-mono text-base font-bold text-[var(--gold-text)]">{cp.code}</span>
                     <button onClick={() => deleteCoupon(cp.code)} className="text-gray-400 hover:text-red-600">✕</button>
                   </div>
                   <p className="text-xs text-[var(--color-text)]">
@@ -3593,7 +3593,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                 <span className="text-[11px] font-semibold uppercase tracking-wider text-[var(--color-accent)]">
                   {language === 'ar' ? 'صلاحية تعيين المشرفين' : language === 'ru' ? 'Права создания админов' : 'Admin Creation Role'}
                 </span>
-                <p className="text-xl font-bold text-[var(--color-primary)]">
+                <p className="text-xl font-bold text-[var(--gold-text)]">
                   {language === 'ar' ? 'مفعلة للمشرف' : 'Role Enabled'}
                 </p>
                 <p className="text-[11px] text-[var(--color-text)]/70">
@@ -3654,7 +3654,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                     setResetPasswordSuccess('');
                     setIsResetPasswordModalOpen(true);
                   }}
-                  className="px-3 py-2 border border-[var(--line)] bg-[var(--surface-champagne)] hover:bg-[var(--surface-page)] text-[var(--maroon-700)] text-xs font-semibold rounded-xs flex items-center gap-1.5 transition-colors cursor-pointer"
+                  className="px-3 py-2 border border-[var(--line)] bg-[var(--surface-champagne)] hover:bg-[var(--surface-page)] text-[var(--gold-text)] text-xs font-semibold rounded-xs flex items-center gap-1.5 transition-colors cursor-pointer"
                 >
                   <KeyRound className="w-3.5 h-3.5 text-[var(--gold-text)]" />
                   <span>{otpStrings.resetPasswordCta}</span>
@@ -3667,7 +3667,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                   className="px-3 py-2 border border-[var(--color-border)] hover:bg-gray-50 text-[var(--color-text)] text-xs font-semibold rounded-xs flex items-center gap-1.5 transition-colors cursor-pointer"
                   title="Refresh admin list from "
                 >
-                  <RefreshCw className={`w-3.5 h-3.5 ${isLoadingAdmins ? 'animate-spin text-[var(--color-primary)]' : 'text-gray-500'}`} />
+                  <RefreshCw className={`w-3.5 h-3.5 ${isLoadingAdmins ? 'animate-spin text-[var(--gold-text)]' : 'text-gray-500'}`} />
                   <span>{language === 'ar' ? 'تحديث من ' : 'Sync '}</span>
                 </button>
 
@@ -3794,7 +3794,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                                 </span>
                               )}
                             </div>
-                            <span className="inline-block mt-0.5 text-[10px] font-bold text-[var(--color-primary)] bg-rose-50 px-2 py-0.5 rounded-full border border-rose-200 uppercase tracking-wider">
+                            <span className="inline-block mt-0.5 text-[10px] font-bold text-[var(--gold-text)] bg-rose-50 px-2 py-0.5 rounded-full border border-rose-200 uppercase tracking-wider">
                               {language === 'ar' ? 'مشرف متجر معتمد' : 'Store Administrator'}
                             </span>
                           </div>
@@ -4078,7 +4078,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                   {/* Visual Preview */}
                   <div className="w-32 h-40 bg-[var(--color-card)] rounded-xs border-2 border-dashed border-[var(--color-accent)]/50 overflow-hidden shrink-0 flex items-center justify-center relative shadow-xs group">
                     {isProcessingImage ? (
-                      <div className="text-center p-2 text-[var(--color-primary)] space-y-1.5 animate-pulse">
+                      <div className="text-center p-2 text-[var(--gold-text)] space-y-1.5 animate-pulse">
                         <RefreshCw className="w-6 h-6 mx-auto animate-spin text-[var(--color-accent)]" />
                         <span className="text-[10px] block font-semibold">
                           {language === 'ar' ? 'جاري معالجة الصورة...' : 'Processing 50MB file...'}
@@ -4145,7 +4145,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                     {/* File Optimization Metadata Badge */}
                     {productImageMeta && (
                       <div className="p-2 bg-white rounded-xs border border-[var(--color-border)] text-[11px] text-[var(--color-text)] space-y-0.5">
-                        <p className="font-semibold text-[var(--color-primary)] truncate">📁 {productImageMeta.name}</p>
+                        <p className="font-semibold text-[var(--gold-text)] truncate">📁 {productImageMeta.name}</p>
                         <p className="text-[10px] text-emerald-700 font-medium">⚡ Size: {productImageMeta.size}</p>
                       </div>
                     )}
@@ -4413,7 +4413,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                       type="checkbox"
                       name="featured"
                       defaultChecked={editingProduct?.featured ?? true}
-                      className="rounded border-[var(--color-border)] text-[var(--color-primary)]"
+                      className="rounded border-[var(--color-border)] text-[var(--gold-text)]"
                     />
                     <span>Featured</span>
                   </label>
@@ -4422,7 +4422,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                       type="checkbox"
                       name="bestSeller"
                       defaultChecked={editingProduct?.bestSeller ?? false}
-                      className="rounded border-[var(--color-border)] text-[var(--color-primary)]"
+                      className="rounded border-[var(--color-border)] text-[var(--gold-text)]"
                     />
                     <span>Best Seller</span>
                   </label>
@@ -4431,7 +4431,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                       type="checkbox"
                       name="newArrival"
                       defaultChecked={editingProduct?.newArrival ?? true}
-                      className="rounded border-[var(--color-border)] text-[var(--color-primary)]"
+                      className="rounded border-[var(--color-border)] text-[var(--gold-text)]"
                     />
                     <span>New Arrival</span>
                   </label>
@@ -4440,7 +4440,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                       type="checkbox"
                       name="active"
                       defaultChecked={editingProduct?.active !== false}
-                      className="rounded border-[var(--color-border)] text-[var(--color-primary)]"
+                      className="rounded border-[var(--color-border)] text-[var(--gold-text)]"
                     />
                     <span>Active in Store</span>
                   </label>
@@ -4450,7 +4450,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                       id="isKidsProductCheck"
                       name="isKids"
                       defaultChecked={editingProduct?.isKids || editingProduct?.categoryId === 'cat-kids-sleepwear'}
-                      className="rounded border-[var(--color-border)] text-[var(--color-primary)]"
+                      className="rounded border-[var(--color-border)] text-[var(--gold-text)]"
                     />
                     <span>Mark as Curated Kids Product</span>
                   </label>
@@ -4516,7 +4516,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
             <div className="space-y-1 text-xs text-[var(--color-text)]/80 text-left rtl:text-right bg-[var(--color-bg)]/30 p-3 rounded-xs border border-[var(--color-border)]">
               <p><strong>Customer:</strong> {qrInspectOrder.customerName} ({qrInspectOrder.customerPhone})</p>
               <p><strong>Address:</strong> {qrInspectOrder.shippingAddress.buildingNumber}, {qrInspectOrder.shippingAddress.roadNumber}, {qrInspectOrder.shippingAddress.area}</p>
-              <p><strong>Amount to Collect:</strong> <span className="text-[var(--color-primary)] font-bold">{formatBHD(qrInspectOrder.total)}</span></p>
+              <p><strong>Amount to Collect:</strong> <span className="text-[var(--gold-text)] font-bold">{formatBHD(qrInspectOrder.total)}</span></p>
             </div>
 
             {/* Generated QR Code */}
@@ -4623,7 +4623,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
 
               {/* Optical Lens Center Target */}
               <div className="w-28 h-28 border border-white/20 rounded-xs flex items-center justify-center">
-                <ScanLine className={`w-12 h-12 ${isSimulatingScan ? 'text-[var(--color-primary)] animate-ping' : 'text-white/60 animate-pulse'}`} />
+                <ScanLine className={`w-12 h-12 ${isSimulatingScan ? 'text-[var(--gold-decor)] animate-ping' : 'text-white/60 animate-pulse'}`} />
               </div>
 
               {/* Viewfinder Status Overlay */}
@@ -4664,7 +4664,7 @@ CREATE TABLE IF NOT EXISTS product_sales (
                             </span>
                           </div>
                           <p className="text-[11px] text-[var(--color-text)]/70">
-                            {ord.customerName} · <strong className="text-[var(--color-primary)]">{formatBHD(ord.total)}</strong>
+                            {ord.customerName} · <strong className="text-[var(--gold-text)]">{formatBHD(ord.total)}</strong>
                           </p>
                         </div>
 

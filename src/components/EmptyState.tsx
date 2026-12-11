@@ -11,12 +11,12 @@ export const EmptyState: React.FC<EmptyStateProps> = ({ onClearFilters }) => {
 
   return (
     <div className="py-20 px-4 text-center max-w-md mx-auto flex flex-col items-center">
-      <div className="w-14 h-14 rounded-full bg-[var(--surface-champagne)] text-[var(--maroon-700)] flex items-center justify-center mb-4 border border-[var(--gold-decor)]/50">
+      <div className="w-14 h-14 rounded-full bg-[var(--surface-champagne)] text-[var(--gold-text)] flex items-center justify-center mb-4 border border-[var(--gold-decor)]/50">
         <Sparkles className="w-7 h-7 text-[var(--gold-text)]" />
       </div>
 
       <h3 
-        className="font-serif text-2xl font-bold mb-2 text-[var(--maroon-700)]"
+        className="font-serif text-2xl font-bold mb-2 text-[var(--gold-text)]"
         style={{ fontFamily: '"Cormorant Garamond", Georgia, serif' }}
       >
         {language === 'ar' ? 'لا توجد منتجات تطابق اختياراتك' : 'No products match your filters'}

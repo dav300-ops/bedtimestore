@@ -87,7 +87,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <span className="text-xs font-semibold uppercase tracking-widest text-[var(--gold-text)] gold-text-rtl-weight">
                 {language === 'ar' ? 'حرفية الخياطة الراقية' : 'Boutique Craftsmanship'}
               </span>
-              <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-semibold text-[var(--maroon-700)] leading-tight">
+              <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-semibold text-[var(--gold-text)] leading-tight">
                 {language === 'ar'
                   ? 'نعومة حرير التوت.. لليالٍ هادئة لا تُضاهى'
                   : 'The Art of Mulberry Silk Rest'}
@@ -203,7 +203,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                     </div>
 
                     <div className="absolute top-2.5 right-2.5 rtl:right-auto rtl:left-2.5 opacity-0 group-hover:opacity-100 transition-opacity">
-                      <span className="p-1.5 rounded-full bg-white/20 hover:bg-[var(--surface-card)] text-[var(--text-on-maroon)] hover:text-[var(--maroon-900)] transition-colors block">
+                      <span className="p-1.5 rounded-full bg-white/20 hover:bg-[var(--surface-card)] text-[var(--text-on-maroon)] hover:text-[var(--gold-text)] transition-colors block">
                         <Maximize2 className="w-3.5 h-3.5" />
                       </span>
                     </div>

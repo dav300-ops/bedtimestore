@@ -185,7 +185,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
               aria-expanded={openDropdown === 'collection'}
               className={`h-[44px] px-4 rounded-[8px] border text-[14px] font-medium flex items-center gap-2 cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] ${
                 filters.collection !== 'all'
-                  ? 'bg-[var(--surface-card)] text-[var(--maroon-700)] border-[var(--maroon-700)] font-semibold'
+                  ? 'bg-[var(--surface-card)] text-[var(--gold-text)] border-[var(--maroon-700)] font-semibold'
                   : 'bg-[var(--surface-card)] text-[var(--text-strong)] hover:bg-[var(--surface-page)] border-[var(--line)]'
               }`}
             >
@@ -211,11 +211,11 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                       setOpenDropdown(null);
                     }}
                     className={`w-full text-left rtl:text-right px-3 py-2 text-[13px] rounded-md flex items-center justify-between cursor-pointer ${
-                      filters.collection === item.id ? 'bg-[var(--surface-lavender)] font-semibold text-[var(--maroon-700)]' : 'hover:bg-[var(--surface-page)] text-[var(--text-strong)]'
+                      filters.collection === item.id ? 'bg-[var(--surface-lavender)] font-semibold text-[var(--gold-text)]' : 'hover:bg-[var(--surface-page)] text-[var(--text-strong)]'
                     }`}
                   >
                     <span>{language === 'ar' ? item.labelAr : item.labelEn}</span>
-                    {filters.collection === item.id && <Check className="w-4 h-4 text-[var(--maroon-700)]" />}
+                    {filters.collection === item.id && <Check className="w-4 h-4 text-[var(--gold-text)]" />}
                   </button>
                 ))}
               </div>
@@ -231,7 +231,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                 aria-expanded={openDropdown === 'size'}
                 className={`h-[44px] px-4 rounded-[8px] border text-[14px] font-medium flex items-center gap-2 cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] ${
                   filters.size !== 'all'
-                    ? 'bg-[var(--surface-card)] text-[var(--maroon-700)] border-[var(--maroon-700)] font-semibold'
+                    ? 'bg-[var(--surface-card)] text-[var(--gold-text)] border-[var(--maroon-700)] font-semibold'
                     : 'bg-[var(--surface-card)] text-[var(--text-strong)] hover:bg-[var(--surface-page)] border-[var(--line)]'
                 }`}
               >
@@ -291,7 +291,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                 aria-expanded={openDropdown === 'color'}
                 className={`h-[44px] px-4 rounded-[8px] border text-[14px] font-medium flex items-center gap-2 cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] ${
                   filters.color !== 'all'
-                    ? 'bg-[var(--surface-card)] text-[var(--maroon-700)] border-[var(--maroon-700)] font-semibold'
+                    ? 'bg-[var(--surface-card)] text-[var(--gold-text)] border-[var(--maroon-700)] font-semibold'
                     : 'bg-[var(--surface-card)] text-[var(--text-strong)] hover:bg-[var(--surface-page)] border-[var(--line)]'
                 }`}
               >
@@ -333,7 +333,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                           setOpenDropdown(null);
                         }}
                         className={`w-full p-2 rounded-md flex items-center justify-between text-left rtl:text-right text-[13px] cursor-pointer ${
-                          filters.color === c.hex ? 'bg-[var(--surface-lavender)] font-semibold text-[var(--maroon-700)]' : 'hover:bg-[var(--surface-page)] text-[var(--text-strong)]'
+                          filters.color === c.hex ? 'bg-[var(--surface-lavender)] font-semibold text-[var(--gold-text)]' : 'hover:bg-[var(--surface-page)] text-[var(--text-strong)]'
                         }`}
                       >
                         <div className="flex items-center gap-2.5">
@@ -343,7 +343,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                           />
                           <span>{language === 'ar' ? c.nameAr : c.nameEn}</span>
                         </div>
-                        {filters.color === c.hex && <Check className="w-4 h-4 text-[var(--maroon-700)]" />}
+                        {filters.color === c.hex && <Check className="w-4 h-4 text-[var(--gold-text)]" />}
                       </button>
                     ))}
                   </div>
@@ -360,7 +360,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
               aria-expanded={openDropdown === 'price'}
               className={`h-[44px] px-4 rounded-[8px] border text-[14px] font-medium flex items-center gap-2 cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] ${
                 filters.maxPrice < maxCatalogPrice
-                  ? 'bg-[var(--surface-card)] text-[var(--maroon-700)] border-[var(--maroon-700)] font-semibold'
+                  ? 'bg-[var(--surface-card)] text-[var(--gold-text)] border-[var(--maroon-700)] font-semibold'
                   : 'bg-[var(--surface-card)] text-[var(--text-strong)] hover:bg-[var(--surface-page)] border-[var(--line)]'
               }`}
             >
@@ -379,7 +379,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                   <span className="text-[12px] font-bold text-[var(--text-muted)]">
                     {language === 'ar' ? 'الحد الأقصى للسعر' : 'Max Price Range'}
                   </span>
-                  <span className="text-[14px] font-bold text-[var(--maroon-700)] tabular-nums">
+                  <span className="text-[14px] font-bold text-[var(--gold-text)] tabular-nums">
                     {formatBHD(localPriceMax)}
                   </span>
                 </div>
@@ -425,7 +425,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                 aria-expanded={openDropdown === 'fabric'}
                 className={`h-[44px] px-4 rounded-[8px] border text-[14px] font-medium flex items-center gap-2 cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] ${
                   filters.fabric !== 'all'
-                    ? 'bg-[var(--surface-card)] text-[var(--maroon-700)] border-[var(--maroon-700)] font-semibold'
+                    ? 'bg-[var(--surface-card)] text-[var(--gold-text)] border-[var(--maroon-700)] font-semibold'
                     : 'bg-[var(--surface-card)] text-[var(--text-strong)] hover:bg-[var(--surface-page)] border-[var(--line)]'
                 }`}
               >
@@ -444,11 +444,11 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                       setOpenDropdown(null);
                     }}
                     className={`w-full text-left rtl:text-right px-3 py-2 text-[13px] rounded-md flex items-center justify-between cursor-pointer ${
-                      filters.fabric === 'all' ? 'bg-[var(--surface-lavender)] font-semibold text-[var(--maroon-700)]' : 'hover:bg-[var(--surface-page)] text-[var(--text-strong)]'
+                      filters.fabric === 'all' ? 'bg-[var(--surface-lavender)] font-semibold text-[var(--gold-text)]' : 'hover:bg-[var(--surface-page)] text-[var(--text-strong)]'
                     }`}
                   >
                     <span>{language === 'ar' ? 'جميع الأقمشة' : 'All Fabrics'}</span>
-                    {filters.fabric === 'all' && <Check className="w-4 h-4 text-[var(--maroon-700)]" />}
+                    {filters.fabric === 'all' && <Check className="w-4 h-4 text-[var(--gold-text)]" />}
                   </button>
 
                   {availableFabrics.map((f) => (
@@ -460,11 +460,11 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                         setOpenDropdown(null);
                       }}
                       className={`w-full text-left rtl:text-right px-3 py-2 text-[13px] rounded-md flex items-center justify-between cursor-pointer ${
-                        filters.fabric === f.id ? 'bg-[var(--surface-lavender)] font-semibold text-[var(--maroon-700)]' : 'hover:bg-[var(--surface-page)] text-[var(--text-strong)]'
+                        filters.fabric === f.id ? 'bg-[var(--surface-lavender)] font-semibold text-[var(--gold-text)]' : 'hover:bg-[var(--surface-page)] text-[var(--text-strong)]'
                       }`}
                     >
                       <span>{language === 'ar' ? f.nameAr : f.nameEn}</span>
-                      {filters.fabric === f.id && <Check className="w-4 h-4 text-[var(--maroon-700)]" />}
+                      {filters.fabric === f.id && <Check className="w-4 h-4 text-[var(--gold-text)]" />}
                     </button>
                   ))}
                 </div>
@@ -481,7 +481,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
             onClick={() => setIsMobileSheetOpen(true)}
             className="h-[44px] px-4 rounded-[8px] bg-[var(--surface-card)] border border-[var(--line)] text-[14px] font-semibold text-[var(--text-strong)] flex items-center gap-2 shadow-xs cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
           >
-            <SlidersHorizontal className="w-4 h-4 text-[var(--maroon-700)]" />
+            <SlidersHorizontal className="w-4 h-4 text-[var(--gold-text)]" />
             <span>{language === 'ar' ? 'تصفية المنتجات' : 'Filters'}</span>
             {activeChips.length > 0 && (
               <span className="w-5 h-5 rounded-full bg-[var(--maroon-700)] text-[var(--text-on-maroon)] text-[11px] font-bold flex items-center justify-center">
@@ -532,11 +532,11 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                       setOpenDropdown(null);
                     }}
                     className={`w-full text-left rtl:text-right px-3 py-2 text-[13px] rounded-md flex items-center justify-between cursor-pointer ${
-                      filters.sort === opt.id ? 'bg-[var(--surface-lavender)] font-semibold text-[var(--maroon-700)]' : 'hover:bg-[var(--surface-page)] text-[var(--text-strong)]'
+                      filters.sort === opt.id ? 'bg-[var(--surface-lavender)] font-semibold text-[var(--gold-text)]' : 'hover:bg-[var(--surface-page)] text-[var(--text-strong)]'
                     }`}
                   >
                     <span>{language === 'ar' ? opt.labelAr : language === 'ru' ? opt.labelRu : language === 'fr' ? opt.labelFr : opt.labelEn}</span>
-                    {filters.sort === opt.id && <Check className="w-4 h-4 text-[var(--maroon-700)]" />}
+                    {filters.sort === opt.id && <Check className="w-4 h-4 text-[var(--gold-text)]" />}
                   </button>
                 ))}
               </div>
@@ -588,15 +588,15 @@ export const FilterBar: React.FC<FilterBarProps> = ({
           >
             <div className="flex items-center justify-between pb-3 border-b border-[var(--line)]">
               <div className="flex items-center gap-2">
-                <SlidersHorizontal className="w-5 h-5 text-[var(--maroon-700)]" />
-                <h3 className="font-serif text-lg font-bold text-[var(--maroon-700)]">
+                <SlidersHorizontal className="w-5 h-5 text-[var(--gold-text)]" />
+                <h3 className="font-serif text-lg font-bold text-[var(--gold-text)]">
                   {language === 'ar' ? 'تصفية المنتجات' : 'Filter Products'}
                 </h3>
               </div>
               <button
                 type="button"
                 onClick={() => setIsMobileSheetOpen(false)}
-                className="p-1.5 rounded-full text-[var(--text-muted)] hover:text-[var(--maroon-700)] cursor-pointer"
+                className="p-1.5 rounded-full text-[var(--text-muted)] hover:text-[var(--gold-text)] cursor-pointer"
                 aria-label="Close filters"
               >
                 <X className="w-5 h-5" />
@@ -671,7 +671,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                         onClick={() => onFilterChange({ color: filters.color === c.hex ? 'all' : c.hex })}
                         className={`h-9 px-3 rounded-[var(--radius-pill)] text-[13px] font-medium border flex items-center gap-2 cursor-pointer ${
                           filters.color === c.hex
-                            ? 'bg-[var(--surface-card)] text-[var(--maroon-700)] border-[var(--maroon-700)] font-bold'
+                            ? 'bg-[var(--surface-card)] text-[var(--gold-text)] border-[var(--maroon-700)] font-bold'
                             : 'bg-[var(--surface-card)] text-[var(--text-strong)] border-[var(--line)] hover:bg-[var(--surface-page)]'
                         }`}
                       >
@@ -717,7 +717,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                   <label className="text-[13px] font-bold text-[var(--text-strong)] uppercase tracking-wider">
                     {language === 'ar' ? 'الحد الأقصى للسعر' : 'Max Price'}
                   </label>
-                  <span className="text-[14px] font-bold text-[var(--maroon-700)] tabular-nums">
+                  <span className="text-[14px] font-bold text-[var(--gold-text)] tabular-nums">
                     {formatBHD(localPriceMax)}
                   </span>
                 </div>

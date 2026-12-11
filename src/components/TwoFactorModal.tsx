@@ -89,7 +89,7 @@ export const TwoFactorModal: React.FC<TwoFactorModalProps> = ({
           {step === 1 ? (
             <div className="space-y-4">
               <div className="p-4 bg-[var(--surface-champagne)] rounded-xs border border-[var(--line)] space-y-2">
-                <p className="font-semibold text-sm text-[var(--maroon-700)]">
+                <p className="font-semibold text-sm text-[var(--gold-text)]">
                   {isAr ? 'حماية إضافية لحسابك البوتيكي' : 'Add an Extra Layer of Boutique Security'}
                 </p>
                 <p className="text-[var(--text-body)] leading-relaxed">
@@ -150,7 +150,7 @@ export const TwoFactorModal: React.FC<TwoFactorModalProps> = ({
                     <button
                       type="button"
                       onClick={handleCopySecret}
-                      className="p-1 hover:bg-[var(--surface-champagne)] rounded-xs text-[var(--text-muted)] hover:text-[var(--maroon-700)] cursor-pointer"
+                      className="p-1 hover:bg-[var(--surface-champagne)] rounded-xs text-[var(--text-muted)] hover:text-[var(--gold-text)] cursor-pointer"
                       title="Copy Key"
                     >
                       {copiedSecret ? <Check className="w-4 h-4 text-[var(--status-success)]" /> : <Copy className="w-4 h-4" />}
@@ -169,7 +169,7 @@ export const TwoFactorModal: React.FC<TwoFactorModalProps> = ({
                   <button
                     type="button"
                     onClick={handleCopyCodes}
-                    className="text-[11px] text-[var(--maroon-700)] hover:text-[var(--maroon-600)] flex items-center gap-1 font-semibold cursor-pointer"
+                    className="text-[11px] text-[var(--gold-text)] hover:text-[var(--gold-text)] flex items-center gap-1 font-semibold cursor-pointer"
                   >
                     {copiedCodes ? <Check className="w-3.5 h-3.5 text-[var(--status-success)]" /> : <Copy className="w-3.5 h-3.5" />}
                     <span>{copiedCodes ? (isAr ? 'تم النسخ!' : 'Copied!') : (isAr ? 'نسخ الرموز' : 'Copy All')}</span>

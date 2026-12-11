@@ -124,7 +124,7 @@ export const OrderConfirmationPage: React.FC<OrderConfirmationPageProps> = ({
             <span className="text-xs font-semibold uppercase tracking-widest text-[var(--gold-text)] gold-text-rtl-weight">
               {language === 'ar' ? 'تم تأكيد طلبك بنجاح' : 'Order Successfully Placed'}
             </span>
-            <h1 className="font-heading text-3xl sm:text-4xl font-semibold text-[var(--maroon-700)]">
+            <h1 className="font-heading text-3xl sm:text-4xl font-semibold text-[var(--gold-text)]">
               {t.orderConfirmation.thankYou}
             </h1>
             <p className="text-sm text-[var(--text-body)] max-w-lg mx-auto leading-relaxed">
@@ -140,10 +140,10 @@ export const OrderConfirmationPage: React.FC<OrderConfirmationPageProps> = ({
               <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-[var(--line)] gap-3">
                 <div className="flex items-center gap-3">
                   <div className="p-2 bg-[var(--surface-card)] rounded-xs border border-[var(--gold-decor)]">
-                    <Truck className="w-6 h-6 text-[var(--maroon-700)]" />
+                    <Truck className="w-6 h-6 text-[var(--gold-text)]" />
                   </div>
                   <div>
-                    <h3 className="font-heading text-lg sm:text-xl font-bold text-[var(--maroon-700)]">
+                    <h3 className="font-heading text-lg sm:text-xl font-bold text-[var(--gold-text)]">
                       {t.checkout.payOnDelivery}
                     </h3>
                     <p className="text-xs text-[var(--text-body)]">
@@ -159,7 +159,7 @@ export const OrderConfirmationPage: React.FC<OrderConfirmationPageProps> = ({
                       {language === 'ar' ? 'تم تأكيد الدفع (مدفوع)' : 'Payment Confirmed & Verified'}
                     </span>
                   ) : (
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[var(--surface-card)] text-[var(--maroon-700)] text-xs font-bold rounded-[var(--radius-pill)] border border-[var(--gold-decor)]">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[var(--surface-card)] text-[var(--gold-text)] text-xs font-bold rounded-[var(--radius-pill)] border border-[var(--gold-decor)]">
                       <Clock className="w-3.5 h-3.5 text-[var(--gold-text)]" />
                       {language === 'ar' ? 'بانتظار السداد عند الاستلام' : 'Pending Payment on Arrival'}
                     </span>
@@ -184,7 +184,7 @@ export const OrderConfirmationPage: React.FC<OrderConfirmationPageProps> = ({
                   <div className="bg-[var(--surface-card)] p-4 rounded-[var(--radius-card)] border border-[var(--gold-decor)] flex items-center justify-between shadow-xs">
                     <div>
                       <span className="text-[10px] text-[var(--gold-text)] font-mono block">OFFICIAL PIN</span>
-                      <span className="font-mono text-3xl sm:text-4xl font-extrabold tracking-widest text-[var(--maroon-900)] tabular-nums select-all">
+                      <span className="font-mono text-3xl sm:text-4xl font-extrabold tracking-widest text-[var(--gold-text)] tabular-nums select-all">
                         {order.deliveryVerificationCode || '------'}
                       </span>
                     </div>
@@ -192,7 +192,7 @@ export const OrderConfirmationPage: React.FC<OrderConfirmationPageProps> = ({
                     <button
                       type="button"
                       onClick={handleCopyCode}
-                      className="px-3.5 py-2 bg-[var(--surface-champagne)] hover:bg-[var(--gold-soft)] text-[var(--maroon-700)] border border-[var(--line)] text-xs font-semibold uppercase tracking-wider rounded-[var(--radius-pill)] flex items-center gap-1.5 transition-colors cursor-pointer"
+                      className="px-3.5 py-2 bg-[var(--surface-champagne)] hover:bg-[var(--gold-soft)] text-[var(--gold-text)] border border-[var(--line)] text-xs font-semibold uppercase tracking-wider rounded-[var(--radius-pill)] flex items-center gap-1.5 transition-colors cursor-pointer"
                       title="Copy 6-digit code"
                     >
                       {copiedCode ? <Check className="w-3.5 h-3.5 text-[var(--status-success)]" /> : <Copy className="w-3.5 h-3.5" />}
@@ -229,7 +229,7 @@ export const OrderConfirmationPage: React.FC<OrderConfirmationPageProps> = ({
 
                 {/* QR Code Container */}
                 <div className="md:col-span-5 flex flex-col items-center justify-center p-4 bg-[var(--surface-card)] rounded-[var(--radius-card)] border border-[var(--line)] shadow-xs text-center space-y-2">
-                  <span className="text-xs font-semibold text-[var(--maroon-700)] uppercase tracking-wider">
+                  <span className="text-xs font-semibold text-[var(--gold-text)] uppercase tracking-wider">
                     {t.checkout.qrCodeVerification}
                   </span>
                   
@@ -252,7 +252,7 @@ export const OrderConfirmationPage: React.FC<OrderConfirmationPageProps> = ({
           {/* Order Status Timeline */}
           <div className="pt-6 pb-4 border-y border-[var(--line)] max-w-2xl mx-auto">
             <h3 className="text-xs font-semibold uppercase tracking-wider text-[var(--text-strong)] mb-6">
-              {t.orderConfirmation.orderStatus}: <span className="text-[var(--maroon-700)] font-bold">{order.orderStatus}</span>
+              {t.orderConfirmation.orderStatus}: <span className="text-[var(--gold-text)] font-bold">{order.orderStatus}</span>
             </h3>
 
             <div className="relative flex justify-between items-center">
@@ -321,7 +321,7 @@ export const OrderConfirmationPage: React.FC<OrderConfirmationPageProps> = ({
               <p className="font-mono text-[11px] text-[var(--text-muted)] truncate">
                 ID: {order.paymentTransactionId}
               </p>
-              <p className="font-bold text-[var(--maroon-700)] text-sm tabular-nums pt-1">
+              <p className="font-bold text-[var(--gold-text)] text-sm tabular-nums pt-1">
                 {formatBHD(order.total)}
               </p>
             </div>
@@ -333,11 +333,11 @@ export const OrderConfirmationPage: React.FC<OrderConfirmationPageProps> = ({
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[var(--line)] pb-3">
               <div className="flex items-center gap-3">
                 <div className="p-2.5 bg-[var(--surface-card)] rounded-xs border border-[var(--gold-decor)] shadow-xs">
-                  <FileText className="w-6 h-6 text-[var(--maroon-700)]" />
+                  <FileText className="w-6 h-6 text-[var(--gold-text)]" />
                 </div>
                 <div>
                   <div className="flex items-center gap-2 flex-wrap">
-                    <h3 className="font-heading text-base font-bold text-[var(--maroon-700)]">
+                    <h3 className="font-heading text-base font-bold text-[var(--gold-text)]">
                       {language === 'ar' ? 'إيصال الشراء المعتمد من ماي فاتورة' : 'Official MyFatoorah Purchase Receipt'}
                     </h3>
                     <span className="text-[10px] font-mono bg-[var(--maroon-700)] text-[var(--text-on-maroon)] px-2 py-0.5 rounded-[var(--radius-pill)] font-bold">
@@ -366,7 +366,7 @@ export const OrderConfirmationPage: React.FC<OrderConfirmationPageProps> = ({
                   <span className="font-semibold text-[var(--text-strong)]">
                     {language === 'ar' ? 'إرسال الإيصال إلى:' : 'Receipt Dispatched To:'}
                   </span>
-                  <span className="font-mono text-[var(--maroon-700)] font-bold">
+                  <span className="font-mono text-[var(--gold-text)] font-bold">
                     {order.customerEmail}
                   </span>
                   <span className="text-[var(--text-muted)]">· {order.customerPhone}</span>
@@ -397,7 +397,7 @@ export const OrderConfirmationPage: React.FC<OrderConfirmationPageProps> = ({
                   type="button"
                   onClick={handleQuickSendReceipt}
                   disabled={isResendingReceipt}
-                  className="w-full sm:w-auto px-4 py-2.5 bg-[var(--surface-card)] border border-[var(--line)] hover:border-[var(--maroon-700)] text-[var(--maroon-700)] text-xs font-semibold rounded-[var(--radius-pill)] shadow-xs flex items-center justify-center gap-1.5 transition-colors cursor-pointer disabled:opacity-50"
+                  className="w-full sm:w-auto px-4 py-2.5 bg-[var(--surface-card)] border border-[var(--line)] hover:border-[var(--maroon-700)] text-[var(--gold-text)] text-xs font-semibold rounded-[var(--radius-pill)] shadow-xs flex items-center justify-center gap-1.5 transition-colors cursor-pointer disabled:opacity-50"
                 >
                   <Send className="w-3.5 h-3.5" />
                   <span>{isResendingReceipt ? (language === 'ar' ? 'جارٍ الإرسال...' : 'Sending...') : (language === 'ar' ? 'إعادة الإرسال' : 'Resend Receipt')}</span>
@@ -417,7 +417,7 @@ export const OrderConfirmationPage: React.FC<OrderConfirmationPageProps> = ({
 
             <button
               onClick={() => setIsReceiptModalOpen(true)}
-              className="w-full sm:w-auto px-6 py-3.5 bg-[var(--surface-champagne)] border border-[var(--gold-decor)] hover:bg-[var(--gold-soft)] text-[var(--maroon-700)] text-xs font-semibold uppercase tracking-wider rounded-[var(--radius-pill)] transition-colors flex items-center justify-center gap-2 shadow-xs cursor-pointer"
+              className="w-full sm:w-auto px-6 py-3.5 bg-[var(--surface-champagne)] border border-[var(--gold-decor)] hover:bg-[var(--gold-soft)] text-[var(--gold-text)] text-xs font-semibold uppercase tracking-wider rounded-[var(--radius-pill)] transition-colors flex items-center justify-center gap-2 shadow-xs cursor-pointer"
               title="View, Print or Dispatch Purchase Receipt"
             >
               <FileText className="w-4 h-4" />
@@ -426,7 +426,7 @@ export const OrderConfirmationPage: React.FC<OrderConfirmationPageProps> = ({
 
             <button
               onClick={() => onTrackOrder(order)}
-              className="w-full sm:w-auto px-6 py-3.5 bg-[var(--surface-card)] border border-[var(--line)] hover:border-[var(--maroon-700)] text-[var(--maroon-700)] text-xs font-semibold uppercase tracking-wider rounded-[var(--radius-pill)] transition-colors cursor-pointer"
+              className="w-full sm:w-auto px-6 py-3.5 bg-[var(--surface-card)] border border-[var(--line)] hover:border-[var(--maroon-700)] text-[var(--gold-text)] text-xs font-semibold uppercase tracking-wider rounded-[var(--radius-pill)] transition-colors cursor-pointer"
             >
               {t.orderConfirmation.trackOrder}
             </button>

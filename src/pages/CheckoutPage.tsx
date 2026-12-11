@@ -358,7 +358,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
           <span className="text-xs font-semibold uppercase tracking-widest text-[var(--gold-text)] gold-text-rtl-weight">
             {language === 'ar' ? 'البحرين · الدفع الآمن والمشفر' : 'The Deluxe Bedtime Store · Secure Checkout'}
           </span>
-          <h1 className="font-heading text-3xl font-semibold text-[var(--maroon-700)]">
+          <h1 className="font-heading text-3xl font-semibold text-[var(--gold-text)]">
             {t.checkout.title}
           </h1>
         </div>
@@ -373,7 +373,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
               <div className="bg-[var(--surface-card)] p-6 sm:p-8 rounded-[var(--radius-card)] border border-[var(--line)] shadow-xs space-y-4">
                 <div className="flex items-center gap-2 border-b border-[var(--line)] pb-3">
                   <span className="w-6 h-6 rounded-full bg-[var(--maroon-700)] text-[var(--text-on-maroon)] text-xs font-bold flex items-center justify-center">1</span>
-                  <h2 className="font-heading text-lg font-semibold text-[var(--maroon-700)]">
+                  <h2 className="font-heading text-lg font-semibold text-[var(--gold-text)]">
                     {t.checkout.step1Title}
                   </h2>
                 </div>
@@ -386,7 +386,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                       </div>
                       <div className="space-y-1">
                         <div className="flex items-center gap-2">
-                          <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 bg-[var(--gold-decor)] text-[var(--maroon-900)] rounded-xs">
+                          <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 bg-[var(--gold-decor)] text-[var(--text-strong)] rounded-xs">
                             {language === 'ar' ? 'مطلوب إنشاء حساب' : 'Account Required'}
                           </span>
                         </div>
@@ -411,7 +411,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                       <button
                         type="button"
                         onClick={() => openAuthModal('signin')}
-                        className="px-4 py-2.5 bg-white/10 hover:bg-[var(--surface-card)] text-[var(--text-on-maroon)] hover:text-[var(--maroon-700)] text-xs font-semibold rounded-[var(--radius-pill)] transition-colors cursor-pointer"
+                        className="px-4 py-2.5 bg-white/10 hover:bg-[var(--surface-card)] text-[var(--text-on-maroon)] hover:text-[var(--gold-text)] text-xs font-semibold rounded-[var(--radius-pill)] transition-colors cursor-pointer"
                       >
                         {language === 'ar' ? 'لديكِ حساب بالفعل؟ تسجيل الدخول' : 'Already have an account? Sign In'}
                       </button>
@@ -511,7 +511,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
               <div className="bg-[var(--surface-card)] p-5 sm:p-8 rounded-[var(--radius-card)] border border-[var(--line)] shadow-xs space-y-4">
                 <div className="flex items-center gap-2 border-b border-[var(--line)] pb-3">
                   <span className="w-6 h-6 rounded-full bg-[var(--maroon-700)] text-[var(--text-on-maroon)] text-xs font-bold flex items-center justify-center">2</span>
-                  <h2 className="font-heading text-lg font-semibold text-[var(--maroon-700)]">
+                  <h2 className="font-heading text-lg font-semibold text-[var(--gold-text)]">
                     {t.checkout.step2Title}
                   </h2>
                 </div>
@@ -672,7 +672,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                     <label
                       className={`min-h-[48px] p-3 rounded-lg border cursor-pointer flex items-center justify-between transition-colors ${
                         shippingOption === 'standard'
-                          ? 'bg-[var(--surface-champagne)] border-[var(--maroon-700)] font-semibold text-[var(--maroon-700)]'
+                          ? 'bg-[var(--surface-champagne)] border-[var(--maroon-700)] font-semibold text-[var(--gold-text)]'
                           : 'bg-[var(--surface-card)] border-[var(--line)] text-[var(--text-body)]'
                       }`}
                     >
@@ -698,7 +698,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                     <label
                       className={`min-h-[48px] p-3 rounded-lg border cursor-pointer flex items-center justify-between transition-colors ${
                         shippingOption === 'express'
-                          ? 'bg-[var(--surface-champagne)] border-[var(--maroon-700)] font-semibold text-[var(--maroon-700)]'
+                          ? 'bg-[var(--surface-champagne)] border-[var(--maroon-700)] font-semibold text-[var(--gold-text)]'
                           : 'bg-[var(--surface-card)] border-[var(--line)] text-[var(--text-body)]'
                       }`}
                     >
@@ -722,7 +722,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
               <div className="bg-[var(--surface-card)] p-6 sm:p-8 rounded-[var(--radius-card)] border border-[var(--line)] shadow-xs space-y-5">
                 <div className="flex items-center gap-2 border-b border-[var(--line)] pb-3">
                   <span className="w-6 h-6 rounded-full bg-[var(--maroon-700)] text-[var(--text-on-maroon)] text-xs font-bold flex items-center justify-center">3</span>
-                  <h2 className="font-heading text-lg font-semibold text-[var(--maroon-700)]">
+                  <h2 className="font-heading text-lg font-semibold text-[var(--gold-text)]">
                     {t.checkout.step3Title}
                   </h2>
                 </div>
@@ -739,7 +739,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                         : 'border-[var(--line)] bg-[var(--surface-card)] hover:bg-[var(--surface-page)]'
                     }`}
                   >
-                    <div className="font-black italic text-xs text-[var(--maroon-700)]">VISA / MC</div>
+                    <div className="font-black italic text-xs text-[var(--gold-text)]">VISA / MC</div>
                     <span className="text-[10px] text-[var(--text-muted)] mt-1 block">
                       {language === 'ar' ? 'بطاقة الائتمان' : 'Card'}
                     </span>
@@ -755,7 +755,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                         : 'border-[var(--line)] bg-[var(--surface-card)] hover:bg-[var(--surface-page)]'
                     }`}
                   >
-                    <div className="font-bold text-xs text-[var(--maroon-700)] flex items-center justify-center gap-1">
+                    <div className="font-bold text-xs text-[var(--gold-text)] flex items-center justify-center gap-1">
                       <Truck className="w-3.5 h-3.5" />
                       <span>POD</span>
                     </div>
@@ -771,8 +771,8 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                   {paymentMethod === 'pay_on_delivery' && (
                     <div className="space-y-3">
                       <div className="flex items-start gap-3">
-                        <div className="p-2.5 bg-[var(--surface-card)] rounded-lg border border-[var(--line)] shadow-xs text-[var(--maroon-700)]">
-                          <Truck className="w-8 h-8 text-[var(--maroon-700)]" />
+                        <div className="p-2.5 bg-[var(--surface-card)] rounded-lg border border-[var(--line)] shadow-xs text-[var(--gold-text)]">
+                          <Truck className="w-8 h-8 text-[var(--gold-text)]" />
                         </div>
                         <div className="space-y-1">
                           <p className="text-xs font-semibold text-[var(--text-strong)]">
@@ -920,7 +920,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
             <div className="lg:col-span-5 space-y-6">
               <div className="bg-[var(--surface-card)] p-6 sm:p-8 rounded-[var(--radius-card)] border border-[var(--line)] shadow-xs space-y-6 sticky top-28">
                 
-                <h2 className="font-heading text-xl font-semibold text-[var(--maroon-700)] border-b border-[var(--line)] pb-3">
+                <h2 className="font-heading text-xl font-semibold text-[var(--gold-text)] border-b border-[var(--line)] pb-3">
                   {t.orderConfirmation.orderSummary} ({cart.length})
                 </h2>
 
@@ -958,7 +958,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                   </div>
 
                   {discount > 0 && (
-                    <div className="flex justify-between text-[var(--maroon-700)]">
+                    <div className="flex justify-between text-[var(--gold-text)]">
                       <span>{t.cart.discount} ({appliedCoupon?.code})</span>
                       <span className="font-bold tabular-nums">-{formatBHD(discount)}</span>
                     </div>
@@ -979,7 +979,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
 
                   <div className="pt-3 border-t border-[var(--line)] flex justify-between text-base font-bold text-[var(--text-strong)]">
                     <span>{t.cart.total}</span>
-                    <span className="text-xl text-[var(--maroon-700)] tabular-nums">{formatBHD(total)}</span>
+                    <span className="text-xl text-[var(--gold-text)] tabular-nums">{formatBHD(total)}</span>
                   </div>
                 </div>
 
@@ -1050,7 +1050,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                 <button
                   type="button"
                   onClick={onBackToCart}
-                  className="w-full text-center text-xs text-[var(--text-muted)] hover:text-[var(--maroon-700)] underline cursor-pointer"
+                  className="w-full text-center text-xs text-[var(--text-muted)] hover:text-[var(--gold-text)] underline cursor-pointer"
                 >
                   {t.cart.continueShopping}
                 </button>

@@ -23,7 +23,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({
           <span className="text-xs font-semibold uppercase tracking-widest text-[var(--gold-text)] gold-text-rtl-weight">
             {language === 'ar' ? 'مملكة البحرين · الشفافية والأمان' : 'Kingdom of Bahrain · Transparency'}
           </span>
-          <h1 className="font-heading text-3xl font-semibold text-[var(--maroon-700)]">
+          <h1 className="font-heading text-3xl font-semibold text-[var(--gold-text)]">
             {language === 'ar' ? 'السياسات والشروط الرسمية' : 'Store Policies & Terms'}
           </h1>
         </div>
@@ -44,7 +44,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({
                 onClick={() => setActiveSection(tab.id as any)}
                 className={`py-3 px-5 text-xs font-semibold uppercase tracking-wider rounded-t-xs transition-all flex items-center gap-2 whitespace-nowrap cursor-pointer ${
                   isSelected
-                    ? 'bg-[var(--surface-card)] text-[var(--maroon-700)] border-t-2 border-[var(--maroon-700)] shadow-xs font-bold'
+                    ? 'bg-[var(--surface-card)] text-[var(--gold-text)] border-t-2 border-[var(--maroon-700)] shadow-xs font-bold'
                     : 'bg-[var(--surface-champagne)] text-[var(--text-body)] hover:bg-[var(--surface-card)]'
                 }`}
               >
@@ -60,7 +60,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({
           
           {activeSection === 'shipping' && (
             <div className="space-y-4">
-              <h2 className="font-heading text-2xl font-semibold text-[var(--maroon-700)]">
+              <h2 className="font-heading text-2xl font-semibold text-[var(--gold-text)]">
                 {language === 'ar' ? 'سياسة الشحن والتوصيل في مملكة البحرين' : 'Bahrain Shipping Policy'}
               </h2>
               <p>
@@ -78,7 +78,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({
 
           {activeSection === 'refund' && (
             <div className="space-y-4">
-              <h2 className="font-heading text-2xl font-semibold text-[var(--maroon-700)]">
+              <h2 className="font-heading text-2xl font-semibold text-[var(--gold-text)]">
                 {language === 'ar' ? 'سياسة الاستبدال والاسترجاع' : 'Refund & Returns Policy'}
               </h2>
               <p>
@@ -96,7 +96,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({
 
           {activeSection === 'privacy' && (
             <div className="space-y-4">
-              <h2 className="font-heading text-2xl font-semibold text-[var(--maroon-700)]">
+              <h2 className="font-heading text-2xl font-semibold text-[var(--gold-text)]">
                 {language === 'ar' ? 'سياسة الخصوصية وحماية البيانات' : 'Privacy & Data Protection'}
               </h2>
               <p>
@@ -109,7 +109,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({
 
           {activeSection === 'terms' && (
             <div className="space-y-4">
-              <h2 className="font-heading text-2xl font-semibold text-[var(--maroon-700)]">
+              <h2 className="font-heading text-2xl font-semibold text-[var(--gold-text)]">
                 {language === 'ar' ? 'الشروط والأحكام' : 'Terms & Conditions'}
               </h2>
               <p>

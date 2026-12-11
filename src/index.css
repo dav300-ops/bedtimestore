@@ -26,7 +26,7 @@
   --color-primary: var(--maroon-700);
   --color-primary-hover: var(--maroon-600);
   --color-gold-light: var(--surface-champagne);
-  --color-heading: var(--maroon-700);
+  --color-heading: var(--gold-text);
   --color-text: var(--text-strong);
   --color-text-secondary: var(--text-body);
   --color-text-muted: var(--text-muted);
@@ -68,7 +68,7 @@
   --color-primary: var(--maroon-700);
   --color-primary-hover: var(--maroon-600);
   --color-gold-light: var(--surface-champagne);
-  --color-heading: var(--maroon-700);
+  --color-heading: var(--gold-text);
   --color-text: var(--text-strong);
   --color-text-secondary: var(--text-body);
   --color-text-muted: var(--text-muted);
@@ -92,7 +92,7 @@
   --bg-surface: var(--surface-card);
   --bg-alt: var(--surface-champagne);
   --text-primary: var(--text-strong);
-  --text-heading: var(--maroon-700);
+  --text-heading: var(--gold-text);
   --cta-bg: var(--maroon-700);
   --cta-text: var(--text-on-maroon);
   --accent: var(--gold-text);
