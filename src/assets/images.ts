@@ -3,7 +3,7 @@
  * Don't forget to copy the pics into  /public/images/
  */
 
-import heroBurgundyRobe from './images/luxury_burgundy_robe_1793913301296.jpg';
+import heroBurgundyRobe from './images/white-night.jpeg';
 
 export const HERO_IMAGE = heroBurgundyRobe;
 export const SILK_PJ_IMAGE = '/images/product_silk_pj_set.jpeg';

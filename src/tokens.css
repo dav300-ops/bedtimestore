@@ -1,9 +1,9 @@
 :root {
   /* Surfaces */
-  --surface-page:      #FBF7EF; /* ivory: main background */
+  --surface-page:      #e6bafd; /* ivory: main background */
   --surface-lavender:  #F1E9F6; /* soft lavender: menu, filter bar, alt panels */
   --surface-champagne: #F7F0E1; /* gold tint: highlight bands, announcement bar */
-  --surface-card:      #FFFFFF; /* elevated product & content cards */
+  --surface-card:      #ffffff; /* elevated product & content cards */
   --surface-blush:     #FBE9EA; /* red tint: sale/error/low-stock backgrounds */
 
   /* Brand maroon */
