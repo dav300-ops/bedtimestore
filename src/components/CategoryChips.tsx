@@ -50,7 +50,7 @@ export const CategoryChips: React.FC<CategoryChipsProps> = ({
               className={`h-[44px] rounded-[var(--radius-pill)] px-[18px] text-[14px] whitespace-nowrap shrink-0 transition-all duration-150 flex items-center justify-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] focus-visible:ring-offset-2 ${
                 isActive
                   ? 'bg-[var(--maroon-700)] text-[var(--text-on-maroon)] font-semibold shadow-xs border border-[var(--maroon-700)]'
-                  : 'bg-[var(--surface-card)] text-[var(--maroon-700)] font-normal hover:bg-[var(--surface-page)] hover:border-[var(--maroon-700)] border border-[var(--line)]'
+                  : 'bg-[var(--surface-card)] text-[var(--gold-text)] font-normal hover:bg-[var(--surface-page)] hover:border-[var(--maroon-700)] border border-[var(--line)]'
               }`}
             >
               {label}

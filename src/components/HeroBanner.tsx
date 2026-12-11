@@ -65,7 +65,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onShopClick }) => {
       style={{
         backgroundColor: 'var(--surface-page)',
         backgroundImage:
-          'radial-gradient(ellipse at 80% 20%, var(--gold-soft) 0%, transparent 50%), linear-gradient(to bottom, var(--surface-page) 0%, var(--surface-champagne) 100%)',
+          'radial-gradient(ellipse at 80% 20%, var(--gold-soft) 0%, transparent 48%), linear-gradient(to bottom, var(--surface-page) 0%, var(--surface-lavender) 100%)',
       }}
     >
       <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 lg:py-12">
@@ -83,7 +83,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onShopClick }) => {
 
             {/* Serif Hero Headline */}
             <h1
-              className="font-serif leading-[1.08] tracking-tight select-none text-balance text-[var(--maroon-700)]"
+              className="font-serif leading-[1.08] tracking-tight select-none text-balance text-[var(--gold-text)]"
               style={{ fontFamily: 'var(--font-heading)' }}
             >
               <span className="block text-[34px] sm:text-5xl lg:text-[60px] font-medium">
@@ -134,7 +134,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onShopClick }) => {
               <div className="border-y border-[var(--gold-decor)]/50 py-2.5 flex items-center justify-around text-center">
                 <div className="px-3">
                   <p
-                    className="font-serif text-[13px] font-semibold tracking-wide text-[var(--maroon-700)] leading-tight"
+                    className="font-serif text-[13px] font-semibold tracking-wide text-[var(--gold-text)] leading-tight"
                     style={{ fontFamily: 'var(--font-heading)' }}
                   >
                     100% Grade 6A
@@ -154,7 +154,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onShopClick }) => {
 
                 <div className="px-3">
                   <p
-                    className="font-serif text-[13px] font-semibold tracking-wide text-[var(--maroon-700)] leading-tight"
+                    className="font-serif text-[13px] font-semibold tracking-wide text-[var(--gold-text)] leading-tight"
                     style={{ fontFamily: 'var(--font-heading)' }}
                   >
                     Express 24h

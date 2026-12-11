@@ -28,7 +28,7 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({ onSelectCategory }) 
             {language === 'ar' ? 'تشكيلات متجر وقت النوم' : 'The Signature Edit'}
           </span>
           <h2 
-            className="font-heading text-3xl sm:text-4xl font-semibold text-[var(--maroon-700)]"
+            className="font-heading text-3xl sm:text-4xl font-semibold text-[var(--gold-text)]"
           >
             {t.categories.title}
           </h2>
@@ -75,7 +75,7 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({ onSelectCategory }) 
                 {/* Details */}
                 <div className="flex-1 flex flex-col justify-between">
                   <div>
-                    <h3 className="font-heading text-sm font-semibold text-[var(--text-strong)] leading-snug group-hover:text-[var(--maroon-700)] transition-colors">
+                    <h3 className="font-heading text-sm font-semibold text-[var(--text-strong)] leading-snug group-hover:text-[var(--gold-text)] transition-colors">
                       {name}
                     </h3>
                     <p className="text-[11px] text-[var(--text-body)] line-clamp-2 mt-1 font-normal leading-normal hidden sm:block">
@@ -84,7 +84,7 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({ onSelectCategory }) 
                   </div>
 
                   {/* SHOP -> link */}
-                  <div className="mt-3 flex items-center gap-1 text-[11px] font-semibold text-[var(--maroon-700)] group-hover:text-[var(--maroon-600)] uppercase tracking-wider transition-colors">
+                  <div className="mt-3 flex items-center gap-1 text-[11px] font-semibold text-[var(--gold-text)] group-hover:text-[var(--gold-text)] uppercase tracking-wider transition-colors">
                     <span>{language === 'ar' ? 'تسوقي' : 'SHOP'}</span>
                     {isRtl ? (
                       <ArrowLeft className="w-3 h-3 group-hover:-translate-x-1 transition-transform" />

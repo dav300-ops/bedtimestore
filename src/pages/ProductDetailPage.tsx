@@ -208,11 +208,11 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
         
         {/* Breadcrumb Navigation */}
         <nav className="flex items-center gap-2 text-xs text-[var(--text-muted)] mb-8 uppercase tracking-wider">
-          <span className="hover:text-[var(--maroon-700)] cursor-pointer">
+          <span className="hover:text-[var(--gold-text)] cursor-pointer">
             {language === 'ar' ? 'الرئيسية' : 'Home'}
           </span>
           <span>/</span>
-          <span className="hover:text-[var(--maroon-700)] cursor-pointer">
+          <span className="hover:text-[var(--gold-text)] cursor-pointer">
             {language === 'ar' ? product.categoryNameAr : product.categoryNameEn}
           </span>
           <span>/</span>
@@ -259,7 +259,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                     </span>
                   )}
                   {product.newArrival && (
-                    <span className="bg-[var(--surface-champagne)] text-[var(--maroon-700)] border border-[var(--gold-decor)] text-[11px] font-semibold px-2.5 py-1 uppercase tracking-wider rounded-[var(--radius-pill)] shadow-sm">
+                    <span className="bg-[var(--surface-champagne)] text-[var(--gold-text)] border border-[var(--gold-decor)] text-[11px] font-semibold px-2.5 py-1 uppercase tracking-wider rounded-[var(--radius-pill)] shadow-sm">
                       {t.product.new}
                     </span>
                   )}
@@ -337,7 +337,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                   </span>
                 )}
                 {product.newArrival && (
-                  <span className="bg-[var(--surface-champagne)] text-[var(--maroon-700)] text-[11px] font-semibold px-2.5 py-1 uppercase tracking-wider rounded-[var(--radius-pill)] shadow-sm border border-[var(--gold-decor)]">
+                  <span className="bg-[var(--surface-champagne)] text-[var(--gold-text)] text-[11px] font-semibold px-2.5 py-1 uppercase tracking-wider rounded-[var(--radius-pill)] shadow-sm border border-[var(--gold-decor)]">
                     {t.product.new}
                   </span>
                 )}
@@ -392,14 +392,14 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                   <span>{language === 'ar' ? product.categoryNameAr : product.categoryNameEn}</span>
                   <div className="flex items-center gap-2">
                     <span className="font-mono text-[var(--text-muted)]">SKU: {product.sku}</span>
-                    <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-[var(--radius-pill)] text-[10px] font-bold bg-[var(--surface-champagne)] text-[var(--maroon-700)] border border-[var(--gold-decor)]">
+                    <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-[var(--radius-pill)] text-[10px] font-bold bg-[var(--surface-champagne)] text-[var(--gold-text)] border border-[var(--gold-decor)]">
                       <Package className="w-3 h-3 text-[var(--gold-text)]" />
                       {totalProductStock} {language === 'ar' ? 'قطعة في المخزون' : 'Units in Stock'}
                     </span>
                   </div>
                 </div>
 
-                <h1 className="font-heading text-3xl sm:text-4xl font-semibold text-[var(--maroon-700)] leading-tight">
+                <h1 className="font-heading text-3xl sm:text-4xl font-semibold text-[var(--gold-text)] leading-tight">
                   {displayName}
                 </h1>
 
@@ -436,7 +436,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                 <div className="flex justify-between items-center text-xs">
                   <span className="font-semibold text-[var(--text-strong)] uppercase tracking-wider flex items-center gap-1.5">
                     <span>{t.product.selectColor}:</span>
-                    <span className="text-[var(--maroon-700)] font-bold">
+                    <span className="text-[var(--gold-text)] font-bold">
                       {language === 'ar' ? selectedColor.nameAr : selectedColor.nameEn}
                     </span>
                   </span>
@@ -483,7 +483,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                   <span className="font-semibold text-[var(--text-strong)] uppercase tracking-wider">{t.product.selectSize}:</span>
                   <button
                     onClick={() => setIsKidsSizeModalOpen(true)}
-                    className="text-[var(--maroon-700)] underline cursor-pointer hover:text-[var(--maroon-600)]"
+                    className="text-[var(--gold-text)] underline cursor-pointer hover:text-[var(--gold-text)]"
                   >
                     {product.isKids || product.ageGroup ? (language === 'ar' ? 'دليل مقاسات الأطفال' : 'Kids Size Guide') : t.product.sizeGuide}
                   </button>
@@ -542,7 +542,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                       {language === 'ar' ? 'تصفحي جميع الموديلات والمخزون المتاح' : 'Click Through Available Varieties & Stock'}
                     </span>
                   </div>
-                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-[var(--radius-pill)] bg-[var(--surface-champagne)] text-[var(--maroon-700)] border border-[var(--gold-decor)]">
+                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-[var(--radius-pill)] bg-[var(--surface-champagne)] text-[var(--gold-text)] border border-[var(--gold-decor)]">
                     {product.variants.length} {language === 'ar' ? 'موديلات متوفرة' : 'Varieties Available'}
                   </span>
                 </div>
@@ -708,7 +708,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                     className={`min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full border transition-colors cursor-pointer ${
                       isWishlisted
                         ? 'bg-[var(--maroon-700)] text-[var(--text-on-maroon)] border-[var(--maroon-700)]'
-                        : 'border-[var(--line)] text-[var(--maroon-700)] hover:bg-[var(--surface-champagne)]'
+                        : 'border-[var(--line)] text-[var(--gold-text)] hover:bg-[var(--surface-champagne)]'
                     }`}
                     aria-label={t.mobileMenu.wishlist}
                   >
@@ -728,7 +728,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
 
               {/* Bahrain Delivery Guarantee Strip */}
               <div className="bg-[var(--surface-champagne)] p-3.5 rounded-[var(--radius-card)] border border-[var(--gold-decor)] space-y-2 text-xs text-[var(--text-body)]">
-                <div className="flex items-center gap-2 text-[var(--maroon-700)] font-semibold">
+                <div className="flex items-center gap-2 text-[var(--gold-text)] font-semibold">
                   <Truck className="w-4 h-4 text-[var(--gold-text)]" />
                   <span>{language === 'ar' ? 'توصيل سريع داخل مملكة البحرين' : 'Bahrain Delivery & Courier'}</span>
                 </div>
@@ -745,7 +745,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                 <button
                   onClick={() => setActiveTab('details')}
                   className={`pb-1 transition-colors cursor-pointer ${
-                    activeTab === 'details' ? 'text-[var(--maroon-700)] border-b-2 border-[var(--maroon-700)]' : 'text-[var(--text-muted)]'
+                    activeTab === 'details' ? 'text-[var(--gold-text)] border-b-2 border-[var(--maroon-700)]' : 'text-[var(--text-muted)]'
                   }`}
                 >
                   {language === 'ar' ? 'الوصف والخامة' : 'Fabric & Details'}
@@ -753,7 +753,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                 <button
                   onClick={() => setActiveTab('care')}
                   className={`pb-1 transition-colors cursor-pointer ${
-                    activeTab === 'care' ? 'text-[var(--maroon-700)] border-b-2 border-[var(--maroon-700)]' : 'text-[var(--text-muted)]'
+                    activeTab === 'care' ? 'text-[var(--gold-text)] border-b-2 border-[var(--maroon-700)]' : 'text-[var(--text-muted)]'
                   }`}
                 >
                   {language === 'ar' ? 'إرشادات العناية' : 'Care Guide'}
@@ -761,7 +761,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                 <button
                   onClick={() => setActiveTab('shipping')}
                   className={`pb-1 transition-colors cursor-pointer ${
-                    activeTab === 'shipping' ? 'text-[var(--maroon-700)] border-b-2 border-[var(--maroon-700)]' : 'text-[var(--text-muted)]'
+                    activeTab === 'shipping' ? 'text-[var(--gold-text)] border-b-2 border-[var(--maroon-700)]' : 'text-[var(--text-muted)]'
                   }`}
                 >
                   {language === 'ar' ? 'الشحن والاسترجاع' : 'Shipping & Returns'}
@@ -769,7 +769,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                 <button
                   onClick={() => setActiveTab('varieties')}
                   className={`pb-1 transition-colors cursor-pointer ${
-                    activeTab === 'varieties' ? 'text-[var(--maroon-700)] border-b-2 border-[var(--maroon-700)]' : 'text-[var(--text-muted)]'
+                    activeTab === 'varieties' ? 'text-[var(--gold-text)] border-b-2 border-[var(--maroon-700)]' : 'text-[var(--text-muted)]'
                   }`}
                 >
                   {language === 'ar' ? 'الموديلات والمخزون' : 'Stock & Varieties'}
@@ -798,7 +798,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                     </p>
                     <div className="border border-[var(--line)] rounded-xs overflow-hidden">
                       <table className="w-full text-left rtl:text-right text-[11px]">
-                        <thead className="bg-[var(--surface-champagne)] text-[var(--maroon-700)] font-semibold uppercase">
+                        <thead className="bg-[var(--surface-champagne)] text-[var(--gold-text)] font-semibold uppercase">
                           <tr>
                             <th className="p-2.5">{language === 'ar' ? 'اللون' : 'Color'}</th>
                             <th className="p-2.5">{language === 'ar' ? 'المقاس' : 'Size'}</th>
@@ -841,7 +841,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                                       if (matchedColor) setSelectedColor(matchedColor);
                                       setSelectedSize(v.size as ProductSize);
                                     }}
-                                    className="px-2.5 py-1 text-[10px] font-bold uppercase rounded-[var(--radius-pill)] bg-[var(--surface-page)] hover:bg-[var(--maroon-700)] text-[var(--maroon-700)] hover:text-[var(--text-on-maroon)] border border-[var(--line)] transition-colors cursor-pointer"
+                                    className="px-2.5 py-1 text-[10px] font-bold uppercase rounded-[var(--radius-pill)] bg-[var(--surface-page)] hover:bg-[var(--maroon-700)] text-[var(--gold-text)] hover:text-[var(--text-on-maroon)] border border-[var(--line)] transition-colors cursor-pointer"
                                   >
                                     {isVSelected ? (language === 'ar' ? 'محدد حالياً' : 'Selected') : (language === 'ar' ? 'اختيار' : 'Select')}
                                   </button>
@@ -870,7 +870,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                   <Images className="w-3.5 h-3.5" />
                   <span>{language === 'ar' ? 'ألبوم صور القطعة المتوفرة' : 'Product Photo Album'}</span>
                 </div>
-                <h3 className="font-heading text-2xl sm:text-3xl font-bold text-[var(--maroon-700)] mt-1">
+                <h3 className="font-heading text-2xl sm:text-3xl font-bold text-[var(--gold-text)] mt-1">
                   {language === 'ar' ? `ألبوم صور: ${displayName}` : `Image Album: ${displayName}`}
                 </h3>
                 <p className="text-xs text-[var(--text-body)] mt-1">
@@ -908,7 +908,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-[var(--maroon-900)]/0 group-hover:bg-[var(--maroon-900)]/25 transition-colors flex items-center justify-center">
-                    <span className="p-2 rounded-full bg-[var(--surface-card)] text-[var(--maroon-700)] opacity-0 group-hover:opacity-100 transition-opacity transform group-hover:scale-110 duration-200 shadow-md">
+                    <span className="p-2 rounded-full bg-[var(--surface-card)] text-[var(--gold-text)] opacity-0 group-hover:opacity-100 transition-opacity transform group-hover:scale-110 duration-200 shadow-md">
                       <Maximize2 className="w-4 h-4 text-[var(--gold-text)]" />
                     </span>
                   </div>
@@ -924,7 +924,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
         {/* Related Products Carousel */}
         {related.length > 0 && (
           <div className="mt-16">
-            <h3 className="font-heading text-2xl font-semibold text-[var(--maroon-700)] mb-6">
+            <h3 className="font-heading text-2xl font-semibold text-[var(--gold-text)] mb-6">
               {t.carousels.youMayAlsoLike}
             </h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
@@ -950,13 +950,13 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
               <div className="flex items-center justify-between border-b border-[var(--line)] pb-3">
                 <div className="flex items-center gap-2">
                   <Ruler className="w-5 h-5 text-[var(--gold-text)]" />
-                  <h3 className="font-heading text-lg font-semibold text-[var(--maroon-700)]">
+                  <h3 className="font-heading text-lg font-semibold text-[var(--gold-text)]">
                     {t.kidsCollection.sizeGuideTitle}
                   </h3>
                 </div>
                 <button
                   onClick={() => setIsKidsSizeModalOpen(false)}
-                  className="text-[var(--text-muted)] hover:text-[var(--maroon-700)] text-sm p-1 cursor-pointer"
+                  className="text-[var(--text-muted)] hover:text-[var(--gold-text)] text-sm p-1 cursor-pointer"
                 >
                   ✕
                 </button>
@@ -968,7 +968,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
 
               <div className="overflow-x-auto">
                 <table className="w-full text-xs text-left rtl:text-right border border-[var(--line)]">
-                  <thead className="bg-[var(--surface-champagne)] text-[var(--maroon-700)] font-semibold">
+                  <thead className="bg-[var(--surface-champagne)] text-[var(--gold-text)] font-semibold">
                     <tr>
                       <th className="p-2.5 border-b border-[var(--line)]">{language === 'ar' ? 'الفئة العمرية' : 'Age Bracket'}</th>
                       <th className="p-2.5 border-b border-[var(--line)]">{language === 'ar' ? 'المقاس' : 'Size'}</th>
@@ -978,25 +978,25 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                   </thead>
                   <tbody className="divide-y divide-[var(--line)] text-[var(--text-body)]">
                     <tr className="hover:bg-[var(--surface-page)]">
-                      <td className="p-2.5 font-bold text-[var(--maroon-700)]">{language === 'ar' ? '٣ إلى ٥ سنوات' : '3 to 5 Years'}</td>
+                      <td className="p-2.5 font-bold text-[var(--gold-text)]">{language === 'ar' ? '٣ إلى ٥ سنوات' : '3 to 5 Years'}</td>
                       <td className="p-2.5 font-semibold">3-4Y / 4-5Y</td>
                       <td className="p-2.5">98 – 110 cm</td>
                       <td className="p-2.5">14 – 19 kg</td>
                     </tr>
                     <tr className="hover:bg-[var(--surface-page)]">
-                      <td className="p-2.5 font-bold text-[var(--maroon-700)]">{language === 'ar' ? '٥ إلى ٧ سنوات' : '5 to 7 Years'}</td>
+                      <td className="p-2.5 font-bold text-[var(--gold-text)]">{language === 'ar' ? '٥ إلى ٧ سنوات' : '5 to 7 Years'}</td>
                       <td className="p-2.5 font-semibold">5-6Y / 6-7Y</td>
                       <td className="p-2.5">110 – 122 cm</td>
                       <td className="p-2.5">19 – 24 kg</td>
                     </tr>
                     <tr className="hover:bg-[var(--surface-page)]">
-                      <td className="p-2.5 font-bold text-[var(--maroon-700)]">{language === 'ar' ? '٨ إلى ٩ سنوات' : '8 to 9 Years'}</td>
+                      <td className="p-2.5 font-bold text-[var(--gold-text)]">{language === 'ar' ? '٨ إلى ٩ سنوات' : '8 to 9 Years'}</td>
                       <td className="p-2.5 font-semibold">8-9Y</td>
                       <td className="p-2.5">125 – 135 cm</td>
                       <td className="p-2.5">25 – 32 kg</td>
                     </tr>
                     <tr className="hover:bg-[var(--surface-page)]">
-                      <td className="p-2.5 font-bold text-[var(--maroon-700)]">{language === 'ar' ? '١٠ إلى ١٢ سنة' : '10 to 12 Years'}</td>
+                      <td className="p-2.5 font-bold text-[var(--gold-text)]">{language === 'ar' ? '١٠ إلى ١٢ سنة' : '10 to 12 Years'}</td>
                       <td className="p-2.5 font-semibold">10-12Y</td>
                       <td className="p-2.5">138 – 152 cm</td>
                       <td className="p-2.5">33 – 45 kg</td>

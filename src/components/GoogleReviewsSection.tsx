@@ -116,7 +116,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
           {/* Section Main Title */}
           <h2
             id="customer-reviews-heading"
-            className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight text-[var(--maroon-700)]"
+            className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight text-[var(--gold-text)]"
           >
             {title}
           </h2>
@@ -131,7 +131,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
           {/* Social Proof Key Pillars */}
           <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-8 pt-2 text-xs text-[var(--text-muted)] font-medium">
             <div className="flex items-center gap-1.5">
-              <ShieldCheck className="w-4 h-4 text-[var(--maroon-700)]" />
+              <ShieldCheck className="w-4 h-4 text-[var(--gold-text)]" />
               <span>100% Verified Google Feedback</span>
             </div>
             <div className="hidden sm:inline text-[var(--line)]">·</div>
@@ -173,7 +173,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
                 <div className="mt-6 p-4 rounded-xs bg-[var(--surface-page)] border border-[var(--line)] text-xs text-[var(--text-strong)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                   <div className="space-y-1">
                     <p className="font-semibold flex items-center gap-1.5 text-[var(--text-strong)]">
-                      <MessageSquare className="w-4 h-4 text-[var(--maroon-700)]" />
+                      <MessageSquare className="w-4 h-4 text-[var(--gold-text)]" />
                       <span>Currently using placeholder: <code>"{widgetId}"</code></span>
                     </p>
                     <p className="text-[var(--text-muted)] text-[11px]">
@@ -246,7 +246,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
                         className="w-9 h-9 rounded-full object-cover border border-[var(--line)] shrink-0"
                       />
                       <div className="min-w-0 flex-1">
-                        <p className="font-heading text-xs font-semibold text-[var(--text-strong)] truncate group-hover:text-[var(--maroon-700)] transition-colors">
+                        <p className="font-heading text-xs font-semibold text-[var(--text-strong)] truncate group-hover:text-[var(--gold-text)] transition-colors">
                           {rev.author}
                         </p>
                         <p className="text-[10px] text-[var(--gold-text)] font-medium truncate">
@@ -272,10 +272,10 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
                     href={googleMapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-[11px] font-semibold text-[var(--maroon-700)] hover:text-[var(--maroon-600)] transition-colors"
+                    className="inline-flex items-center gap-1 text-[11px] font-semibold text-[var(--gold-text)] hover:text-[var(--gold-text)] transition-colors"
                   >
                     <span>Write a Review on Google</span>
-                    <ExternalLink className="w-3 h-3 text-[var(--maroon-700)]" />
+                    <ExternalLink className="w-3 h-3 text-[var(--gold-text)]" />
                   </a>
                 </div>
               </div>
@@ -301,7 +301,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
               <span className="text-[var(--gold-text)]" aria-hidden="true">★★★★★</span>
             </span>
             <span>·</span>
-            <span className="text-[var(--maroon-700)] font-medium">Kingdom of Bahrain</span>
+            <span className="text-[var(--gold-text)] font-medium">Kingdom of Bahrain</span>
           </div>
         </div>
 

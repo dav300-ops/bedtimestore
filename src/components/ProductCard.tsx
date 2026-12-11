@@ -212,7 +212,7 @@ export const ProductCard: React.FC<ProductCardProps> = memo(({
                 {saleBadgeLabel}
               </span>
             ) : product.newArrival ? (
-              <span className="hidden sm:inline-block bg-[var(--surface-champagne)] text-[var(--maroon-700)] text-[11px] font-semibold px-2.5 py-0.5 rounded-[var(--radius-pill)] shadow-xs uppercase tracking-wider border border-[var(--gold-decor)]">
+              <span className="hidden sm:inline-block bg-[var(--surface-champagne)] text-[var(--gold-text)] text-[11px] font-semibold px-2.5 py-0.5 rounded-[var(--radius-pill)] shadow-xs uppercase tracking-wider border border-[var(--gold-decor)]">
                 {language === 'ar' ? 'جديد' : language === 'ru' ? 'Новинка' : language === 'fr' ? 'Nouveau' : 'New'}
               </span>
             ) : null}
@@ -249,8 +249,8 @@ export const ProductCard: React.FC<ProductCardProps> = memo(({
             <Heart
               className={`w-5 h-5 transition-colors ${
                 isWishlisted
-                  ? 'fill-[var(--maroon-700)] text-[var(--maroon-700)]'
-                  : 'text-[var(--maroon-700)] hover:text-[var(--maroon-600)]'
+                  ? 'fill-[var(--gold-text)] text-[var(--gold-text)]'
+                  : 'text-[var(--gold-text)] hover:text-[var(--gold-text)]'
               }`}
             />
           </button>
@@ -322,7 +322,7 @@ export const ProductCard: React.FC<ProductCardProps> = memo(({
 
           {/* Product Name (2-line clamp) */}
           <h3
-            className="font-serif text-[15px] sm:text-[17px] font-semibold leading-snug line-clamp-2 min-h-[2.6em] text-[var(--text-strong)] group-hover:text-[var(--maroon-700)] transition-colors"
+            className="font-serif text-[15px] sm:text-[17px] font-semibold leading-snug line-clamp-2 min-h-[2.6em] text-[var(--text-strong)] group-hover:text-[var(--gold-text)] transition-colors"
             style={{ fontFamily: 'var(--font-heading)' }}
           >
             {displayName}

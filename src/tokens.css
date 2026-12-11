@@ -1,7 +1,9 @@
 :root {
   /* Surfaces */
-  --surface-page:      #e6bafd; /* ivory: main background */
-  --surface-lavender:  #F1E9F6; /* soft lavender: menu, filter bar, alt panels */
+
+  --surface-page:      #F5EEFA; /* soft light purple: main background */
+  --surface-lavender:  #EAE0F4; /* soft lavender: menu, filter bar, alt panels */
+
   --surface-champagne: #F7F0E1; /* gold tint: highlight bands, announcement bar */
   --surface-card:      #ffffff; /* elevated product & content cards */
   --surface-blush:     #FBE9EA; /* red tint: sale/error/low-stock backgrounds */
@@ -13,7 +15,7 @@
 
   /* Gold (two roles; never mix them up) */
   --gold-decor: #C9A04A; /* lines, dividers, icons on dark maroon, badge fills with --maroon-900 text */
-  --gold-text:  #7F601A; /* WCAG AA-adjusted from #8A6A1F for >= 4.5:1 on champagne (#F7F0E1) & lavender (#F1E9F6) */
+  --gold-text:  #7F601A; /* WCAG AA >= 4.5:1 on champagne (#F7F0E1), light purple (#F5EEFA) & lavender (#EAE0F4) */
   --gold-soft:  #E9D7A8; /* subtle fills, progress bar track, soft dividers */
 
   /* Red accent: urgency and feedback only */
@@ -23,9 +25,9 @@
   /* Text and lines */
   --text-strong:    #2A1216; /* headings & primary figures on light */
   --text-body:      #4A3A3D; /* body copy on light */
-  --text-muted:     #726265; /* WCAG AA-adjusted from #7A6A6D for >= 4.5:1 on lavender (#F1E9F6) & blush (#FBE9EA) */
+  --text-muted:     #726265; /* WCAG AA >= 4.5:1 on light purple (#F5EEFA), lavender (#EAE0F4) & blush (#FBE9EA) */
   --text-on-maroon: #FFFFFF; /* crisp text & icons on maroon/red surfaces */
-  --line:           #E6DAD0; /* subtle borders & dividers */
+  --line:           #E2D6E8; /* subtle lavender-tinted borders & dividers */
 
   /* Non-urgency semantic confirmation tokens (order delivered, password match, 2FA active) */
   --status-success:        #166534;

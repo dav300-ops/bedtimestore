@@ -326,7 +326,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
 
         {/* Simulated Code Preview (Developer/Tester Convenience) */}
         {simulatedCodePreview && (
-          <div className="p-3 bg-[var(--surface-champagne)] border border-[var(--gold-decor)] rounded-lg text-xs text-[var(--maroon-700)] flex items-center justify-between">
+          <div className="p-3 bg-[var(--surface-champagne)] border border-[var(--gold-decor)] rounded-lg text-xs text-[var(--gold-text)] flex items-center justify-between">
             <div className="flex items-center gap-2">
               <KeyRound className="w-4 h-4 text-[var(--gold-text)]" />
               <span>
@@ -334,7 +334,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                 <strong className="font-mono text-sm tracking-widest">{simulatedCodePreview}</strong>
               </span>
             </div>
-            <span className="text-[10px] uppercase font-semibold text-[var(--maroon-700)] bg-[var(--surface-card)] border border-[var(--gold-decor)] px-2 py-0.5 rounded-xs">
+            <span className="text-[10px] uppercase font-semibold text-[var(--gold-text)] bg-[var(--surface-card)] border border-[var(--gold-decor)] px-2 py-0.5 rounded-xs">
               Valid 15m
             </span>
           </div>
@@ -412,7 +412,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                     setMode('forgot');
                     setAuthError('');
                   }}
-                  className="text-[11px] text-[var(--gold-text)] gold-text-rtl-weight hover:text-[var(--maroon-700)] transition-colors py-1 cursor-pointer"
+                  className="text-[11px] text-[var(--gold-text)] gold-text-rtl-weight hover:text-[var(--gold-text)] transition-colors py-1 cursor-pointer"
                 >
                   {isAr ? 'نسيتِ كلمة المرور؟' : 'Forgot Password?'}
                 </button>

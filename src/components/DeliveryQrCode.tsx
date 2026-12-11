@@ -162,7 +162,7 @@ export const DeliveryQrCode: React.FC<DeliveryQrCodeProps> = ({
           <button
             type="button"
             onClick={handleDownload}
-            className="mt-2 w-full py-1 px-2 text-[10px] bg-[var(--surface-champagne)] hover:bg-[var(--gold-soft)] text-[var(--maroon-700)] font-semibold rounded-xs border border-[var(--gold-decor)]/50 transition-colors uppercase tracking-wider cursor-pointer"
+            className="mt-2 w-full py-1 px-2 text-[10px] bg-[var(--surface-champagne)] hover:bg-[var(--gold-soft)] text-[var(--gold-text)] font-semibold rounded-xs border border-[var(--gold-decor)]/50 transition-colors uppercase tracking-wider cursor-pointer"
           >
             Download SVG QR
           </button>

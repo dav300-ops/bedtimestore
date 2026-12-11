@@ -360,7 +360,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
             <button
               type="button"
               onClick={handleLoadMore}
-              className="h-[48px] px-8 rounded-[var(--radius-pill)] bg-[var(--surface-card)] hover:bg-[var(--surface-champagne)] text-[var(--maroon-700)] font-semibold text-[14px] border border-[var(--line)] hover:border-[var(--maroon-700)] shadow-xs hover:shadow-[var(--shadow-soft)] transition-all duration-150 inline-flex items-center gap-2 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+              className="h-[48px] px-8 rounded-[var(--radius-pill)] bg-[var(--surface-card)] hover:bg-[var(--surface-champagne)] text-[var(--gold-text)] font-semibold text-[14px] border border-[var(--line)] hover:border-[var(--maroon-700)] shadow-xs hover:shadow-[var(--shadow-soft)] transition-all duration-150 inline-flex items-center gap-2 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
             >
               <span>
                 {language === 'ar' 
@@ -371,7 +371,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                       ? 'Charger plus de modèles'
                       : 'Load more products'}
               </span>
-              <ArrowDown className="w-4 h-4 text-[var(--maroon-700)]" />
+              <ArrowDown className="w-4 h-4 text-[var(--gold-text)]" />
             </button>
 
             <span 

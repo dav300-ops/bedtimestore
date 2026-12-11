@@ -100,7 +100,7 @@ export const QuickViewModal: React.FC<QuickViewModalProps> = ({
         {/* Close Button */}
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 rtl:right-auto rtl:left-4 z-20 p-1.5 rounded-full bg-[var(--surface-card)]/90 hover:bg-[var(--surface-card)] text-[var(--text-strong)] hover:text-[var(--maroon-700)] transition-colors cursor-pointer"
+          className="absolute top-4 right-4 rtl:right-auto rtl:left-4 z-20 p-1.5 rounded-full bg-[var(--surface-card)]/90 hover:bg-[var(--surface-card)] text-[var(--text-strong)] hover:text-[var(--gold-text)] transition-colors cursor-pointer"
           aria-label="Close"
         >
           <X className="w-5 h-5" />
@@ -149,7 +149,7 @@ export const QuickViewModal: React.FC<QuickViewModalProps> = ({
                 <p className="text-xs uppercase font-semibold tracking-wider text-[var(--gold-text)] gold-text-rtl-weight">
                   {language === 'ar' ? product.categoryNameAr : product.categoryNameEn}
                 </p>
-                <h2 className="font-heading text-2xl font-semibold text-[var(--maroon-700)] mt-1">
+                <h2 className="font-heading text-2xl font-semibold text-[var(--gold-text)] mt-1">
                   {displayName}
                 </h2>
               </div>
@@ -320,7 +320,7 @@ export const QuickViewModal: React.FC<QuickViewModalProps> = ({
                   onClose();
                   onViewDetails(product);
                 }}
-                className="w-full text-center text-xs text-[var(--text-strong)] underline hover:text-[var(--maroon-700)] transition-colors py-1 font-medium cursor-pointer"
+                className="w-full text-center text-xs text-[var(--text-strong)] underline hover:text-[var(--gold-text)] transition-colors py-1 font-medium cursor-pointer"
               >
                 {language === 'ar' ? 'عرض تفاصيل المنتج الكاملة' : 'View Full Product Details'}
               </button>

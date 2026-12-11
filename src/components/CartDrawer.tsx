@@ -90,15 +90,15 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
           {/* Drawer Header */}
           <div className="px-4 sm:px-5 py-3.5 border-b border-[var(--line)] bg-[var(--surface-card)] flex items-center justify-between shrink-0">
             <div className="flex items-center gap-2.5">
-              <ShoppingBag className="w-5 h-5 text-[var(--maroon-700)]" />
-              <h2 className="font-heading text-xl font-semibold text-[var(--maroon-700)]">
+              <ShoppingBag className="w-5 h-5 text-[var(--gold-text)]" />
+              <h2 className="font-heading text-xl font-semibold text-[var(--gold-text)]">
                 {t.cart.title} ({totalCount})
               </h2>
             </div>
             <button
               type="button"
               onClick={() => setIsCartOpen(false)}
-              className="min-w-[44px] min-h-[44px] flex items-center justify-center text-[var(--maroon-700)] hover:bg-[var(--surface-page)] rounded-full transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+              className="min-w-[44px] min-h-[44px] flex items-center justify-center text-[var(--gold-text)] hover:bg-[var(--surface-page)] rounded-full transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
               aria-label={t.mobileMenu.closeMenu}
             >
               <X className="w-5 h-5" />
@@ -110,7 +110,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
             <div className="flex justify-between items-center gap-2 text-xs font-medium text-[var(--text-strong)] mb-1.5">
               <span className="leading-snug flex items-center gap-1.5">
                 {hasFreeDelivery && (
-                  <span className="inline-flex items-center justify-center w-4 h-4 rounded-full bg-[var(--gold-decor)] text-[var(--maroon-900)] shrink-0">
+                  <span className="inline-flex items-center justify-center w-4 h-4 rounded-full bg-[var(--gold-decor)] text-[var(--text-strong)] shrink-0">
                     <Check className="w-3 h-3 stroke-[2.5]" />
                   </span>
                 )}
@@ -120,7 +120,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                     : t.cart.freeShippingAway.replace('{amount}', formatBHD(amountNeeded))}
                 </span>
               </span>
-              <span className="font-bold tabular-nums text-[var(--maroon-700)] shrink-0">
+              <span className="font-bold tabular-nums text-[var(--gold-text)] shrink-0">
                 {Math.round(progressPercent)}%
               </span>
             </div>
@@ -138,10 +138,10 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
           <div className="flex-1 overflow-y-auto p-4 sm:p-5 space-y-3.5 bg-[var(--surface-card)]">
             {cart.length === 0 ? (
               <div className="py-16 text-center space-y-4">
-                <div className="w-16 h-16 mx-auto rounded-full bg-[var(--surface-champagne)] border border-[var(--gold-decor)]/50 flex items-center justify-center text-[var(--maroon-700)]">
+                <div className="w-16 h-16 mx-auto rounded-full bg-[var(--surface-champagne)] border border-[var(--gold-decor)]/50 flex items-center justify-center text-[var(--gold-text)]">
                   <ShoppingBag className="w-8 h-8 stroke-1" />
                 </div>
-                <h3 className="font-heading text-lg font-semibold text-[var(--maroon-700)]">
+                <h3 className="font-heading text-lg font-semibold text-[var(--gold-text)]">
                   {t.cart.empty}
                 </h3>
                 <p className="text-xs text-[var(--text-muted)] max-w-xs mx-auto">
@@ -293,7 +293,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   className={`text-xs px-3 py-2 rounded-lg border flex items-center gap-2 ${
                     couponMessage.error
                       ? 'bg-[var(--surface-blush)] border-[var(--red-600)] text-[var(--red-600)] font-medium'
-                      : 'bg-[var(--surface-champagne)] border-[var(--gold-decor)] text-[var(--maroon-700)] font-medium'
+                      : 'bg-[var(--surface-champagne)] border-[var(--gold-decor)] text-[var(--gold-text)] font-medium'
                   }`}
                 >
                   {couponMessage.error ? (
@@ -333,7 +333,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   </span>
                 </div>
                 {discount > 0 && (
-                  <div className="flex justify-between text-[var(--maroon-700)]">
+                  <div className="flex justify-between text-[var(--gold-text)]">
                     <span>{t.cart.discount}</span>
                     <span className="font-bold tabular-nums">-{formatBHD(discount)}</span>
                   </div>
@@ -342,7 +342,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   <span>{t.cart.shipping}</span>
                   <span className="font-semibold text-[var(--text-strong)] tabular-nums">
                     {shippingFee === 0 ? (
-                      <span className="text-[var(--maroon-700)] font-bold">
+                      <span className="text-[var(--gold-text)] font-bold">
                         {language === 'ar' ? 'مجاني' : 'FREE'}
                       </span>
                     ) : (
@@ -352,7 +352,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                 </div>
                 <div className="pt-2 border-t border-[var(--line)] flex justify-between text-sm font-bold text-[var(--text-strong)]">
                   <span>{t.cart.total}</span>
-                  <span className="text-base text-[var(--maroon-700)] tabular-nums">
+                  <span className="text-base text-[var(--gold-text)] tabular-nums">
                     {formatBHD(total)}
                   </span>
                 </div>
@@ -374,7 +374,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                       setIsCartOpen(false);
                       openAuthModal('signup');
                     }}
-                    className="text-[var(--maroon-700)] hover:text-[var(--maroon-600)] font-bold underline shrink-0 cursor-pointer text-[11px] uppercase"
+                    className="text-[var(--gold-text)] hover:text-[var(--gold-text)] font-bold underline shrink-0 cursor-pointer text-[11px] uppercase"
                   >
                     {language === 'ar' ? 'إنشاء حساب' : 'Sign Up'}
                   </button>

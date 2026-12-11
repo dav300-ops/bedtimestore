@@ -76,7 +76,7 @@ export const QuickAddPopover: React.FC<QuickAddPopoverProps> = ({
             e.stopPropagation();
             onClose();
           }}
-          className="text-[var(--text-muted)] hover:text-[var(--maroon-700)] p-1 rounded-sm focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[var(--gold-decor)]"
+          className="text-[var(--text-muted)] hover:text-[var(--gold-text)] p-1 rounded-sm focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[var(--gold-decor)]"
           aria-label="Close size picker"
         >
           <X className="w-3.5 h-3.5" />
@@ -116,7 +116,7 @@ export const QuickAddPopover: React.FC<QuickAddPopoverProps> = ({
       </div>
 
       {justAddedSize && (
-        <p className="mt-2 text-[11px] font-bold text-center text-[var(--maroon-700)] animate-in fade-in">
+        <p className="mt-2 text-[11px] font-bold text-center text-[var(--gold-text)] animate-in fade-in">
           {language === 'ar' ? 'تمت الإضافة إلى الحقيبة ✓' : language === 'ru' ? 'Добавлено в корзину ✓' : language === 'fr' ? 'Ajouté au panier ✓' : 'Added to bag ✓'}
         </p>
       )}
