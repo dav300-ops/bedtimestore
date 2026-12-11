@@ -30,9 +30,16 @@ export const ShopPage: React.FC<ShopPageProps> = ({
   onOpenAlbumModal,
   onNavigate,
 }) => {
-  const { products } = useStore();
+  const { products, categories, isLoadingCatalog } = useStore();
   const [isLoading, setIsLoading] = useState(false);
   const { language, formatBHD, isRtl } = useLanguage();
+
+  const activeCategories = useMemo(() => {
+    return (categories || [])
+      .filter((c) => c.active !== false)
+      .slice()
+      .sort((a, b) => (a.displayOrder ?? 99) - (b.displayOrder ?? 99));
+  }, [categories]);
 
   // Compute Catalog Boundaries
   const { minCatalogPrice, maxCatalogPrice, availableSizes, availableColors, availableFabrics } = useMemo(() => {
@@ -197,6 +204,27 @@ export const ShopPage: React.FC<ShopPageProps> = ({
     if (initialSearch !== undefined) setSearchQuery(initialSearch);
   }, [initialCategory, initialFilter, initialSearch]);
 
+  // Resolve selected category by DB id or slug
+  const matchedCategory = useMemo(() => {
+    if (selectedCategory === 'all') return undefined;
+    return activeCategories.find(
+      (c) => c.id === selectedCategory || c.slug === selectedCategory
+    );
+  }, [activeCategories, selectedCategory]);
+
+  // Reset selectedCategory if DB loaded and the category no longer exists or is inactive
+  useEffect(() => {
+    if (
+      !isLoadingCatalog &&
+      categories.length > 0 &&
+      selectedCategory !== 'all' &&
+      !matchedCategory
+    ) {
+      setSelectedCategory('all');
+      syncUrl('all', filters, searchQuery);
+    }
+  }, [isLoadingCatalog, categories.length, selectedCategory, matchedCategory, filters, searchQuery, syncUrl]);
+
   const handleCategorySelect = (categoryId: string) => {
     setSelectedCategory(categoryId);
     setVisibleCount(PRODUCTS_PER_PAGE);
@@ -234,11 +262,15 @@ export const ShopPage: React.FC<ShopPageProps> = ({
     let result = products.filter((p) => {
       if (!p.active) return false;
 
-      // Category Filter
+      // Category Filter (resolved dynamically from DB category id/slug)
       if (selectedCategory !== 'all') {
-        if (selectedCategory === 'cat-kids-sleepwear') {
-          if (p.categoryId !== 'cat-kids-sleepwear' && !p.isKids) return false;
-        } else if (p.categoryId !== selectedCategory) {
+        const targetCategoryId = matchedCategory?.id || selectedCategory;
+        const isKidsCat =
+          targetCategoryId === 'cat-kids-sleepwear' ||
+          matchedCategory?.slug === 'kids-collection';
+        if (isKidsCat) {
+          if (p.categoryId !== targetCategoryId && !p.isKids) return false;
+        } else if (p.categoryId !== targetCategoryId) {
           return false;
         }
       }
@@ -309,7 +341,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
           return (b.bestSeller ? 1 : 0) - (a.bestSeller ? 1 : 0) || (b.reviewCount || 0) - (a.reviewCount || 0);
       }
     });
-  }, [products, selectedCategory, filters, searchQuery]);
+  }, [products, selectedCategory, matchedCategory, filters, searchQuery]);
 
   const totalFilteredCount = filteredProducts.length;
   const displayedProducts = useMemo(() => {
@@ -324,10 +356,12 @@ export const ShopPage: React.FC<ShopPageProps> = ({
     <div 
       className="min-h-screen bg-[var(--surface-page)] text-[var(--text-body)] flex flex-col transition-colors"
     >
-      {/* 3. Category Chips Row (replaces old left sidebar completely) */}
+      {/* 3. Dynamic DB Category Chips Row */}
       <CategoryChips
-        selectedCategory={selectedCategory}
+        categories={activeCategories}
+        selectedCategory={matchedCategory?.id || selectedCategory}
         onSelectCategory={handleCategorySelect}
+        isLoading={isLoadingCatalog && categories.length === 0}
       />
 
       {/* 4. Filter Bar (sticky just below the header) */}
@@ -341,6 +375,9 @@ export const ShopPage: React.FC<ShopPageProps> = ({
         availableFabrics={availableFabrics}
         minCatalogPrice={minCatalogPrice}
         maxCatalogPrice={maxCatalogPrice}
+        categories={activeCategories}
+        selectedCategory={matchedCategory?.id || selectedCategory}
+        onSelectCategory={handleCategorySelect}
       />
 
       {/* 5. Product Grid & States */}

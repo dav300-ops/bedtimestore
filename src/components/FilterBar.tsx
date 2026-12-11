@@ -6,8 +6,9 @@ import {
   RotateCcw,
   Check
 } from 'lucide-react';
-import { ProductSize } from '../types';
+import { ProductSize, Category } from '../types';
 import { useLanguage } from '../context/LanguageContext';
+import { getLocalizedCategoryName } from './CategoryChips';
 
 export interface FilterState {
   size: ProductSize | 'all';
@@ -29,6 +30,9 @@ interface FilterBarProps {
   availableFabrics: { id: string; nameEn: string; nameAr: string }[];
   minCatalogPrice: number;
   maxCatalogPrice: number;
+  categories?: Category[];
+  selectedCategory?: string;
+  onSelectCategory?: (categoryId: string) => void;
 }
 
 export const FilterBar: React.FC<FilterBarProps> = ({
@@ -41,6 +45,9 @@ export const FilterBar: React.FC<FilterBarProps> = ({
   availableFabrics,
   minCatalogPrice,
   maxCatalogPrice,
+  categories,
+  selectedCategory = 'all',
+  onSelectCategory,
 }) => {
   const { language, formatBHD, isRtl } = useLanguage();
 
@@ -97,6 +104,19 @@ export const FilterBar: React.FC<FilterBarProps> = ({
 
   // Active filter chip helpers
   const activeChips: { id: string; label: string; onRemove: () => void }[] = [];
+
+  if (selectedCategory && selectedCategory !== 'all' && onSelectCategory) {
+    const matchedCat = categories?.find(
+      (c) => c.id === selectedCategory || c.slug === selectedCategory
+    );
+    if (matchedCat) {
+      activeChips.push({
+        id: 'category',
+        label: `${language === 'ar' ? 'الفئة' : language === 'ru' ? 'Категория' : language === 'fr' ? 'Catégorie' : 'Category'}: ${getLocalizedCategoryName(matchedCat, language)}`,
+        onRemove: () => onSelectCategory('all'),
+      });
+    }
+  }
 
   if (filters.collection !== 'all') {
     const colLabels: Record<string, { en: string; ar: string; ru: string; fr: string }> = {
@@ -604,6 +624,45 @@ export const FilterBar: React.FC<FilterBarProps> = ({
             </div>
 
             <div className="space-y-5 py-4 flex-1">
+              {/* Categories (Dynamic from Database) */}
+              {categories && categories.length > 0 && onSelectCategory && (
+                <div>
+                  <label className="text-[13px] font-bold text-[var(--text-strong)] uppercase tracking-wider block mb-2">
+                    {language === 'ar' ? 'الفئة' : language === 'ru' ? 'Категория' : language === 'fr' ? 'Catégorie' : 'Category'}
+                  </label>
+                  <div className="flex flex-wrap gap-2">
+                    <button
+                      type="button"
+                      onClick={() => onSelectCategory('all')}
+                      className={`h-9 px-3 rounded-[var(--radius-pill)] text-[13px] font-medium border cursor-pointer ${
+                        selectedCategory === 'all'
+                          ? 'bg-[var(--maroon-700)] text-[var(--text-on-maroon)] border-[var(--maroon-700)]'
+                          : 'bg-[var(--surface-card)] text-[var(--text-strong)] border-[var(--line)] hover:bg-[var(--surface-page)]'
+                      }`}
+                    >
+                      {language === 'ar' ? 'الكل' : language === 'ru' ? 'Все' : language === 'fr' ? 'Tout' : 'All'}
+                    </button>
+                    {categories.map((cat) => {
+                      const isCatActive = selectedCategory === cat.id || selectedCategory === cat.slug;
+                      return (
+                        <button
+                          key={cat.id}
+                          type="button"
+                          onClick={() => onSelectCategory(isCatActive ? 'all' : cat.id)}
+                          className={`h-9 px-3 rounded-[var(--radius-pill)] text-[13px] font-medium border cursor-pointer ${
+                            isCatActive
+                              ? 'bg-[var(--maroon-700)] text-[var(--text-on-maroon)] border-[var(--maroon-700)]'
+                              : 'bg-[var(--surface-card)] text-[var(--text-strong)] border-[var(--line)] hover:bg-[var(--surface-page)]'
+                          }`}
+                        >
+                          {getLocalizedCategoryName(cat, language)}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+
               {/* Collection */}
               <div>
                 <label className="text-[13px] font-bold text-[var(--text-strong)] uppercase tracking-wider block mb-2">
