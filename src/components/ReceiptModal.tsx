@@ -260,7 +260,7 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({
                   type="text"
                   value={customNote}
                   onChange={(e) => setCustomNote(e.target.value)}
-                  placeholder={isAr ? 'شكراً لتسوقكِ معنا في ذا بدتايم ستور...' : 'Thank you for choosing The Bedtime Store Luxury Boutique...'}
+                  placeholder={isAr ? 'شكراً لتسوقكِ معنا في ذا لا كلاس بدتايم ستور...' : 'Thank you for choosing THE LA KLASS BEDTIME STORE Luxury Boutique...'}
                   className="token-input w-full px-3 py-2 border rounded-xs text-xs"
                 />
               </div>
@@ -346,10 +346,10 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({
           <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center pb-6 border-b border-[var(--line)] gap-4">
             <div className="space-y-1">
               <span className="text-[11px] font-semibold uppercase tracking-widest text-[var(--gold-text)] gold-text-rtl-weight">
-                {isAr ? 'مملكة البحرين · متجر ذا بدتايم ستور' : 'Kingdom of Bahrain · The Bedtime Store'}
+                {isAr ? 'مملكة البحرين · متجر ذا لا كلاس بدتايم ستور' : 'Kingdom of Bahrain · THE LA KLASS BEDTIME STORE'}
               </span>
               <h1 className="font-heading text-2xl sm:text-3xl font-bold tracking-tight text-[var(--gold-text)]">
-                THE BEDTIME STORE
+                THE LA KLASS BEDTIME STORE
               </h1>
               <p className="text-[11px] text-[var(--text-body)]">
                 Luxury Sleepwear & Nightwear Boutique · CR: 104928-1 Manama, Kingdom of Bahrain
@@ -452,7 +452,7 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({
                               <img
                                 src={item.image}
                                 alt={item.nameEn}
-                                className="w-10 h-10 object-cover rounded-xs border border-[var(--line)] shrink-0"
+                                className="w-12 h-14 object-contain bg-[var(--surface-card)] rounded-xs border border-[var(--line)] shrink-0"
                               />
                             )}
                             <div>
@@ -483,7 +483,7 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({
                   ) : (
                     <tr>
                       <td colSpan={5} className="py-4 px-3 text-center text-[var(--text-muted)]">
-                        {isAr ? 'طلب بوتيك فاخر من تشكيلة ذا بدتايم ستور' : 'Boutique Sleepwear Curated Order'} · {formatBHD(order.total)}
+                        {isAr ? 'طلب بوتيك فاخر من تشكيلة ذا لا كلاس بدتايم ستور' : 'Boutique Sleepwear Curated Order'} · {formatBHD(order.total)}
                       </td>
                     </tr>
                   )}
@@ -563,8 +563,8 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({
           <div className="pt-6 border-t border-[var(--line)] text-center text-[10px] text-[var(--text-muted)] space-y-1">
             <p>
               {isAr
-                ? 'شكراً لتسوقكم من ذا بدتايم ستور. نتمنى لكم نوماً هانئاً وأحلاماً سعيدة.'
-                : 'Thank you for choosing THE BEDTIME STORE. Wishing you serene nights and sweet dreams.'}
+                ? 'شكراً لتسوقكم من ذا لا كلاس بدتايم ستور. نتمنى لكم نوماً هانئاً وأحلاماً سعيدة.'
+                : 'Thank you for choosing THE LA KLASS BEDTIME STORE. Wishing you serene nights and sweet dreams.'}
             </p>
             <p>
               Customer Care: concierge@thebedtimestore.bh · Phone: +973 1722 8844 · Moda Mall, Manama, Bahrain

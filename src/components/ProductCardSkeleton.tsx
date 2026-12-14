@@ -5,10 +5,10 @@ export const ProductCardSkeleton: React.FC = () => {
     <div 
       className="bg-[var(--surface-card)] rounded-[var(--radius-card)] overflow-hidden border border-[var(--line)] shadow-xs flex flex-col animate-pulse"
     >
-      {/* 4/5 Aspect Ratio Image Skeleton */}
+      {/* 3/4 Aspect Ratio Image Skeleton */}
       <div 
-        className="aspect-[4/5] w-full bg-[var(--surface-champagne)]/60"
-        style={{ aspectRatio: '4/5' }}
+        className="aspect-[3/4] w-full bg-[var(--surface-champagne)]/60"
+        style={{ aspectRatio: '3/4' }}
       />
 
       {/* Content Skeleton */}

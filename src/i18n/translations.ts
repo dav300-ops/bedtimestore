@@ -1,6 +1,6 @@
 export const translations = {
   en: {
-    storeName: "THE DELUXE BEDTIME STORE",
+    storeName: "THE LA KLASS BEDTIME STORE",
     tagline: "Sleep Beautifully. Feel Beautiful.",
     announcement: "Delivery Guaranteed in 24Hrs",
     nav: {
@@ -157,7 +157,7 @@ export const translations = {
       cvv: "CVV",
       payNow: "Pay {amount}",
       processingPayment: "Securing Transaction...",
-      termsNotice: "By confirming payment, you agree to THE BEDTIME STORE Terms & Conditions and Privacy Policy.",
+      termsNotice: "By confirming payment, you agree to THE LA KLASS BEDTIME STORE Terms & Conditions and Privacy Policy.",
     },
     orderConfirmation: {
       thankYou: "Thank You for Your Order",
@@ -254,7 +254,7 @@ export const translations = {
       actions: "Actions",
     },
     footer: {
-      aboutText: "THE BEDTIME STORE is Bahrain's online luxury destination for women's and children's sleepwear, crafted from pure natural silk and refined satin to bring beauty and comfort to every night.",
+      aboutText: "THE LA KLASS BEDTIME STORE is Bahrain's online luxury destination for women's and children's sleepwear, crafted from pure natural silk and refined satin to bring beauty and comfort to every night.",
       boutiqueLocation: " Kingdom of Bahrain",
       phone: "+973 3966 4739",
       whatsapp: "+973 3966 4739",
@@ -267,7 +267,7 @@ export const translations = {
       termsConditions: "Terms & Conditions",
       refundPolicy: "Refund & Returns Policy",
       shippingPolicy: "Shipping Policy",
-      allRightsReserved: "All rights reserved.  The Bedtime Store.",
+      allRightsReserved: "All rights reserved.  THE LA KLASS BEDTIME STORE.",
       acceptedPayments: "Cash on Delivery",
     },
     mobileMenu: {
@@ -350,7 +350,7 @@ export const translations = {
     },
   },
   ar: {
-    storeName: "ذا بدتايم ستور",
+    storeName: "ذا لا كلاس بدتايم ستور",
     tagline: "نامي بأناقة. واشعري بالجمال.",
     announcement: "توصيل مجاني في مملكة البحرين للطلبات أكثر من ٢٥.٠٠٠ د.ب · يتوفر توصيل سريع في نفس اليوم",
     nav: {
@@ -507,10 +507,10 @@ export const translations = {
       cvv: "رمز الأمان CVV",
       payNow: "ادفعي الآن {amount}",
       processingPayment: "جارٍ تأمين المعاملة...",
-      termsNotice: "بتأكيد الدفع، فإنك توافقين على الشروط والأحكام وسياسة الخصوصية الخاصة بـ ذا بدتايم ستور.",
+      termsNotice: "بتأكيد الدفع، فإنك توافقين على الشروط والأحكام وسياسة الخصوصية الخاصة بـ ذا لا كلاس بدتايم ستور.",
     },
     orderConfirmation: {
-      thankYou: "شكرًا لطلبكِ من ذا بدتايم ستور",
+      thankYou: "شكرًا لطلبكِ من ذا لا كلاس بدتايم ستور",
       confirmedMessage: "تم استلام وتأكيد طلبك رقم {orderNumber}. لقد أرسلنا تفاصيل الفاتورة إلى {email}.",
       trackOrder: "تتبعي حالة طلبك",
       viewReceipt: "عرض وإرسال إيصال الشراء الرسمي",
@@ -604,7 +604,7 @@ export const translations = {
       actions: "الإجراءات",
     },
     footer: {
-      aboutText: "ذا بدتايم ستور هو وجهة الرفاهية في البحرين لملابس النوم النسائية الفاخرة، المصنوعة من حرير التوت الطبيعي والساتان الناعم لتنعمي بأجمل الليالي.",
+      aboutText: "ذا لا كلاس بدتايم ستور هو وجهة الرفاهية في البحرين لملابس النوم النسائية الفاخرة، المصنوعة من حرير التوت الطبيعي والساتان الناعم لتنعمي بأجمل الليالي.",
       boutiqueLocation: "المتجر والورشة: مجمع ٣٣٨، العدلية، مملكة البحرين",
       phone: "+973 1722 8844",
       whatsapp: "+973 3944 5566",
@@ -700,7 +700,7 @@ export const translations = {
     },
   },
   ru: {
-    storeName: "THE DELUXE BEDTIME STORE",
+    storeName: "THE LA KLASS BEDTIME STORE",
     tagline: "Спите красиво. Чувствуйте себя прекрасной.",
     announcement: "Бесплатная доставка по Бахрейну от 25 BHD · Экспресс-доставка за 24 часа",
     nav: {
@@ -857,7 +857,7 @@ export const translations = {
       cvv: "CVV",
       payNow: "Оплатить {amount}",
       processingPayment: "Обработка платежа...",
-      termsNotice: "Подтверждая заказ, вы соглашаетесь с условиями покупки и политикой конфиденциальности THE BEDTIME STORE.",
+      termsNotice: "Подтверждая заказ, вы соглашаетесь с условиями покупки и политикой конфиденциальности THE LA KLASS BEDTIME STORE.",
     },
     orderConfirmation: {
       thankYou: "Спасибо за ваш заказ",
@@ -954,7 +954,7 @@ export const translations = {
       actions: "Действия",
     },
     footer: {
-      aboutText: "THE BEDTIME STORE — премиальный бутик ночной и домашней одежды в Бахрейне. Натуральный шёлк и нежный сатин для вашего комфорта и красоты каждую ночь.",
+      aboutText: "THE LA KLASS BEDTIME STORE — премиальный бутик ночной и домашней одежды в Бахрейне. Натуральный шёлк и нежный сатин для вашего комфорта и красоты каждую ночь.",
       boutiqueLocation: "Королевство Бахрейн",
       phone: "+973 3966 4739",
       whatsapp: "+973 3966 4739",
@@ -967,7 +967,7 @@ export const translations = {
       termsConditions: "Условия использования",
       refundPolicy: "Правила возврата и обмена",
       shippingPolicy: "Условия доставки",
-      allRightsReserved: "Все права защищены. The Bedtime Store.",
+      allRightsReserved: "Все права защищены. THE LA KLASS BEDTIME STORE.",
       acceptedPayments: "Оплата наличными и картами",
     },
     mobileMenu: {
@@ -1050,7 +1050,7 @@ export const translations = {
     },
   },
   fr: {
-    storeName: "THE BEDTIME STORE",
+    storeName: "THE LA KLASS BEDTIME STORE",
     tagline: "Dormez en beauté. Révélez votre éclat.",
     announcement: "Livraison garantie en 24h à Bahreïn",
     nav: {
@@ -1207,7 +1207,7 @@ export const translations = {
       cvv: "CVV",
       payNow: "Régler {amount}",
       processingPayment: "Sécurisation de la Transaction...",
-      termsNotice: "En validant votre commande, vous acceptez les Conditions Générales et la Politique de Confidentialité de THE BEDTIME STORE.",
+      termsNotice: "En validant votre commande, vous acceptez les Conditions Générales et la Politique de Confidentialité de THE LA KLASS BEDTIME STORE.",
     },
     orderConfirmation: {
       thankYou: "Merci pour Votre Commande",
@@ -1304,7 +1304,7 @@ export const translations = {
       actions: "Actions",
     },
     footer: {
-      aboutText: "THE BEDTIME STORE est la maison de référence en ligne à Bahreïn pour la lingerie de nuit féminine et enfantine haut de gamme, confectionnée en pure soie naturelle et satin soyeux pour sublimer chaque nuit.",
+      aboutText: "THE LA KLASS BEDTIME STORE est la maison de référence en ligne à Bahreïn pour la lingerie de nuit féminine et enfantine haut de gamme, confectionnée en pure soie naturelle et satin soyeux pour sublimer chaque nuit.",
       boutiqueLocation: "Royaume de Bahreïn",
       phone: "+973 3966 4739",
       whatsapp: "+973 3966 4739",
@@ -1317,7 +1317,7 @@ export const translations = {
       termsConditions: "Conditions Générales",
       refundPolicy: "Politique d'Échange et Remboursement",
       shippingPolicy: "Conditions de Livraison",
-      allRightsReserved: "Tous droits réservés. The Bedtime Store.",
+      allRightsReserved: "Tous droits réservés. THE LA KLASS BEDTIME STORE.",
       acceptedPayments: "Paiement à la Livraison et Cartes",
     },
     mobileMenu: {

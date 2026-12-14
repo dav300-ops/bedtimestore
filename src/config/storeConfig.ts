@@ -13,7 +13,7 @@ export interface StoreConfig {
 }
 
 export const storeConfig: StoreConfig = {
-  brandName: 'Deluxe Bedtime Store',
+  brandName: 'THE LA KLASS BEDTIME STORE',
   domain: 'thebedtimestore.com',
   freeDeliveryThresholdBHD: 25,
   standardShippingFeeBHD: 1.5,

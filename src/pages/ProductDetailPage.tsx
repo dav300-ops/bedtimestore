@@ -237,7 +237,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                   {galleryImages.map((img, idx) => (
                     <div
                       key={`${product.id}-slide-${idx}`}
-                      className="w-full shrink-0 snap-center aspect-[4/5] bg-[var(--surface-card)] relative"
+                      className="w-full shrink-0 snap-center aspect-[3/4] min-h-[420px] sm:min-h-[520px] bg-[var(--surface-card)] relative p-1"
                     >
                       <img
                         src={img}
@@ -245,7 +245,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                         loading={idx === 0 ? 'eager' : 'lazy'}
                         decoding="async"
                         referrerPolicy="no-referrer"
-                        className="w-full h-full object-cover object-center"
+                        className="w-full h-full object-contain object-center"
                       />
                     </div>
                   ))}
@@ -308,7 +308,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
 
             {/* Desktop Interactive Zoomable Image (>= lg) */}
             <div
-              className="hidden lg:block relative aspect-[3/4] bg-[var(--surface-card)] rounded-[var(--radius-card)] overflow-hidden border border-[var(--line)] cursor-crosshair shadow-xs"
+              className="hidden lg:block relative aspect-[3/4] min-h-[540px] lg:min-h-[640px] bg-[var(--surface-card)] rounded-[var(--radius-card)] overflow-hidden border border-[var(--line)] cursor-crosshair shadow-xs p-1.5"
               onMouseEnter={() => setIsZoomed(true)}
               onMouseLeave={() => setIsZoomed(false)}
               onMouseMove={handleMouseMove}
@@ -316,7 +316,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
               <img
                 src={galleryImages[activeImageIndex] || galleryImages[0]}
                 alt={displayName}
-                className={`w-full h-full object-cover object-center transition-transform duration-200 ${
+                className={`w-full h-full object-contain object-center transition-transform duration-200 ${
                   isZoomed ? 'scale-150 origin-center' : 'scale-100'
                 }`}
                 style={
@@ -369,13 +369,13 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                     key={idx}
                     type="button"
                     onClick={() => setActiveImageIndex(idx)}
-                    className={`w-20 h-24 rounded-xs overflow-hidden border-2 transition-all shrink-0 cursor-pointer ${
+                    className={`w-20 h-24 bg-[var(--surface-card)] rounded-xs overflow-hidden border-2 transition-all shrink-0 cursor-pointer p-0.5 ${
                       activeImageIndex === idx
                         ? 'border-[var(--maroon-700)] ring-2 ring-[var(--gold-decor)] shadow-xs'
                         : 'border-[var(--line)] opacity-75 hover:opacity-100 hover:border-[var(--gold-decor)]'
                     }`}
                   >
-                    <img src={img} alt="" className="w-full h-full object-cover" />
+                    <img src={img} alt="" className="w-full h-full object-contain object-center" />
                   </button>
                 ))}
               </div>
@@ -899,12 +899,12 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                     setActiveImageIndex(idx);
                     setIsAlbumModalOpen(true);
                   }}
-                  className="group relative aspect-[3/4] rounded-[var(--radius-card)] overflow-hidden border border-[var(--line)] hover:border-[var(--gold-decor)] bg-[var(--surface-champagne)] cursor-pointer shadow-xs transition-all duration-300 hover:shadow-[var(--shadow-soft)]"
+                  className="group relative aspect-[3/4] rounded-[var(--radius-card)] overflow-hidden border border-[var(--line)] hover:border-[var(--gold-decor)] bg-[var(--surface-card)] cursor-pointer shadow-xs transition-all duration-300 hover:shadow-[var(--shadow-soft)] p-1.5"
                 >
                   <img
                     src={img}
                     alt={`${displayName} - Photo ${idx + 1}`}
-                    className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                    className="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-[1.03]"
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-[var(--maroon-900)]/0 group-hover:bg-[var(--maroon-900)]/25 transition-colors flex items-center justify-center">

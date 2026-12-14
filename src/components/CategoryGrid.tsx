@@ -54,14 +54,14 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({ onSelectCategory }) 
               <button
                 key={cat.id}
                 onClick={() => onSelectCategory(cat.id)}
-                className="group relative flex flex-col rounded-[var(--radius-card)] overflow-hidden p-3.5 text-left rtl:text-right transition-all duration-300 hover:shadow-[var(--shadow-soft)] hover:-translate-y-1 cursor-pointer bg-[var(--surface-card)] border border-[var(--line)] hover:border-[var(--gold-decor)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
+                className="group relative flex flex-col rounded-[var(--radius-card)] overflow-hidden p-2 sm:p-2.5 text-left rtl:text-right transition-all duration-300 hover:shadow-[var(--shadow-soft)] hover:-translate-y-1 cursor-pointer bg-[var(--surface-card)] border border-[var(--line)] hover:border-[var(--gold-decor)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)]"
               >
-                {/* Visual Thumbnail with clean white container */}
-                <div className="w-full aspect-square rounded-[calc(var(--radius-card)-4px)] overflow-hidden bg-[var(--surface-card)] mb-2.5 relative border border-[var(--line)]/60 group-hover:border-[var(--gold-decor)]/60 transition-colors">
+                {/* Visual Thumbnail with clean white container, full uncropped view */}
+                <div className="w-full aspect-[3/4] rounded-[calc(var(--radius-card)-4px)] overflow-hidden bg-[var(--surface-card)] mb-2 relative border border-[var(--line)]/60 group-hover:border-[var(--gold-decor)]/60 transition-colors flex items-center justify-center">
                   <img
                     src={catImage}
                     alt={name}
-                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-contain object-center group-hover:scale-[1.03] transition-transform duration-500"
                     loading="lazy"
                     referrerPolicy="no-referrer"
                   />

@@ -200,7 +200,7 @@ export const AccountPage: React.FC<AccountPageProps> = ({
             <div className="space-y-1">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="text-xs font-semibold uppercase tracking-widest text-[var(--gold-text)] gold-text-rtl-weight">
-                  {isAr ? 'عضوية ذا بدتايم ستور' : 'Boutique Client Profile'}
+                  {isAr ? 'عضوية ذا لا كلاس بدتايم ستور' : 'Boutique Client Profile'}
                 </span>
               </div>
 
@@ -346,11 +346,11 @@ export const AccountPage: React.FC<AccountPageProps> = ({
                                 className="flex items-center gap-3 p-2 bg-[var(--surface-page)] hover:bg-[var(--surface-champagne)] border border-[var(--line)] rounded-xs transition-colors cursor-pointer group"
                                 title={isAr ? 'انقري لعرض تفاصيل القطعة' : 'Click to view product details'}
                               >
-                                <div className="w-12 h-14 bg-[var(--surface-card)] rounded-xs overflow-hidden border border-[var(--gold-decor)] shrink-0 relative shadow-2xs">
+                                <div className="w-14 h-16 bg-[var(--surface-card)] rounded-xs overflow-hidden border border-[var(--gold-decor)] shrink-0 relative shadow-2xs">
                                   <img
                                     src={imgUrl}
                                     alt={isAr ? item.nameAr : item.nameEn}
-                                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform"
+                                    className="w-full h-full object-contain object-center group-hover:scale-105 transition-transform"
                                   />
                                   {item.quantity > 1 && (
                                     <span className="absolute bottom-0 right-0 bg-[var(--maroon-900)] text-[var(--text-on-maroon)] text-[9px] font-mono px-1 rounded-tl-xs">
@@ -844,7 +844,7 @@ export const AccountPage: React.FC<AccountPageProps> = ({
                             <img
                               src={img}
                               alt={isAr ? item.nameAr : item.nameEn}
-                              className="w-10 h-12 object-cover rounded-[var(--radius-card)] border border-[var(--line)] shrink-0"
+                              className="w-12 h-14 object-contain bg-[var(--surface-card)] rounded-[var(--radius-card)] border border-[var(--line)] shrink-0"
                             />
                             <div className="min-w-0">
                               <p className="font-semibold text-[var(--text-strong)] truncate">

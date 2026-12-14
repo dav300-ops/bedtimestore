@@ -101,7 +101,7 @@ export const ProductCarousel: React.FC<ProductCarouselProps> = ({
           {products.map((product) => (
             <div
               key={product.id}
-              className="w-[46vw] min-w-[168px] max-w-[240px] sm:w-[280px] sm:max-w-none lg:w-[290px] shrink-0 snap-start"
+              className="w-[52vw] min-w-[184px] max-w-[270px] sm:w-[300px] sm:max-w-none lg:w-[320px] shrink-0 snap-start"
             >
               <ProductCard
                 product={product}

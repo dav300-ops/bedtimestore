@@ -226,23 +226,23 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
               <button
                 type="button"
                 onClick={() => onNavigate('home')}
-                aria-label="Deluxe Bedtime Store"
+                aria-label="THE LA KLASS BEDTIME STORE"
                 className="min-h-[44px] px-1 text-start group cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] rounded-md flex items-center gap-2 shrink-0"
               >
-                <div className="w-8 h-8 rounded-full border border-[var(--gold-decor)] bg-[var(--maroon-900)] overflow-hidden flex items-center justify-center shadow-xs shrink-0 group-hover:scale-105 transition-transform">
+                <div className="w-9 h-9 rounded-full border border-[var(--gold-decor)] bg-[var(--maroon-900)] overflow-hidden flex items-center justify-center p-0.5 shadow-xs shrink-0 group-hover:scale-105 transition-transform">
                   <img
                     src={boutiqueLogo}
-                    alt="Deluxe Bedtime Store"
-                    className="w-full h-full object-cover"
+                    alt="THE LA KLASS BEDTIME STORE"
+                    className="w-full h-full object-contain"
                   />
                 </div>
 
                 {/* Hidden below 480px so it never crowds mobile icon controls */}
                 <span
-                  className="hidden min-[480px]:inline-block font-serif text-xs min-[480px]:text-sm lg:text-base font-semibold tracking-[0.12em] lg:tracking-[0.22em] uppercase text-[var(--gold-decor)] group-hover:text-[var(--gold-soft)] transition-colors select-none leading-none pt-0.5 whitespace-nowrap"
+                  className="hidden min-[480px]:inline-block font-serif text-[11px] min-[480px]:text-xs lg:text-sm font-semibold tracking-[0.08em] lg:tracking-[0.14em] uppercase text-[var(--gold-decor)] group-hover:text-[var(--gold-soft)] transition-colors select-none leading-none pt-0.5 whitespace-nowrap"
                   style={{ fontFamily: 'var(--font-heading)' }}
                 >
-                  DELUXE BEDTIME STORE
+                  THE LA KLASS BEDTIME STORE
                 </span>
               </button>
             </div>
@@ -356,7 +356,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage, current
                         </span>
                       </span>
                       <span className="font-serif italic text-[var(--gold-text)]">
-                        Deluxe Bedtime Store
+                        THE LA KLASS BEDTIME STORE
                       </span>
                     </div>
                   </div>

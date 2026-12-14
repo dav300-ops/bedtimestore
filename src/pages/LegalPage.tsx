@@ -65,8 +65,8 @@ export const LegalPage: React.FC<LegalPageProps> = ({
               </h2>
               <p>
                 {language === 'ar'
-                  ? 'يقوم ذا بدتايم ستور (THE DELUXE BEDTIME STORE) بتوصيل جميع الطلبات الفاخرة لكافة مناطق مملكة البحرين عبر أسطول سيارات مجهز ومكيف لضمان وصول حرير وأقمشة ملابس النوم بأعلى معايير النظافة والجودة.'
-                  : 'THE BEDTIME STORE delivers luxury nightwear to all governorates and areas in the Kingdom of Bahrain using climate-controlled courier vehicles to maintain the delicate drape and pristine finish of pure silk.'}
+                  ? 'يقوم ذا لا كلاس بدتايم ستور (THE LA KLASS BEDTIME STORE) بتوصيل جميع الطلبات الفاخرة لكافة مناطق مملكة البحرين عبر أسطول سيارات مجهز ومكيف لضمان وصول حرير وأقمشة ملابس النوم بأعلى معايير النظافة والجودة.'
+                  : 'THE LA KLASS BEDTIME STORE delivers luxury nightwear to all governorates and areas in the Kingdom of Bahrain using climate-controlled courier vehicles to maintain the delicate drape and pristine finish of pure silk.'}
               </p>
               <ul className="list-disc pl-5 rtl:pl-0 rtl:pr-5 space-y-2">
                 <li><strong className="text-[var(--text-strong)]">{language === 'ar' ? 'التوصيل العادي:' : 'Standard Delivery:'}</strong> {language === 'ar' ? 'خلال ٢٤ إلى ٤٨ ساعة بقيمة ١.٥٠٠ د.ب لجميع مناطق البحرين.' : 'Within 24-48 hours at a flat rate of 1.500 BHD.'}</li>
@@ -114,8 +114,8 @@ export const LegalPage: React.FC<LegalPageProps> = ({
               </h2>
               <p>
                 {language === 'ar'
-                  ? 'مرحبًا بكم في متجر ذا بدتايم ستور. تم تسجيل المتجر كمؤسسة تجارية مرخصة في مملكة البحرين. الأسعار المعروضة بالدينار البحريني (BHD) وتشمل الضرائب المطبقة.'
-                  : 'Welcome to THE BEDTIME STORE. All prices are listed in Bahraini Dinars (BHD). By using this site, you agree to comply with all terms and applicable laws of the Kingdom of Bahrain.'}
+                  ? 'مرحبًا بكم في متجر ذا لا كلاس بدتايم ستور. تم تسجيل المتجر كمؤسسة تجارية مرخصة في مملكة البحرين. الأسعار المعروضة بالدينار البحريني (BHD) وتشمل الضرائب المطبقة.'
+                  : 'Welcome to THE LA KLASS BEDTIME STORE. All prices are listed in Bahraini Dinars (BHD). By using this site, you agree to comply with all terms and applicable laws of the Kingdom of Bahrain.'}
               </p>
             </div>
           )}

@@ -9,6 +9,7 @@ import { Product } from '../types';
 import { Sparkles, Shield, Truck, RefreshCw, Star, Images, Maximize2, ArrowRight } from 'lucide-react';
 import { GoogleReviewsSection } from '../components/GoogleReviewsSection';
 import { SILK_PJ_IMAGE } from '../assets/images';
+import { BoutiqueImageFrame } from '../components/BoutiqueImageFrame';
 
 interface HomePageProps {
   onNavigate: (page: string, params?: any) => void;
@@ -71,19 +72,21 @@ export const HomePage: React.FC<HomePageProps> = ({
       {/* 5. Editorial Spotlight Banner (--surface-champagne highlight band) */}
       <section className="bg-[var(--surface-champagne)] py-16 border-y border-[var(--line)]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             
-            <div className="lg:col-span-5 bg-[var(--surface-card)] p-3 rounded-[var(--radius-card)] shadow-[var(--shadow-soft)] border border-[var(--gold-decor)]/60">
-              <img
+            <div className="lg:col-span-5 w-full max-w-md sm:max-w-lg lg:max-w-none mx-auto rounded-[var(--radius-card)] overflow-hidden shadow-[var(--shadow-soft)] border border-[var(--gold-decor)]/60 bg-[#f6efe2]">
+              <BoutiqueImageFrame
                 src={SILK_PJ_IMAGE}
                 alt="Mulberry Silk Tailored Pajamas"
-                className="w-full aspect-[4/5] object-cover rounded-[calc(var(--radius-card)-4px)]"
+                variant="feature"
+                width={794}
+                height={1080}
+                sizes="(max-width: 639px) 92vw, (max-width: 1023px) 512px, 480px"
                 loading="lazy"
-                referrerPolicy="no-referrer"
               />
             </div>
 
-            <div className="lg:col-span-7 space-y-5 lg:pl-8 rtl:lg:pl-0 rtl:lg:pr-8">
+            <div className="lg:col-span-7 space-y-5 lg:ps-6">
               <span className="text-xs font-semibold uppercase tracking-widest text-[var(--gold-text)] gold-text-rtl-weight">
                 {language === 'ar' ? 'حرفية الخياطة الراقية' : 'Boutique Craftsmanship'}
               </span>
@@ -95,7 +98,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <p className="text-sm sm:text-base text-[var(--text-body)] leading-relaxed font-light">
                 {language === 'ar'
                   ? 'كل غرزة في مجموعاتنا صُممت لتحتضن بشرتك بلطف فائق. نستخدم حرير طبيعي نقي عيار ٢٢ موميه يعمل على الحفاظ على ترطيب البشرة ومنع تجعد الشعر أثناء النوم، لتبدئي كل صباح بإشراقة طبيعية.'
-                  : 'Every thread in THE BEDTIME STORE collection is meticulously balanced between skin-loving nourishment and regal silhouette. Designed in our Bahrain atelier, our sleep sets breathe effortlessly in Gulf climates while maintaining immaculate drape.'}
+                  : 'Every thread in THE LA KLASS BEDTIME STORE collection is meticulously balanced between skin-loving nourishment and regal silhouette. Designed in our Bahrain atelier, our sleep sets breathe effortlessly in Gulf climates while maintaining immaculate drape.'}
               </p>
               
               <div className="pt-2">
@@ -186,49 +189,50 @@ export const HomePage: React.FC<HomePageProps> = ({
                       onNavigate('album');
                     }
                   }}
-                  className="group relative bg-[var(--maroon-700)]/40 rounded-[var(--radius-card)] overflow-hidden border border-[var(--gold-decor)]/30 hover:border-[var(--gold-decor)] transition-all cursor-pointer shadow-lg"
+                  className="group relative bg-[var(--maroon-700)]/40 rounded-[var(--radius-card)] overflow-hidden border border-[var(--gold-decor)]/30 hover:border-[var(--gold-decor)] transition-all cursor-pointer shadow-lg flex flex-col"
                 >
-                  <div className="aspect-[3/4] overflow-hidden relative">
+                  <div className="aspect-[3/4] overflow-hidden relative bg-[var(--surface-card)] flex items-center justify-center">
                     <img
                       src={(p.images?.[0] && p.images[0].trim() !== '') ? p.images[0] : '/images/hero_pic.jpeg'}
                       alt={language === 'ar' ? p.nameAr : p.nameEn}
-                      className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                      className="w-full h-full object-contain object-center transition-transform duration-700 group-hover:scale-[1.03]"
                       loading="lazy"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[var(--maroon-900)]/90 via-[var(--maroon-900)]/25 to-transparent opacity-70 group-hover:opacity-85 transition-opacity" />
-                    
+
                     <div className="absolute top-2.5 left-2.5 rtl:left-auto rtl:right-2.5 bg-[var(--maroon-900)]/85 backdrop-blur-md text-[var(--text-on-maroon)] text-[10px] font-mono font-semibold px-2 py-0.5 rounded-xs flex items-center gap-1 z-10 border border-[var(--gold-decor)]/30">
                       <Images className="w-3 h-3 text-[var(--gold-decor)]" />
                       <span>{p.images.length} {language === 'ar' ? 'صور' : 'Photos'}</span>
                     </div>
 
                     <div className="absolute top-2.5 right-2.5 rtl:right-auto rtl:left-2.5 opacity-0 group-hover:opacity-100 transition-opacity">
-                      <span className="p-1.5 rounded-full bg-white/20 hover:bg-[var(--surface-card)] text-[var(--text-on-maroon)] hover:text-[var(--gold-text)] transition-colors block">
+                      <span className="p-1.5 rounded-full bg-[var(--maroon-900)]/80 hover:bg-[var(--surface-card)] text-[var(--text-on-maroon)] hover:text-[var(--gold-text)] transition-colors block shadow-xs">
                         <Maximize2 className="w-3.5 h-3.5" />
                       </span>
                     </div>
+                  </div>
 
-                    <div className="absolute bottom-3 inset-x-3 space-y-1">
+                  <div className="p-3 bg-[var(--maroon-900)]/95 space-y-1 flex-1 flex flex-col justify-between border-t border-[var(--gold-decor)]/30">
+                    <div>
                       <p className="text-[10px] uppercase tracking-wider text-[var(--gold-soft)] font-medium">
                         {language === 'ar' ? p.categoryNameAr : p.categoryNameEn}
                       </p>
                       <h4 className="font-heading text-sm font-semibold text-[var(--text-on-maroon)] truncate">
                         {language === 'ar' ? p.nameAr : p.nameEn}
                       </h4>
-                      <div className="flex items-center justify-between text-xs pt-1 border-t border-white/20">
-                        <span className="text-[var(--text-on-maroon)] font-bold tabular-nums">
-                          {formatBHD(p.salePrice ?? p.price)}
+                    </div>
+                    <div className="flex items-center justify-between text-xs pt-1.5 border-t border-white/15">
+                      <span className="text-[var(--text-on-maroon)] font-bold tabular-nums">
+                        {formatBHD(p.salePrice ?? p.price)}
+                      </span>
+                      {totalStock > 0 ? (
+                        <span className="text-[10px] text-[var(--gold-soft)] font-medium">
+                          {`${totalStock} in Stock`}
                         </span>
-                        {totalStock > 0 ? (
-                          <span className="text-[10px] text-[var(--gold-soft)] font-medium">
-                            {`${totalStock} in Stock`}
-                          </span>
-                        ) : (
-                          <span className="text-[10px] bg-[var(--red-600)] text-[var(--text-on-maroon)] px-1.5 py-0.5 rounded-xs font-semibold">
-                            Out of Stock
-                          </span>
-                        )}
-                      </div>
+                      ) : (
+                        <span className="text-[10px] bg-[var(--red-600)] text-[var(--text-on-maroon)] px-1.5 py-0.5 rounded-xs font-semibold">
+                          Out of Stock
+                        </span>
+                      )}
                     </div>
                   </div>
                 </div>
@@ -247,7 +251,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             ? 'تجارب حقيقية وتقييمات موثقة عبر جوجل من عميلاتنا في مملكة البحرين ودول الخليج العربي.'
             : 'Real feedback, verified ratings, and authentic reviews from shoppers across Bahrain.'
         }
-        brandName="THE BEDTIME STORE"
+        brandName="THE LA KLASS BEDTIME STORE"
         rating={4.9}
         reviewCount={148}
       />

@@ -356,7 +356,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
         {/* Header */}
         <div className="text-center max-w-xl mx-auto mb-10 space-y-1">
           <span className="text-xs font-semibold uppercase tracking-widest text-[var(--gold-text)] gold-text-rtl-weight">
-            {language === 'ar' ? 'البحرين · الدفع الآمن والمشفر' : 'The Deluxe Bedtime Store · Secure Checkout'}
+            {language === 'ar' ? 'البحرين · الدفع الآمن والمشفر' : 'THE LA KLASS BEDTIME STORE · Secure Checkout'}
           </span>
           <h1 className="font-heading text-3xl font-semibold text-[var(--gold-text)]">
             {t.checkout.title}
@@ -932,7 +932,7 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
                         <img
                           src={(item.product.images?.[0] && item.product.images[0].trim() !== '') ? item.product.images[0] : '/images/hero_pic.jpeg'}
                           alt=""
-                          className="w-12 h-14 object-cover rounded-xs border border-[var(--line)]"
+                          className="w-14 h-16 object-contain bg-[var(--surface-card)] rounded-xs border border-[var(--line)] shrink-0"
                         />
                         <div>
                           <p className="font-semibold text-[var(--text-strong)] line-clamp-1">

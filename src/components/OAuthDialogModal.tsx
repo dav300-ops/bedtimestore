@@ -88,7 +88,7 @@ export const OAuthDialogModal: React.FC<OAuthDialogModalProps> = ({
                   {isAr ? 'تسجيل الدخول باستخدام Google' : 'Sign in with Google'}
                 </h3>
                 <p className="text-[11px] text-[var(--text-muted)]">
-                  {isAr ? 'المتابعة إلى ذا بدتايم ستور' : 'to continue to The Bedtime Store'}
+                  {isAr ? 'المتابعة إلى ذا لا كلاس بدتايم ستور' : 'to continue to THE LA KLASS BEDTIME STORE'}
                 </p>
               </div>
             </div>
@@ -110,7 +110,7 @@ export const OAuthDialogModal: React.FC<OAuthDialogModalProps> = ({
                   {isAr ? 'تفويض تطبيق GitHub OAuth' : 'Authorize GitHub Application'}
                 </h3>
                 <p className="text-[11px] text-[var(--surface-champagne)]/80">
-                  The Bedtime Store by @bedtime-boutique-bh
+                  THE LA KLASS BEDTIME STORE by @bedtime-boutique-bh
                 </p>
               </div>
             </div>
@@ -133,8 +133,8 @@ export const OAuthDialogModal: React.FC<OAuthDialogModalProps> = ({
                 </p>
                 <p className="text-[11px] text-[var(--text-muted)]">
                   {isAr
-                    ? 'ستشارك Google اسمك وعنوان بريدك الإلكتروني وصورة ملفك الشخصي مع ذا بدتايم ستور.'
-                    : 'To continue, Google will share your name, email address, language preference, and profile picture with The Bedtime Store.'}
+                    ? 'ستشارك Google اسمك وعنوان بريدك الإلكتروني وصورة ملفك الشخصي مع ذا لا كلاس بدتايم ستور.'
+                    : 'To continue, Google will share your name, email address, language preference, and profile picture with THE LA KLASS BEDTIME STORE.'}
                 </p>
               </div>
 

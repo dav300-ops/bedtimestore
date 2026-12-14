@@ -244,7 +244,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
 
         <div className="flex items-center justify-center gap-1.5 text-xs uppercase tracking-widest text-[var(--gold-decor)] font-semibold mb-1">
           <Sparkles className="w-3.5 h-3.5 text-[var(--gold-decor)]" />
-          <span>{isAr ? 'ذا بدتايم ستور · البحرين' : 'The Bedtime Store '}</span>
+          <span>{isAr ? 'ذا لا كلاس بدتايم ستور · البحرين' : 'THE LA KLASS BEDTIME STORE'}</span>
         </div>
 
         <h2 className="font-heading text-2xl sm:text-3xl font-semibold text-[var(--text-on-maroon)]">
@@ -623,8 +623,8 @@ export const AuthModal: React.FC<AuthModalProps> = ({
               />
               <span>
                 {isAr
-                  ? 'أوافق على الشروط والأحكام وسياسة الخصوصية الخاصة بمتجر ذا بدتايم ستور في مملكة البحرين.'
-                  : 'I agree to THE BEDTIME STORE Boutique Terms & Conditions and Privacy Policy.'}
+                  ? 'أوافق على الشروط والأحكام وسياسة الخصوصية الخاصة بمتجر ذا لا كلاس بدتايم ستور في مملكة البحرين.'
+                  : 'I agree to THE LA KLASS BEDTIME STORE Boutique Terms & Conditions and Privacy Policy.'}
               </span>
             </label>
 

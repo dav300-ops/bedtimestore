@@ -23,7 +23,7 @@ export const ProductGrid: React.FC<ProductGridProps> = ({
 }) => {
   if (isLoading) {
     return (
-      <div className="w-full px-4 sm:px-6 md:px-12 py-6">
+      <div className="w-full px-3 sm:px-5 md:px-8 py-6">
         <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-4 md:gap-5">
           {Array.from({ length: 8 }).map((_, idx) => (
             <ProductCardSkeleton key={`skeleton-${idx}`} />
@@ -40,7 +40,7 @@ export const ProductGrid: React.FC<ProductGridProps> = ({
   return (
     <section
       aria-label="Products catalog"
-      className="w-full px-4 sm:px-6 md:px-12 py-6"
+      className="w-full px-3 sm:px-5 md:px-8 py-6"
     >
       {/* 2-col 12px gap on mobile; 3-col on lg; 4-col on xl */}
       <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-4 md:gap-5">

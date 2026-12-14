@@ -211,3 +211,57 @@ html[dir="rtl"],
 ::-webkit-scrollbar-thumb:hover {
   background: var(--maroon-600);
 }
+
+/* Reusable Boutique Image Framing Utilities */
+.boutique-media-frame {
+  --hero-img-pos: center top;
+  --feature-img-pos: center center;
+  position: relative;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  background-color: #f6efe2;
+}
+
+.boutique-media-frame--hero {
+  aspect-ratio: 4 / 5;
+  max-height: 70vh;
+}
+
+@media (min-width: 1024px) {
+  .boutique-media-frame--hero {
+    max-height: none;
+  }
+}
+
+.boutique-media-frame--portrait,
+.boutique-media-frame--feature {
+  aspect-ratio: 3 / 4;
+}
+
+.boutique-media-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.boutique-media-img--hero {
+  object-fit: cover;
+  object-position: var(--hero-img-pos, center top);
+}
+
+.boutique-media-img--feature {
+  object-fit: cover;
+  object-position: var(--feature-img-pos, center center);
+}
+
+.boutique-media-img--contain {
+  object-fit: contain;
+  object-position: center;
+}
+
+.boutique-media-img--cover {
+  object-fit: cover;
+  object-position: center;
+}
+

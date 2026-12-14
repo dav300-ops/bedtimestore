@@ -96,7 +96,7 @@ export const QuickViewModal: React.FC<QuickViewModalProps> = ({
         className="fixed inset-0 bg-[var(--scrim-dark)] backdrop-blur-xs transition-opacity"
       />
 
-      <div className="relative bg-[var(--surface-card)] rounded-[var(--radius-card)] max-w-3xl w-full overflow-hidden shadow-[var(--shadow-soft)] z-10 border border-[var(--line)]">
+      <div className="relative bg-[var(--surface-card)] rounded-[var(--radius-card)] max-w-4xl w-full overflow-hidden shadow-[var(--shadow-soft)] z-10 border border-[var(--line)]">
         {/* Close Button */}
         <button
           onClick={onClose}
@@ -109,14 +109,14 @@ export const QuickViewModal: React.FC<QuickViewModalProps> = ({
         <div className="grid grid-cols-1 md:grid-cols-2">
           
           {/* Gallery View */}
-          <div className="p-6 bg-[var(--surface-page)] flex flex-col justify-between border-b md:border-b-0 md:border-r rtl:md:border-r-0 rtl:md:border-l border-[var(--line)]">
-            <div className="aspect-[3/4] bg-[var(--surface-card)] rounded-[calc(var(--radius-card)-4px)] overflow-hidden relative shadow-inner">
+          <div className="p-3 sm:p-4 bg-[var(--surface-page)] flex flex-col justify-between border-b md:border-b-0 md:border-r rtl:md:border-r-0 rtl:md:border-l border-[var(--line)]">
+            <div className="aspect-[3/4] min-h-[360px] sm:min-h-[460px] bg-[var(--surface-card)] rounded-[calc(var(--radius-card)-4px)] overflow-hidden relative shadow-inner p-1.5">
               <img
                 src={(product.images?.[activeImageIndex] && product.images[activeImageIndex].trim() !== '')
                   ? product.images[activeImageIndex]
                   : ((product.images?.[0] && product.images[0].trim() !== '') ? product.images[0] : '/images/hero_pic.jpeg')}
                 alt={displayName}
-                className="w-full h-full object-cover object-center"
+                className="w-full h-full object-contain object-center"
                 referrerPolicy="no-referrer"
               />
             </div>
@@ -128,13 +128,13 @@ export const QuickViewModal: React.FC<QuickViewModalProps> = ({
                   <button
                     key={idx}
                     onClick={() => setActiveImageIndex(idx)}
-                    className={`w-14 h-16 rounded-xs overflow-hidden border transition-all cursor-pointer ${
+                    className={`w-14 h-16 bg-[var(--surface-card)] rounded-xs overflow-hidden border transition-all cursor-pointer p-0.5 ${
                       activeImageIndex === idx
                         ? 'border-[var(--maroon-700)] ring-1 ring-[var(--maroon-700)]'
                         : 'border-[var(--line)] opacity-70 hover:opacity-100'
                     }`}
                   >
-                    <img src={(img && img.trim() !== '') ? img : '/images/hero_pic.jpeg'} alt="" className="w-full h-full object-cover" />
+                    <img src={(img && img.trim() !== '') ? img : '/images/hero_pic.jpeg'} alt="" className="w-full h-full object-contain object-center" />
                   </button>
                 ))}
               </div>

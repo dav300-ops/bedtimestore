@@ -276,7 +276,7 @@ class MyFatoorahService {
           request.CustomerReference
         )}`,
         CustomerReference: request.CustomerReference,
-        UserDefinedField: request.UserDefinedField || 'THE BEDTIME STORE Luxury Boutique',
+        UserDefinedField: request.UserDefinedField || 'THE LA KLASS BEDTIME STORE Luxury Boutique',
       },
     };
   }

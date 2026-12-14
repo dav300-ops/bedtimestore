@@ -63,7 +63,7 @@ function getOtpCopy(lang: EmailLanguage, expiryMinutes: number): OtpEmailCopy {
   switch (lang) {
     case 'ar':
       return {
-        subject: 'رمز التحقق لتسجيل دخول المشرف — ذا بدتايم ستور',
+        subject: 'رمز التحقق لتسجيل دخول المشرف — ذا لا كلاس بدتايم ستور',
         heading: 'رمز الدخول السريع للمشرف',
         subtitle: 'استخدمي هذا الرمز المكوّن من 6 أرقام لإتمام تسجيل الدخول إلى لوحة التحكم الإدارية.',
         codeLabel: 'رمز التحقق المؤقت',
@@ -74,11 +74,11 @@ function getOtpCopy(lang: EmailLanguage, expiryMinutes: number): OtpEmailCopy {
         deviceLabel: 'الجهاز والمتصفح',
         warning:
           'إذا لم تطلبي هذا الرمز، يرجى تجاهل هذه الرسالة والتفكير في تغيير كلمة مرور حسابك فوراً.',
-        footer: 'ذا بدتايم ستور · مملكة البحرين',
+        footer: 'ذا لا كلاس بدتايم ستور · مملكة البحرين',
       };
     case 'ru':
       return {
-        subject: 'Код входа администратора — Deluxe Bedtime Store',
+        subject: 'Код входа администратора — THE LA KLASS BEDTIME STORE',
         heading: 'Код для входа в панель администратора',
         subtitle: 'Введите этот 6-значный код для входа в панель управления бутиком.',
         codeLabel: 'Ваш одноразовый код',
@@ -89,11 +89,11 @@ function getOtpCopy(lang: EmailLanguage, expiryMinutes: number): OtpEmailCopy {
         deviceLabel: 'Устройство',
         warning:
           'Если вы не запрашивали этот код, проигнорируйте это письмо и рассмотрите возможность смены пароля.',
-        footer: 'Deluxe Bedtime Store · Королевство Бахрейн',
+        footer: 'THE LA KLASS BEDTIME STORE · Королевство Бахрейн',
       };
     case 'fr':
       return {
-        subject: 'Code de connexion administrateur — Deluxe Bedtime Store',
+        subject: 'Code de connexion administrateur — THE LA KLASS BEDTIME STORE',
         heading: 'Votre code de connexion administrateur',
         subtitle: 'Saisissez ce code à 6 chiffres pour accéder au tableau de bord administrateur.',
         codeLabel: 'Code à usage unique',
@@ -104,14 +104,14 @@ function getOtpCopy(lang: EmailLanguage, expiryMinutes: number): OtpEmailCopy {
         deviceLabel: 'Appareil',
         warning:
           'Si vous n’êtes pas à l’origine de cette demande, ignorez cet e-mail et envisagez de modifier votre mot de passe.',
-        footer: 'Deluxe Bedtime Store · Royaume de Bahreïn',
+        footer: 'THE LA KLASS BEDTIME STORE · Royaume de Bahreïn',
       };
     case 'en':
     default:
       return {
-        subject: 'Admin Sign-In Verification Code — Deluxe Bedtime Store',
+        subject: 'Admin Sign-In Verification Code — THE LA KLASS BEDTIME STORE',
         heading: 'Administrator Verification Code',
-        subtitle: 'Use this 6-digit single-use code to sign in to the Deluxe Bedtime Store Admin Portal.',
+        subtitle: 'Use this 6-digit single-use code to sign in to the THE LA KLASS BEDTIME STORE Admin Portal.',
         codeLabel: 'One-Time Verification Code',
         expiryNote: `This code expires in ${expiryMinutes} minutes and can only be used once.`,
         metaTitle: 'Request Details',
@@ -120,7 +120,7 @@ function getOtpCopy(lang: EmailLanguage, expiryMinutes: number): OtpEmailCopy {
         deviceLabel: 'Device / Browser',
         warning:
           "If you didn't request this, ignore this email and consider changing your password.",
-        footer: 'Deluxe Bedtime Store · Kingdom of Bahrain',
+        footer: 'THE LA KLASS BEDTIME STORE · Kingdom of Bahrain',
       };
   }
 }
@@ -145,7 +145,7 @@ function getLoginAlertCopy(lang: EmailLanguage): LoginAlertCopy {
       return {
         subject: 'تنبيه أمني: تسجيل دخول جديد إلى حساب المشرف',
         heading: 'تم تسجيل دخول جديد إلى لوحة الإدارة',
-        intro: 'تم تسجيل دخول ناجح إلى حساب المشرف الخاص بك في ذا بدتايم ستور.',
+        intro: 'تم تسجيل دخول ناجح إلى حساب المشرف الخاص بك في ذا لا كلاس بدتايم ستور.',
         metaTitle: 'بيانات الجلسة',
         timeLabel: 'وقت الدخول',
         ipLabel: 'عنوان IP',
@@ -154,13 +154,13 @@ function getLoginAlertCopy(lang: EmailLanguage): LoginAlertCopy {
         methodValue: 'رمز التحقق عبر البريد الإلكتروني (بدون كلمة مرور)',
         advice:
           'إذا لم تقومي بتسجيل الدخول هذا، قومي بتسجيل الخروج فوراً وتغيير كلمة مرورك وتعطيل تسجيل الدخول بالرمز من إعدادات الأمان.',
-        footer: 'ذا بدتايم ستور · مملكة البحرين',
+        footer: 'ذا لا كلاس بدتايم ستور · مملكة البحرين',
       };
     case 'ru':
       return {
-        subject: 'Новый вход в ваш аккаунт администратора — Deluxe Bedtime Store',
+        subject: 'Новый вход в ваш аккаунт администратора — THE LA KLASS BEDTIME STORE',
         heading: 'Выполнен новый вход в панель администратора',
-        intro: 'Зафиксирован успешный вход в ваш аккаунт администратора Deluxe Bedtime Store.',
+        intro: 'Зафиксирован успешный вход в ваш аккаунт администратора THE LA KLASS BEDTIME STORE.',
         metaTitle: 'Сведения о входе',
         timeLabel: 'Время входа',
         ipLabel: 'IP-адрес',
@@ -169,13 +169,13 @@ function getLoginAlertCopy(lang: EmailLanguage): LoginAlertCopy {
         methodValue: 'Одноразовый код по электронной почте',
         advice:
           'Если это были не вы, немедленно смените пароль и отключите вход по коду электронной почты в настройках безопасности.',
-        footer: 'Deluxe Bedtime Store · Королевство Бахрейн',
+        footer: 'THE LA KLASS BEDTIME STORE · Королевство Бахрейн',
       };
     case 'fr':
       return {
-        subject: 'Nouvelle connexion à votre compte administrateur — Deluxe Bedtime Store',
+        subject: 'Nouvelle connexion à votre compte administrateur — THE LA KLASS BEDTIME STORE',
         heading: 'Nouvelle connexion administrateur détectée',
-        intro: 'Une connexion réussie a été effectuée sur votre compte administrateur Deluxe Bedtime Store.',
+        intro: 'Une connexion réussie a été effectuée sur votre compte administrateur THE LA KLASS BEDTIME STORE.',
         metaTitle: 'Détails de la session',
         timeLabel: 'Heure de connexion',
         ipLabel: 'Adresse IP',
@@ -184,14 +184,14 @@ function getLoginAlertCopy(lang: EmailLanguage): LoginAlertCopy {
         methodValue: 'Code e-mail à usage unique',
         advice:
           'Si vous n’êtes pas à l’origine de cette connexion, modifiez immédiatement votre mot de passe et désactivez la connexion par code e-mail.',
-        footer: 'Deluxe Bedtime Store · Royaume de Bahreïn',
+        footer: 'THE LA KLASS BEDTIME STORE · Royaume de Bahreïn',
       };
     case 'en':
     default:
       return {
-        subject: 'New sign-in to your admin account — Deluxe Bedtime Store',
+        subject: 'New sign-in to your admin account — THE LA KLASS BEDTIME STORE',
         heading: 'New Sign-In to Your Admin Account',
-        intro: 'A new administrator session was started on your Deluxe Bedtime Store account.',
+        intro: 'A new administrator session was started on your THE LA KLASS BEDTIME STORE account.',
         metaTitle: 'Session Details',
         timeLabel: 'Sign-In Time',
         ipLabel: 'IP Address',
@@ -200,7 +200,7 @@ function getLoginAlertCopy(lang: EmailLanguage): LoginAlertCopy {
         methodValue: 'Email Code (Passwordless OTP)',
         advice:
           'If this was not you, change your password immediately and turn off Email Code Sign-In in your administrator security settings.',
-        footer: 'Deluxe Bedtime Store · Kingdom of Bahrain',
+        footer: 'THE LA KLASS BEDTIME STORE · Kingdom of Bahrain',
       };
   }
 }
@@ -235,7 +235,7 @@ export async function sendAdminOtpEmail(params: {
     <tr>
       <td style="background-color:#6B0F1F;padding:28px 24px;text-align:center;border-bottom:3px solid #C9A04A;">
         <div style="display:inline-block;padding:6px 14px;border:1px solid #C9A04A;border-radius:999px;background-color:#4A0A15;color:#F7F0E1;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:12px;">
-          DELUXE BEDTIME STORE
+          THE LA KLASS BEDTIME STORE
         </div>
         <h1 style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:24px;line-height:1.3;color:#FFFFFF;font-weight:600;">
           ${escapeHtml(copy.heading)}
@@ -354,7 +354,7 @@ export async function sendAdminOtpLoginAlertEmail(params: {
     <tr>
       <td style="background-color:#6B0F1F;padding:24px;text-align:center;border-bottom:3px solid #C9A04A;">
         <div style="display:inline-block;padding:6px 14px;border:1px solid #C9A04A;border-radius:999px;background-color:#4A0A15;color:#F7F0E1;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:10px;">
-          DELUXE BEDTIME STORE
+          THE LA KLASS BEDTIME STORE
         </div>
         <h1 style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:22px;color:#FFFFFF;font-weight:600;">
           ${escapeHtml(copy.heading)}

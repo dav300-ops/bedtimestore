@@ -175,7 +175,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                     key={item.id}
                     className="flex gap-3 p-3 bg-[var(--surface-page)] rounded-[var(--radius-card)] border border-[var(--line)] shadow-xs"
                   >
-                    <div className="w-20 h-24 bg-[var(--surface-card)] rounded-md overflow-hidden shrink-0 border border-[var(--line)]">
+                    <div className="w-24 h-28 bg-[var(--surface-card)] rounded-md overflow-hidden shrink-0 border border-[var(--line)] p-0.5">
                       <img
                         src={
                           item.product.images?.[0] && item.product.images[0].trim() !== ''
@@ -185,7 +185,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                         alt={name}
                         loading="lazy"
                         decoding="async"
-                        className="w-full h-full object-cover object-center"
+                        className="w-full h-full object-contain object-center"
                         referrerPolicy="no-referrer"
                       />
                     </div>

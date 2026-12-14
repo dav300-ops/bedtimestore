@@ -85,7 +85,7 @@ export const config = {
     port: Number(process.env.SMTP_PORT || 465),
     user: (process.env.SMTP_USER || '').trim(),
     appPassword: process.env.SMTP_APP_PASSWORD || '',
-    fromName: (process.env.SMTP_FROM_NAME || 'Deluxe Bedtime Store').trim(),
+    fromName: (process.env.SMTP_FROM_NAME || 'THE LA KLASS BEDTIME STORE').trim(),
   },
 };
 

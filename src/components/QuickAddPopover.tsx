@@ -63,7 +63,7 @@ export const QuickAddPopover: React.FC<QuickAddPopoverProps> = ({
         e.preventDefault();
         e.stopPropagation();
       }}
-      className="absolute inset-x-3 bottom-3 z-30 bg-[var(--surface-card)] rounded-[var(--radius-card)] p-3 shadow-[var(--shadow-soft)] border border-[var(--line)] animate-in fade-in zoom-in-95 duration-150 backdrop-blur-md"
+      className="absolute inset-x-0 bottom-0 z-30 bg-[var(--surface-card)] rounded-[var(--radius-card)] p-3 shadow-[var(--shadow-soft)] border border-[var(--line)] animate-in fade-in zoom-in-95 duration-150 backdrop-blur-md"
     >
       <div className="flex items-center justify-between mb-2">
         <span className="text-[12px] font-semibold text-[var(--text-strong)] uppercase tracking-wider">

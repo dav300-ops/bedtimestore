@@ -638,7 +638,7 @@ router.get('/health', async (_req: Request, res: Response) => {
     env: config.env,
     version: config.appVersion,
     timestamp: new Date().toISOString(),
-    service: 'THE BEDTIME STORE API',
+    service: 'THE LA KLASS BEDTIME STORE API',
     market: 'Kingdom of Bahrain (BHD)',
     databaseEngine: 'MariaDB/MySQL',
     // Host / user / database names and the human-readable hint are for development only

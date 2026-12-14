@@ -3,6 +3,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { useStore } from '../context/StoreContext';
 import { storeConfig } from '../config/storeConfig';
 import { HERO_IMAGE } from '../assets/images';
+import { BoutiqueImageFrame } from './BoutiqueImageFrame';
 
 interface HeroBannerProps {
   onShopClick: () => void;
@@ -173,28 +174,28 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onShopClick }) => {
             </div>
           </div>
 
-          {/* Visual Column: Eager Hero Image with aspect-ratio */}
-          <div className="lg:col-span-7 relative w-full">
-            <div className="relative p-1.5 sm:p-2.5 rounded-2xl border border-[var(--gold-decor)]/60 bg-[var(--surface-card)]/50 shadow-[var(--shadow-soft)] max-w-lg lg:max-w-none mx-auto">
+          {/* Visual Column: Framed 4:5 Portrait Hero Image */}
+          <div className="lg:col-span-6 lg:col-start-7 relative w-full">
+            <div className="relative p-0 rounded-2xl border border-[var(--gold-decor)]/70 bg-[#f6efe2] shadow-[var(--shadow-soft)] max-w-md sm:max-w-lg lg:max-w-[520px] mx-auto">
               <CornerFlourish className="hidden sm:block absolute -top-1 -start-1 z-20" />
               <CornerFlourish className="hidden sm:block absolute -top-1 -end-1 -scale-x-100 z-20" />
               <CornerFlourish className="hidden sm:block absolute -bottom-1 -start-1 -scale-y-100 z-20" />
               <CornerFlourish className="hidden sm:block absolute -bottom-1 -end-1 -scale-x-100 -scale-y-100 z-20" />
 
-              <div className="relative rounded-xl overflow-hidden border border-[var(--gold-decor)] shadow-inner bg-[var(--surface-card)] aspect-[4/3] lg:aspect-[16/11] group">
-                <img
+              <div className="relative rounded-2xl overflow-hidden border border-[var(--gold-decor)] shadow-inner bg-[#f6efe2] group flex flex-col">
+                <BoutiqueImageFrame
                   src={HERO_IMAGE}
                   alt={heroTitle}
-                  className="w-full h-full object-cover object-center transform group-hover:scale-[1.03] transition-transform duration-700"
+                  variant="hero"
+                  width={896}
+                  height={1200}
+                  sizes="(max-width: 639px) 92vw, (max-width: 1023px) 512px, 520px"
                   loading="eager"
-                  decoding="async"
                   fetchPriority="high"
-                  referrerPolicy="no-referrer"
+                  imgClassName="transform group-hover:scale-[1.02] transition-transform duration-700"
                 />
 
-                <div className="hidden sm:block absolute inset-0 bg-gradient-to-t from-[var(--maroon-900)]/55 via-transparent to-transparent pointer-events-none" />
-
-                <div className="hidden sm:flex absolute bottom-4 inset-x-4 bg-[var(--maroon-900)]/95 backdrop-blur-md border border-[var(--gold-decor)] rounded-sm py-2 px-4 items-center justify-between text-xs shadow-lg">
+                <div className="hidden sm:flex bg-[var(--maroon-900)] border-t border-[var(--gold-decor)]/60 py-2.5 px-4 items-center justify-between text-xs">
                   <span
                     className="font-serif tracking-wider font-medium text-xs text-[var(--surface-champagne)] truncate"
                     style={{ fontFamily: 'var(--font-heading)' }}

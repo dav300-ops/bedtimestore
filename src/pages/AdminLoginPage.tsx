@@ -375,8 +375,8 @@ export const AdminLoginPage: React.FC<AdminLoginPageProps> = ({
         <div className="bg-[var(--surface-card)] text-[var(--text-body)] rounded-[var(--radius-card)] border border-[var(--line)] shadow-[var(--shadow-soft)] overflow-hidden">
           {/* Header Banner */}
           <div className="bg-[var(--maroon-700)] text-[var(--text-on-maroon)] px-6 py-7 text-center border-b border-[var(--gold-decor)] space-y-3">
-            <div className="w-14 h-14 mx-auto rounded-full border-2 border-[var(--gold-decor)] bg-[var(--maroon-900)] flex items-center justify-center overflow-hidden shadow-md">
-              <img src={boutiqueLogo} alt="Deluxe Bedtime Store" className="w-full h-full object-cover" />
+            <div className="w-16 h-16 mx-auto rounded-full border-2 border-[var(--gold-decor)] bg-[var(--maroon-900)] flex items-center justify-center overflow-hidden shadow-md p-1">
+              <img src={boutiqueLogo} alt="THE LA KLASS BEDTIME STORE" className="w-full h-full object-contain" />
             </div>
 
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-[var(--radius-pill)] bg-[var(--maroon-900)] border border-[var(--gold-decor)] text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--surface-champagne)]">
@@ -412,12 +412,12 @@ export const AdminLoginPage: React.FC<AdminLoginPageProps> = ({
                 : loginMode === 'otp-code'
                 ? otpStrings.genericSentNotice
                 : isAr
-                ? 'مخصص لمسؤولي متجر ديلوكس بدتايم ستور في مملكة البحرين فقط.'
+                ? 'مخصص لمسؤولي متجر ذا لا كلاس بدتايم ستور في مملكة البحرين فقط.'
                 : isRu
-                ? 'Только для уполномоченных сотрудников Deluxe Bedtime Store.'
+                ? 'Только для уполномоченных сотрудников THE LA KLASS BEDTIME STORE.'
                 : isFr
-                ? 'Accès réservé aux administrateurs autorisés de Deluxe Bedtime Store.'
-                : 'Authorized Deluxe Bedtime Store management personnel only.'}
+                ? 'Accès réservé aux administrateurs autorisés de THE LA KLASS BEDTIME STORE.'
+                : 'Authorized THE LA KLASS BEDTIME STORE management personnel only.'}
             </p>
           </div>
 
@@ -711,7 +711,7 @@ export const AdminLoginPage: React.FC<AdminLoginPageProps> = ({
 
       {/* Footer Note */}
       <div className="text-center text-[11px] text-[var(--text-muted)] tracking-wider uppercase">
-        Deluxe Bedtime Store · Kingdom of Bahrain
+        THE LA KLASS BEDTIME STORE · Kingdom of Bahrain
       </div>
     </div>
   );

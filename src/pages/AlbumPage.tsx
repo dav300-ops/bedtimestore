@@ -236,11 +236,11 @@ export const AlbumPage: React.FC<AlbumPageProps> = ({
                   className="group bg-[var(--surface-card)] rounded-[var(--radius-card)] border border-[var(--line)] overflow-hidden hover:shadow-[var(--shadow-soft)] transition-all duration-300 flex flex-col justify-between"
                 >
                   {/* Visual Canvas Card */}
-                  <div className="relative aspect-[3/4] bg-[var(--surface-champagne)] overflow-hidden cursor-pointer">
+                  <div className="relative aspect-[3/4] bg-[var(--surface-card)] overflow-hidden cursor-pointer p-1.5">
                     <img
                       src={currentImg}
                       alt={language === 'ar' ? product.nameAr : product.nameEn}
-                      className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                      className="w-full h-full object-contain object-center transition-transform duration-700 group-hover:scale-[1.03]"
                       loading="lazy"
                       onClick={() => onOpenAlbumModal(product, activeImageIdx)}
                     />

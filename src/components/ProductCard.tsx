@@ -168,22 +168,22 @@ export const ProductCard: React.FC<ProductCardProps> = memo(({
         aria-label={`${displayName} - ${formatBHD(product.salePrice || product.price)}`}
         className="block relative focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] rounded-[var(--radius-card)]"
       >
-        {/* Image Container: 4:5 aspect ratio, object-cover */}
+        {/* Image Container: 3:4 portrait aspect ratio with uncropped object-contain */}
         <div
-          className="relative aspect-[4/5] w-full bg-[var(--surface-card)] overflow-hidden"
-          style={{ aspectRatio: '4/5' }}
+          className="relative aspect-[3/4] w-full bg-[var(--surface-card)] overflow-hidden p-1.5"
+          style={{ aspectRatio: '3/4' }}
         >
           <img
             src={primaryImage}
             srcSet={primarySrcSet}
             sizes={responsiveSizes}
             alt={displayName}
-            width={280}
-            height={350}
+            width={300}
+            height={400}
             loading="lazy"
             decoding="async"
             referrerPolicy="no-referrer"
-            className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-300 ${
+            className={`w-full h-full object-contain object-center transition-opacity duration-300 ${
               isOutOfStock ? 'opacity-50 grayscale-[20%]' : ''
             } ${hasSecondImage && isHovered ? 'opacity-0' : 'opacity-100'}`}
           />
@@ -194,12 +194,12 @@ export const ProductCard: React.FC<ProductCardProps> = memo(({
               srcSet={secondarySrcSet}
               sizes={responsiveSizes}
               alt={`${displayName} - alternate view`}
-              width={280}
-              height={350}
+              width={300}
+              height={400}
               loading="lazy"
               decoding="async"
               referrerPolicy="no-referrer"
-              className={`hidden sm:block absolute inset-0 w-full h-full object-cover transition-opacity duration-300 ${
+              className={`hidden sm:block absolute inset-1.5 w-[calc(100%-0.75rem)] h-[calc(100%-0.75rem)] object-contain object-center transition-opacity duration-300 ${
                 isOutOfStock ? 'opacity-50 grayscale-[20%]' : ''
               } ${isHovered ? 'opacity-100' : 'opacity-0'}`}
             />
@@ -255,62 +255,6 @@ export const ProductCard: React.FC<ProductCardProps> = memo(({
             />
           </button>
 
-          {/* Desktop/Tablet (+sm) Quick Add / Sold Out Bar */}
-          {isOutOfStock ? (
-            <div className="hidden sm:flex absolute inset-x-3 bottom-3 z-20 h-[44px] rounded-[var(--radius-pill)] bg-[var(--surface-card)]/95 text-[var(--text-muted)] text-[13px] font-semibold items-center justify-center select-none cursor-not-allowed border border-[var(--line)]">
-              {language === 'ar' ? 'نفدت الكمية' : language === 'ru' ? 'Распродано' : language === 'fr' ? 'Épuisé' : 'Sold out'}
-            </div>
-          ) : (
-            <div className="hidden sm:block">
-              <button
-                type="button"
-                onClick={handleDirectQuickAdd}
-                className={`absolute inset-x-3 bottom-3 z-20 h-[44px] rounded-[var(--radius-pill)] px-4 text-[13px] font-semibold transition-all duration-150 flex items-center justify-center gap-2 cursor-pointer shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] ${
-                  isSingleAddedFeedback
-                    ? 'bg-[var(--maroon-900)] text-[var(--text-on-maroon)]'
-                    : 'bg-[var(--maroon-700)] hover:bg-[var(--maroon-600)] text-[var(--text-on-maroon)]'
-                }`}
-              >
-                {isSingleAddedFeedback ? (
-                  <>
-                    <Check className="w-4 h-4 text-[var(--text-on-maroon)]" />
-                    <span>
-                      {language === 'ar'
-                        ? 'تمت الإضافة ✓'
-                        : language === 'ru'
-                          ? 'В корзине ✓'
-                          : language === 'fr'
-                            ? 'Ajouté ✓'
-                            : 'Added to bag ✓'}
-                    </span>
-                  </>
-                ) : (
-                  <>
-                    <span className="text-base leading-none font-bold">+</span>
-                    <span>
-                      {language === 'ar'
-                        ? 'إضافة سريعة'
-                        : language === 'ru'
-                          ? 'В корзину'
-                          : language === 'fr'
-                            ? 'Ajout rapide'
-                            : 'Quick add'}
-                    </span>
-                  </>
-                )}
-              </button>
-
-              {isQuickAddOpen && (
-                <QuickAddPopover
-                  product={product}
-                  selectedColorHex={activeColor.hex}
-                  onSelectSize={handleSizeSelectFromPopover}
-                  onClose={() => setIsQuickAddOpen(false)}
-                  justAddedSize={justAddedSize}
-                />
-              )}
-            </div>
-          )}
         </div>
 
         {/* Card Body: Clean 2-line name clamp + BHD price on mobile; swatches/category/rating on sm+ */}
@@ -392,6 +336,63 @@ export const ProductCard: React.FC<ProductCardProps> = memo(({
               </div>
             )}
           </div>
+
+          {/* Desktop/Tablet (+sm) Quick Add / Sold Out Bar placed cleanly below details */}
+          {isOutOfStock ? (
+            <div className="hidden sm:flex mt-2 h-[42px] rounded-[var(--radius-pill)] bg-[var(--surface-page)] text-[var(--text-muted)] text-[13px] font-semibold items-center justify-center select-none cursor-not-allowed border border-[var(--line)]">
+              {language === 'ar' ? 'نفدت الكمية' : language === 'ru' ? 'Распродано' : language === 'fr' ? 'Épuisé' : 'Sold out'}
+            </div>
+          ) : (
+            <div className="hidden sm:block relative mt-2">
+              <button
+                type="button"
+                onClick={handleDirectQuickAdd}
+                className={`w-full h-[42px] rounded-[var(--radius-pill)] px-4 text-[13px] font-semibold transition-all duration-150 flex items-center justify-center gap-2 cursor-pointer shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold-decor)] ${
+                  isSingleAddedFeedback
+                    ? 'bg-[var(--maroon-900)] text-[var(--text-on-maroon)]'
+                    : 'bg-[var(--maroon-700)] hover:bg-[var(--maroon-600)] text-[var(--text-on-maroon)]'
+                }`}
+              >
+                {isSingleAddedFeedback ? (
+                  <>
+                    <Check className="w-4 h-4 text-[var(--text-on-maroon)]" />
+                    <span>
+                      {language === 'ar'
+                        ? 'تمت الإضافة ✓'
+                        : language === 'ru'
+                          ? 'В корзине ✓'
+                          : language === 'fr'
+                            ? 'Ajouté ✓'
+                            : 'Added to bag ✓'}
+                    </span>
+                  </>
+                ) : (
+                  <>
+                    <span className="text-base leading-none font-bold">+</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'إضافة سريعة'
+                        : language === 'ru'
+                          ? 'В корзину'
+                          : language === 'fr'
+                            ? 'Ajout rapide'
+                            : 'Quick add'}
+                    </span>
+                  </>
+                )}
+              </button>
+
+              {isQuickAddOpen && (
+                <QuickAddPopover
+                  product={product}
+                  selectedColorHex={activeColor.hex}
+                  onSelectSize={handleSizeSelectFromPopover}
+                  onClose={() => setIsQuickAddOpen(false)}
+                  justAddedSize={justAddedSize}
+                />
+              )}
+            </div>
+          )}
         </div>
       </a>
     </div>

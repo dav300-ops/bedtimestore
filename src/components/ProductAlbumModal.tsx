@@ -228,7 +228,7 @@ export const ProductAlbumModal: React.FC<ProductAlbumModalProps> = ({
       {/* Main Content Area */}
       <div className="flex-1 flex flex-col md:flex-row overflow-hidden relative">
         {/* Main Image Stage */}
-        <div className="flex-1 relative flex items-center justify-center p-4 sm:p-8 overflow-hidden select-none">
+        <div className="flex-1 relative flex items-center justify-center p-2 sm:p-4 overflow-hidden select-none">
           {/* Previous Image Arrow */}
           {totalImages > 1 && (
             <button
@@ -261,7 +261,7 @@ export const ProductAlbumModal: React.FC<ProductAlbumModalProps> = ({
               style={{
                 transform: `scale(${zoomLevel})`,
                 transition: 'transform 0.25s ease-out',
-                maxHeight: 'calc(100vh - 180px)',
+                maxHeight: 'calc(100vh - 130px)',
               }}
               className="object-contain max-w-full rounded-xs shadow-2xl transition-all cursor-zoom-in"
               onClick={() => setZoomLevel((z) => (z === 1 ? 2 : 1))}
@@ -279,13 +279,13 @@ export const ProductAlbumModal: React.FC<ProductAlbumModalProps> = ({
                     setZoomLevel(1);
                     setCurrentImageIndex(idx);
                   }}
-                  className={`w-12 h-14 sm:w-14 sm:h-16 rounded-xs overflow-hidden border-2 transition-all shrink-0 cursor-pointer ${
+                  className={`w-12 h-14 sm:w-14 sm:h-16 bg-[var(--surface-card)] rounded-xs overflow-hidden border-2 transition-all shrink-0 cursor-pointer p-0.5 ${
                     currentImageIndex === idx
                       ? 'border-[var(--gold-decor)] ring-2 ring-[var(--gold-decor)]/50 scale-105'
                       : 'border-white/30 opacity-60 hover:opacity-100'
                   }`}
                 >
-                  <img src={img} alt="" className="w-full h-full object-cover" />
+                  <img src={img} alt="" className="w-full h-full object-contain object-center" />
                 </button>
               ))}
             </div>
